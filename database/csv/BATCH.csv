@@ -1,0 +1,477 @@
+batch_id,material_category,description,source_organization_id,initial_quantity,unit,status,expected_processing_days,created_by,created_at
+EWB-26-1001,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,500.000,KG,CERTIFIED,30,3,2026-08-04 09:10:00
+EWB-26-1002,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,500.000,KG,UNDER_INVESTIGATION,30,3,2026-10-27 09:30:00
+EWB-26-1003,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,800.000,KG,UNDER_INVESTIGATION,30,5,2026-09-08 10:00:00
+EWB-26-1004,ITEW,"Network switches, routers and 1U server chassis",1,1200.000,KG,CERTIFIED,32,3,2026-07-14 09:00:00
+EWB-26-1005,ITEW,"End-of-life laptops, mixed brands, batteries removed",3,1000.000,KG,CERTIFIED,30,6,2026-06-22 10:00:00
+EWB-26-1006,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,600.000,KG,CERTIFIED,30,5,2026-05-18 09:30:00
+EWB-26-1007,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,350.000,KG,RECEIVED,25,3,2026-11-02 11:00:00
+EWB-26-1008,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,410.000,KG,PROCESSED,30,3,2026-10-02 16:00:00
+EWB-26-1009,ITEW,"Network switches, routers and 1U server chassis",3,960.000,KG,RECEIVED,32,6,2026-11-06 10:00:00
+EWB-26-1010,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,180.000,KG,CERTIFIED,28,23,2026-09-16 12:00:00
+EWB-26-1011,ITEW,Mixed IT lot - laptops with loose PCBs,1,500.000,KG,SPLIT,30,3,2026-08-11 09:00:00
+EWB-26-1012,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,300.000,KG,PROCESSED,30,13,2026-08-13 10:00:00
+EWB-26-1013,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,200.000,KG,PROCESSED,25,13,2026-08-13 10:05:00
+EWB-26-1014,ITEW,Mixed IT lot - desktops and network gear,3,1000.000,KG,SPLIT,30,6,2026-09-21 09:00:00
+EWB-26-1015,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",3,600.000,KG,ON_HOLD,30,14,2026-09-23 11:00:00
+EWB-26-1016,ITEW,"Network switches, routers and 1U server chassis",3,350.000,KG,ON_HOLD,30,14,2026-09-23 11:10:00
+EWB-26-1017,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,250.000,KG,MERGED,30,3,2026-07-06 09:00:00
+EWB-26-1018,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,180.000,KG,MERGED,30,5,2026-07-06 10:00:00
+EWB-26-1019,ITEW,"End-of-life laptops, mixed brands, batteries removed",9,429.200,KG,CERTIFIED,30,13,2026-07-10 08:00:00
+EWB-26-1020,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,300.000,KG,MERGED,25,3,2026-10-12 09:00:00
+EWB-26-1021,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,150.000,KG,MERGED,25,5,2026-10-12 11:00:00
+EWB-26-1022,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",9,469.700,KG,ON_HOLD,25,14,2026-10-16 09:00:00
+EWB-26-1023,ITEW,Mixed IT lot - corporate refresh,1,900.000,KG,SPLIT,30,3,2026-06-01 09:00:00
+EWB-26-1024,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,500.000,KG,PROCESSED,30,13,2026-06-04 10:00:00
+EWB-26-1025,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,400.000,KG,MERGED,25,13,2026-06-04 10:00:00
+EWB-26-1026,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,300.000,KG,MERGED,25,5,2026-06-02 10:00:00
+EWB-26-1027,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",9,700.000,KG,PROCESSED,25,13,2026-06-06 09:00:00
+EWB-26-1028,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,420.000,KG,SPLIT,30,3,2026-10-20 09:00:00
+EWB-26-1029,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,420.000,KG,ON_HOLD,30,13,2026-10-22 10:00:00
+EWB-26-1030,CEEW,"LED/LCD TV panels, 24 to 55 inch",1,900.000,KG,UNDER_INVESTIGATION,40,3,2026-09-01 09:00:00
+EWB-26-1031,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,400.000,KG,CERTIFIED,30,3,2026-08-18 09:00:00
+EWB-26-1032,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,120.000,KG,UNDER_INVESTIGATION,28,5,2026-10-05 10:00:00
+EWB-26-1033,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,1000.000,KG,CERTIFIED,30,3,2026-06-08 09:00:00
+EWB-26-1034,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",3,900.000,KG,CERTIFIED,30,6,2026-06-09 09:00:00
+EWB-26-1035,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,240.000,KG,CERTIFIED,28,3,2026-07-27 09:00:00
+EWB-26-1036,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,520.000,KG,CERTIFIED,30,5,2026-08-10 10:00:00
+EWB-26-1037,ITEW,"End-of-life laptops, mixed brands, batteries removed",4,380.000,KG,CERTIFIED,30,7,2026-04-20 10:00:00
+EWB-26-1038,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,1400.000,KG,CERTIFIED,40,6,2026-04-06 09:00:00
+EWB-26-1039,CEEW,CRT televisions and monitors,2,4200.000,KG,CERTIFIED,45,5,2026-04-08 09:00:00
+EWB-26-1040,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,1210.000,KG,CERTIFIED,30,3,2026-05-04 09:00:00
+EWB-26-1041,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",3,812.000,KG,CERTIFIED,30,6,2026-05-05 09:00:00
+EWB-26-1042,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,700.000,KG,CERTIFIED,30,3,2026-03-09 09:00:00
+EWB-26-1043,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,900.000,KG,PROCESSED,30,3,2026-10-03 09:00:00
+EWB-26-1044,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,750.000,KG,PROCESSED,30,3,2026-10-11 09:00:00
+EWB-26-1045,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,800.000,KG,UNDER_INVESTIGATION,30,3,2026-10-24 09:00:00
+EWB-26-1046,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,1200.000,KG,PROCESSED,30,3,2026-09-04 09:00:00
+EWB-26-1047,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,800.000,KG,PROCESSED,30,3,2026-09-18 09:00:00
+EWB-26-1048,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,310.000,KG,PROCESSED,45,3,2026-09-29 09:00:00
+EWB-26-1049,ITEW,"End-of-life laptops, mixed brands, batteries removed",4,640.000,KG,PROCESSING,30,7,2026-04-28 09:00:00
+EWB-26-1050,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,455.000,KG,ON_HOLD,30,5,2026-08-10 09:00:00
+EWB-26-1051,ITEW,"End-of-life laptops, mixed brands, batteries removed",4,290.000,KG,ON_HOLD,30,7,2026-07-20 10:00:00
+EWB-26-1052,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,512.000,KG,UNDER_INVESTIGATION,30,3,2026-10-06 09:00:00
+EWB-26-1053,ITEW,"End-of-life laptops, mixed brands, batteries removed",3,610.000,KG,PROCESSING,30,6,2026-10-19 09:00:00
+EWB-26-1054,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,485.000,KG,PROCESSED,30,3,2026-09-15 09:00:00
+EWB-26-1055,ITEW,"Mobile handsets and tablets, screened for swollen batteries",3,95.000,KG,CERTIFIED,28,6,2026-08-24 11:00:00
+EWB-26-1056,CEEW,"Set-top boxes, DVD players and home theatre units",1,730.000,KG,PROCESSING,35,3,2026-10-13 09:00:00
+EWB-26-1057,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,455.000,KG,PROCESSED,30,5,2026-09-29 09:00:00
+EWB-26-1058,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,455.000,KG,UNDER_INVESTIGATION,30,5,2026-10-06 09:00:00
+EWB-26-1059,ITEW,"Feature phones and smartphones, counted at buy-back counters",2,1250.000,UNITS,RECEIVED,28,5,2026-10-26 10:00:00
+EWB-26-1060,BATTERY,Swollen power-bank cells from retail returns (12 cells),1,0.850,KG,CERTIFIED,45,3,2026-09-09 15:00:00
+EWB-26-1061,CEEW,CRT televisions and monitors,3,18500.000,KG,CERTIFIED,45,6,2026-07-01 08:00:00
+EWB-26-1062,ITEW,"Network switches, routers and 1U server chassis",1,1234.567,KG,CERTIFIED,32,3,2026-08-25 09:00:00
+EWB-26-1063,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,205.000,KG,PROCESSED,30,3,2026-09-02 13:00:00
+EWB-26-1064,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,333.000,KG,CERTIFIED,30,3,2025-12-31 21:30:00
+EWB-26-1065,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,260.000,KG,RECEIVED,25,3,2026-10-30 09:00:00
+EWB-26-1066,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,380.000,KG,RECEIVED,30,3,2026-11-04 08:30:00
+EWB-26-1067,CEEW,"LED/LCD TV panels, 24 to 55 inch",1,1100.000,KG,UNDER_INVESTIGATION,40,3,2026-11-04 09:00:00
+EWB-26-1068,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,1450.000,KG,IN_TRANSIT,30,5,2026-10-08 09:00:00
+EWB-26-1069,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,2100.000,KG,RECEIVED,40,6,2026-09-16 09:00:00
+EWB-26-1070,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,2400.000,KG,ON_HOLD,30,5,2026-08-19 09:00:00
+EWB-26-1071,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,870.000,KG,CERTIFIED,30,3,2026-03-02 09:00:00
+EWB-26-1072,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",3,540.000,KG,CERTIFIED,25,6,2026-04-13 09:00:00
+EWB-26-1073,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,760.000,KG,UNDER_INVESTIGATION,30,5,2026-06-15 09:00:00
+EWB-26-1074,ITEW,Refrigerators mislabelled as IT equipment,1,940.000,KG,REJECTED,30,3,2026-10-20 09:00:00
+EWB-26-1075,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,300.000,KG,CREATED,30,3,2026-11-18 16:40:00
+EWB-26-1076,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,420.000,KG,CERTIFIED,45,3,2026-06-29 09:00:00
+EWB-26-0001,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,437.000,KG,CERTIFIED,35,5,2025-12-05 01:49:17
+EWB-26-0002,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,394.600,KG,CERTIFIED,30,3,2026-08-25 09:05:56
+EWB-26-0003,CEEW,"Set-top boxes, DVD players and home theatre units",3,1268.500,KG,CERTIFIED,30,6,2026-10-19 14:14:03
+EWB-26-0004,ITEW,"Network switches, routers and 1U server chassis",3,1007.100,KG,CERTIFIED,27,6,2026-04-04 07:38:52
+EWB-26-0005,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,241.000,KG,CERTIFIED,20,3,2026-05-01 05:59:59
+EWB-26-0006,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,1464.900,KG,CERTIFIED,25,5,2026-04-11 08:57:41
+EWB-26-0007,ITEW,"Network switches, routers and 1U server chassis",1,1064.900,KG,CERTIFIED,27,3,2026-03-02 04:47:28
+EWB-26-0008,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",4,289.000,KG,CERTIFIED,30,7,2026-02-24 09:20:43
+EWB-26-0009,CEEW,"Set-top boxes, DVD players and home theatre units",3,505.000,KG,CERTIFIED,30,6,2026-10-02 05:06:35
+EWB-26-0010,ITEW,"End-of-life laptops, mixed brands, batteries removed",3,340.988,KG,CERTIFIED,25,6,2026-07-17 11:19:50
+EWB-26-0011,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,694.461,KG,CERTIFIED,40,3,2026-08-13 08:16:24
+EWB-26-0012,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,404.000,KG,CERTIFIED,25,3,2026-05-07 08:15:03
+EWB-26-0013,CEEW,"Set-top boxes, DVD players and home theatre units",3,771.000,KG,CERTIFIED,30,6,2026-08-24 10:55:51
+EWB-26-0014,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,165.100,KG,CERTIFIED,28,3,2026-09-21 09:03:59
+EWB-26-0015,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,315.300,KG,CERTIFIED,25,3,2025-12-26 08:40:00
+EWB-26-0016,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,4975.764,KG,CERTIFIED,40,6,2026-02-20 13:44:55
+EWB-26-0017,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,192.300,KG,CERTIFIED,20,3,2026-10-12 08:31:21
+EWB-26-0018,CEEW,"Set-top boxes, DVD players and home theatre units",3,911.400,KG,CERTIFIED,30,6,2026-02-07 02:26:25
+EWB-26-0019,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,262.004,KG,CERTIFIED,33,3,2026-02-24 03:52:23
+EWB-26-0020,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,321.000,KG,CERTIFIED,28,3,2026-10-24 12:26:21
+EWB-26-0021,CEEW,"Set-top boxes, DVD players and home theatre units",1,1018.461,KG,CERTIFIED,35,3,2025-12-15 12:13:08
+EWB-26-0022,ITEW,"Network switches, routers and 1U server chassis",2,1261.000,KG,RECEIVED,37,5,2026-11-16 09:07:14
+EWB-26-0023,ITEW,"Network switches, routers and 1U server chassis",1,1881.000,KG,CERTIFIED,32,3,2026-02-24 13:47:37
+EWB-26-0024,CEEW,CRT televisions and monitors,3,3204.300,KG,CERTIFIED,50,6,2026-10-30 12:42:41
+EWB-26-0025,ITEW,"Network switches, routers and 1U server chassis",1,636.000,KG,CERTIFIED,32,3,2026-06-22 09:56:41
+EWB-26-0026,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,1327.987,KG,CERTIFIED,35,3,2026-07-01 04:45:07
+EWB-26-0027,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,92.758,KG,CERTIFIED,30,3,2026-04-02 04:26:36
+EWB-26-0028,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",4,2404.900,KG,CERTIFIED,35,7,2026-03-04 05:25:37
+EWB-26-0029,CEEW,CRT televisions and monitors,1,1394.700,KG,CERTIFIED,45,3,2026-01-26 04:16:17
+EWB-26-0030,ITEW,"Network switches, routers and 1U server chassis",2,465.592,KG,CERTIFIED,32,5,2026-01-31 10:52:39
+EWB-26-0031,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,126.724,KG,CERTIFIED,23,5,2026-04-04 12:55:16
+EWB-26-0032,CEEW,CRT televisions and monitors,3,4414.000,KG,CERTIFIED,50,6,2026-01-10 07:16:58
+EWB-26-0033,CEEW,"Set-top boxes, DVD players and home theatre units",1,895.878,KG,CERTIFIED,35,3,2026-10-22 08:38:12
+EWB-26-0034,ITEW,"Mobile handsets and tablets, screened for swollen batteries",4,99.038,KG,CERTIFIED,28,7,2026-05-05 11:48:18
+EWB-26-0035,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,518.000,KG,CERTIFIED,30,3,2026-02-04 12:18:31
+EWB-26-0036,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,288.000,KG,CERTIFIED,33,3,2026-05-08 09:50:56
+EWB-26-0037,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,136.013,KG,CERTIFIED,28,3,2026-03-02 07:08:08
+EWB-26-0038,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",4,673.200,KG,CERTIFIED,35,7,2025-12-25 07:26:49
+EWB-26-0039,CEEW,"Set-top boxes, DVD players and home theatre units",2,799.000,KG,CERTIFIED,35,5,2026-10-02 11:01:34
+EWB-26-0040,CEEW,"Set-top boxes, DVD players and home theatre units",3,472.000,KG,CERTIFIED,35,6,2026-09-07 09:50:11
+EWB-26-0041,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,253.075,KG,CERTIFIED,25,5,2026-09-14 04:12:06
+EWB-26-0042,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,612.900,KG,CERTIFIED,40,3,2026-04-02 06:54:24
+EWB-26-0043,ITEW,"Mobile handsets and tablets, screened for swollen batteries",4,92.896,KG,CERTIFIED,28,7,2025-12-20 05:40:10
+EWB-26-0044,CEEW,CRT televisions and monitors,3,8214.652,KG,PROCESSED,40,6,2026-10-16 11:25:59
+EWB-26-0045,CEEW,CRT televisions and monitors,2,6785.034,KG,CERTIFIED,45,5,2026-05-19 11:14:10
+EWB-26-0046,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,48.300,KG,CERTIFIED,28,5,2026-07-02 05:35:26
+EWB-26-0047,ITEW,"Network switches, routers and 1U server chassis",2,268.815,KG,CERTIFIED,32,5,2026-05-05 07:04:53
+EWB-26-0048,ITEW,"Network switches, routers and 1U server chassis",1,379.000,KG,CERTIFIED,37,3,2026-02-28 06:04:17
+EWB-26-0049,CEEW,"Set-top boxes, DVD players and home theatre units",3,1278.237,KG,CERTIFIED,40,6,2026-05-15 13:26:17
+EWB-26-0050,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,249.556,KG,CERTIFIED,20,5,2026-02-23 08:44:28
+EWB-26-0051,ITEW,"Network switches, routers and 1U server chassis",2,1796.000,KG,CERTIFIED,32,5,2026-06-16 09:58:58
+EWB-26-0052,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,246.000,KG,CERTIFIED,23,3,2026-07-13 05:57:50
+EWB-26-0053,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,3410.000,KG,CERTIFIED,45,6,2026-06-01 04:22:00
+EWB-26-0054,ITEW,"Network switches, routers and 1U server chassis",1,911.000,KG,CERTIFIED,27,3,2026-07-13 13:03:16
+EWB-26-0055,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,557.700,KG,CERTIFIED,25,5,2026-07-18 09:50:48
+EWB-26-0056,CEEW,"Set-top boxes, DVD players and home theatre units",1,189.100,KG,CERTIFIED,35,3,2026-08-31 05:01:01
+EWB-26-0057,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,1991.834,KG,CERTIFIED,40,6,2026-06-08 11:01:17
+EWB-26-0058,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,639.276,KG,CERTIFIED,25,5,2026-05-27 11:46:07
+EWB-26-0059,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,774.000,KG,CERTIFIED,25,5,2026-03-05 08:09:29
+EWB-26-0060,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,76.561,KG,CERTIFIED,33,3,2026-03-06 12:59:08
+EWB-26-0061,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,383.364,KG,CERTIFIED,45,3,2026-06-20 06:10:38
+EWB-26-0062,CEEW,"Set-top boxes, DVD players and home theatre units",3,614.100,KG,CERTIFIED,35,6,2025-12-23 03:10:26
+EWB-26-0063,ITEW,"Network switches, routers and 1U server chassis",1,274.542,KG,CERTIFIED,37,3,2026-03-16 14:59:52
+EWB-26-0064,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,282.000,KG,CERTIFIED,23,5,2026-02-07 07:40:32
+EWB-26-0065,ITEW,"Mobile handsets and tablets, screened for swollen batteries",3,46.000,KG,CERTIFIED,33,6,2026-07-14 13:20:46
+EWB-26-0066,ITEW,"Mobile handsets and tablets, screened for swollen batteries",4,108.000,KG,CERTIFIED,28,7,2026-03-10 17:22:39
+EWB-26-0067,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,539.000,KG,CERTIFIED,45,3,2026-07-10 10:52:04
+EWB-26-0068,CEEW,CRT televisions and monitors,3,9614.122,KG,CERTIFIED,45,6,2026-10-07 12:27:33
+EWB-26-0069,CEEW,"Set-top boxes, DVD players and home theatre units",1,534.900,KG,CERTIFIED,30,3,2026-09-14 04:06:46
+EWB-26-0070,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,401.700,KG,CERTIFIED,25,3,2025-12-30 02:38:32
+EWB-26-0071,ITEW,"Mobile handsets and tablets, screened for swollen batteries",3,44.000,KG,CERTIFIED,28,6,2026-04-28 05:05:19
+EWB-26-0072,ITEW,"Network switches, routers and 1U server chassis",1,791.800,KG,CERTIFIED,27,3,2026-09-09 03:54:33
+EWB-26-0073,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,351.700,KG,CERTIFIED,40,3,2026-01-06 07:45:07
+EWB-26-0074,ITEW,"Mobile handsets and tablets, screened for swollen batteries",4,73.700,KG,CERTIFIED,28,7,2025-12-13 09:51:04
+EWB-26-0075,ITEW,"End-of-life laptops, mixed brands, batteries removed",3,1052.100,KG,CERTIFIED,30,6,2026-09-28 11:52:14
+EWB-26-0076,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,115.900,KG,CERTIFIED,30,5,2026-10-19 08:03:27
+EWB-26-0077,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,57.000,KG,CERTIFIED,28,3,2026-06-11 03:02:44
+EWB-26-0078,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,207.000,KG,CERTIFIED,45,3,2026-07-20 15:11:13
+EWB-26-0079,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,404.000,KG,CERTIFIED,45,3,2026-02-20 09:11:21
+EWB-26-0080,ITEW,"Mobile handsets and tablets, screened for swollen batteries",4,248.233,KG,CERTIFIED,28,7,2026-05-01 12:08:00
+EWB-26-0081,CEEW,"LED/LCD TV panels, 24 to 55 inch",1,4777.900,KG,CERTIFIED,40,3,2025-12-29 08:24:52
+EWB-26-0082,ITEW,"Network switches, routers and 1U server chassis",1,2131.000,KG,PROCESSED,32,3,2026-11-02 05:58:47
+EWB-26-0083,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,184.631,KG,CERTIFIED,50,3,2026-03-18 13:51:12
+EWB-26-0084,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,162.926,KG,CERTIFIED,40,3,2026-04-24 06:51:37
+EWB-26-0085,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,813.700,KG,CERTIFIED,30,3,2026-03-31 05:35:40
+EWB-26-0086,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,456.000,KG,CERTIFIED,30,3,2026-06-29 06:17:23
+EWB-26-0087,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,268.800,KG,CERTIFIED,25,5,2026-02-17 07:47:21
+EWB-26-0088,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,1585.286,KG,CERTIFIED,40,6,2026-03-16 06:10:08
+EWB-26-0089,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,778.000,KG,CERTIFIED,40,3,2026-06-22 02:45:33
+EWB-26-0090,ITEW,"Network switches, routers and 1U server chassis",2,1828.867,KG,CERTIFIED,32,5,2026-03-31 09:20:31
+EWB-26-0091,ITEW,"Network switches, routers and 1U server chassis",2,633.000,KG,CERTIFIED,37,5,2026-05-25 05:41:47
+EWB-26-0092,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,345.597,KG,CERTIFIED,25,3,2026-06-29 13:19:46
+EWB-26-0093,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,596.800,KG,CERTIFIED,35,5,2025-12-23 05:58:41
+EWB-26-0094,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,47.600,KG,CERTIFIED,30,5,2026-08-27 13:31:19
+EWB-26-0095,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,564.000,KG,CERTIFIED,20,3,2026-07-06 15:04:35
+EWB-26-0096,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,75.000,KG,CERTIFIED,28,5,2026-05-18 09:20:37
+EWB-26-0097,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,430.300,KG,CERTIFIED,25,3,2026-07-23 09:19:44
+EWB-26-0098,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,982.500,KG,CERTIFIED,25,5,2026-02-02 10:30:01
+EWB-26-0099,CEEW,CRT televisions and monitors,3,4247.300,KG,CERTIFIED,45,6,2026-01-10 07:44:05
+EWB-26-0100,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,213.585,KG,UNDER_INVESTIGATION,25,5,2026-11-16 04:29:13
+EWB-26-0101,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",4,606.000,KG,CERTIFIED,30,7,2026-04-27 04:52:31
+EWB-26-0102,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,647.268,KG,PROCESSED,35,6,2026-10-24 12:25:38
+EWB-26-0103,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,44.000,KG,CERTIFIED,28,3,2026-09-16 11:26:37
+EWB-26-0104,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,550.000,KG,CERTIFIED,25,3,2026-01-15 05:10:10
+EWB-26-0105,ITEW,"Network switches, routers and 1U server chassis",1,1177.355,KG,CERTIFIED,37,3,2026-11-02 10:32:35
+EWB-26-0106,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,301.400,KG,CERTIFIED,25,3,2025-12-03 10:31:41
+EWB-26-0107,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,343.700,KG,CERTIFIED,40,3,2026-06-30 12:09:15
+EWB-26-0108,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",4,492.687,KG,CERTIFIED,30,7,2026-05-04 09:27:32
+EWB-26-0109,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,932.400,KG,CERTIFIED,30,5,2026-03-25 10:25:38
+EWB-26-0110,CEEW,"Set-top boxes, DVD players and home theatre units",2,841.000,KG,CERTIFIED,30,5,2026-01-14 05:07:28
+EWB-26-0111,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,385.514,KG,CERTIFIED,50,3,2026-03-27 13:43:46
+EWB-26-0112,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,599.000,KG,CERTIFIED,25,5,2026-06-30 07:37:25
+EWB-26-0113,ITEW,"Network switches, routers and 1U server chassis",1,2494.000,KG,CERTIFIED,27,3,2026-02-04 12:28:38
+EWB-26-0114,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",4,396.300,KG,CERTIFIED,25,7,2026-02-23 05:34:49
+EWB-26-0115,CEEW,"Set-top boxes, DVD players and home theatre units",1,682.300,KG,IN_TRANSIT,35,3,2026-11-17 09:27:46
+EWB-26-0116,ITEW,"End-of-life laptops, mixed brands, batteries removed",4,955.300,KG,CERTIFIED,25,7,2025-12-04 05:34:22
+EWB-26-0117,CEEW,CRT televisions and monitors,3,2740.000,KG,CERTIFIED,45,6,2026-06-29 12:09:37
+EWB-26-0118,CEEW,CRT televisions and monitors,2,2980.700,KG,CERTIFIED,50,5,2026-01-19 11:21:46
+EWB-26-0119,ITEW,"Network switches, routers and 1U server chassis",3,1792.413,KG,CERTIFIED,27,6,2026-01-29 12:46:11
+EWB-26-0120,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,169.900,KG,CERTIFIED,23,5,2026-06-23 08:36:01
+EWB-26-0121,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,1152.571,KG,CERTIFIED,35,3,2026-09-26 08:19:51
+EWB-26-0122,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,813.700,KG,CERTIFIED,30,3,2026-07-30 07:20:29
+EWB-26-0123,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,2825.200,KG,CERTIFIED,35,6,2026-03-16 04:42:55
+EWB-26-0124,CEEW,"Set-top boxes, DVD players and home theatre units",3,490.000,KG,RECEIVED,35,6,2026-11-14 15:14:45
+EWB-26-0125,CEEW,"Set-top boxes, DVD players and home theatre units",3,992.800,KG,RECEIVED,35,6,2026-11-09 14:58:27
+EWB-26-0126,ITEW,"Network switches, routers and 1U server chassis",2,968.336,KG,CERTIFIED,27,5,2026-08-22 15:18:48
+EWB-26-0127,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,2291.300,KG,CERTIFIED,30,3,2026-05-16 06:55:27
+EWB-26-0128,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,512.358,KG,CERTIFIED,25,3,2026-01-28 09:35:31
+EWB-26-0129,CEEW,CRT televisions and monitors,1,2066.300,KG,CERTIFIED,45,3,2026-07-27 11:20:04
+EWB-26-0130,CEEW,CRT televisions and monitors,2,9303.000,KG,CERTIFIED,45,5,2026-01-17 07:25:17
+EWB-26-0131,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,373.247,KG,CERTIFIED,25,3,2026-08-03 09:08:26
+EWB-26-0132,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,823.000,KG,CERTIFIED,20,3,2026-04-13 08:22:35
+EWB-26-0133,CEEW,"Set-top boxes, DVD players and home theatre units",1,233.400,KG,CERTIFIED,30,3,2026-09-28 06:35:19
+EWB-26-0134,CEEW,"Set-top boxes, DVD players and home theatre units",1,235.200,KG,PROCESSING,40,3,2026-11-05 02:25:25
+EWB-26-0135,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,1406.000,KG,CERTIFIED,30,3,2026-02-13 10:14:22
+EWB-26-0136,ITEW,"Mobile handsets and tablets, screened for swollen batteries",4,93.300,KG,CERTIFIED,28,7,2026-03-09 07:01:07
+EWB-26-0137,CEEW,CRT televisions and monitors,2,5349.319,KG,CERTIFIED,50,5,2026-01-12 12:16:09
+EWB-26-0138,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,211.152,KG,UNDER_INVESTIGATION,20,5,2026-11-12 16:52:02
+EWB-26-0139,ITEW,"End-of-life laptops, mixed brands, batteries removed",3,998.779,KG,CERTIFIED,35,6,2026-07-27 08:26:43
+EWB-26-0140,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,555.000,KG,CERTIFIED,45,3,2026-01-19 08:23:09
+EWB-26-0141,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,157.000,KG,CERTIFIED,20,3,2026-06-09 08:52:35
+EWB-26-0142,ITEW,"End-of-life laptops, mixed brands, batteries removed",4,158.100,KG,CERTIFIED,30,7,2026-03-30 10:42:07
+EWB-26-0143,CEEW,"Set-top boxes, DVD players and home theatre units",2,545.500,KG,CERTIFIED,40,5,2026-07-11 09:49:40
+EWB-26-0144,ITEW,"Mobile handsets and tablets, screened for swollen batteries",4,335.300,KG,CERTIFIED,23,7,2026-03-25 11:27:40
+EWB-26-0145,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,228.747,KG,CERTIFIED,28,3,2026-09-02 13:20:06
+EWB-26-0146,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,670.292,KG,CERTIFIED,50,3,2025-12-11 04:54:22
+EWB-26-0147,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,211.500,KG,CERTIFIED,45,3,2026-04-01 09:27:26
+EWB-26-0148,CEEW,"Set-top boxes, DVD players and home theatre units",2,1316.000,KG,CERTIFIED,40,5,2026-02-26 09:21:46
+EWB-26-0149,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,341.570,KG,CERTIFIED,50,3,2026-07-27 06:57:51
+EWB-26-0150,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,121.772,KG,CERTIFIED,28,3,2026-10-21 04:50:57
+EWB-26-0151,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",4,525.069,KG,CERTIFIED,25,7,2026-03-23 11:44:05
+EWB-26-0152,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,613.136,KG,CERTIFIED,30,3,2026-05-05 11:40:41
+EWB-26-0153,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,1049.700,KG,CERTIFIED,30,3,2026-08-15 08:55:29
+EWB-26-0154,ITEW,"Network switches, routers and 1U server chassis",1,1798.500,KG,CERTIFIED,37,3,2026-08-26 10:03:25
+EWB-26-0155,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",3,899.741,KG,CERTIFIED,20,6,2026-01-06 09:57:54
+EWB-26-0156,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,721.300,KG,CERTIFIED,50,3,2026-06-11 11:30:58
+EWB-26-0157,CEEW,"LED/LCD TV panels, 24 to 55 inch",1,1655.000,KG,CERTIFIED,40,3,2026-05-02 01:51:47
+EWB-26-0158,ITEW,"Network switches, routers and 1U server chassis",4,1220.000,KG,CERTIFIED,37,7,2026-03-02 05:01:15
+EWB-26-0159,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,519.000,KG,CERTIFIED,45,3,2026-05-13 09:10:53
+EWB-26-0160,ITEW,"Network switches, routers and 1U server chassis",1,285.600,KG,CERTIFIED,27,3,2026-09-07 15:24:37
+EWB-26-0161,ITEW,"Network switches, routers and 1U server chassis",3,1132.546,KG,CERTIFIED,27,6,2026-09-07 11:21:13
+EWB-26-0162,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,192.300,KG,CERTIFIED,23,5,2026-08-03 07:42:49
+EWB-26-0163,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,201.427,KG,CERTIFIED,30,5,2026-01-22 03:20:05
+EWB-26-0164,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,178.600,KG,CERTIFIED,25,3,2026-07-13 06:42:11
+EWB-26-0165,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,558.200,KG,CERTIFIED,45,3,2026-06-30 16:07:02
+EWB-26-0166,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,346.000,KG,CERTIFIED,50,3,2026-07-27 05:03:00
+EWB-26-0167,ITEW,"Network switches, routers and 1U server chassis",2,458.800,KG,CERTIFIED,32,5,2026-10-05 15:58:23
+EWB-26-0168,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,562.348,KG,CERTIFIED,45,3,2026-09-09 07:43:04
+EWB-26-0169,CEEW,"Set-top boxes, DVD players and home theatre units",3,672.000,KG,CERTIFIED,35,6,2026-04-18 04:16:36
+EWB-26-0170,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,772.045,KG,CERTIFIED,45,3,2026-06-01 05:16:39
+EWB-26-0171,CEEW,"LED/LCD TV panels, 24 to 55 inch",1,802.617,KG,CERTIFIED,40,3,2026-01-23 07:48:11
+EWB-26-0172,CEEW,"LED/LCD TV panels, 24 to 55 inch",1,1875.000,KG,CERTIFIED,40,3,2026-07-23 04:01:20
+EWB-26-0173,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,2988.500,KG,CERTIFIED,35,5,2026-01-02 08:42:51
+EWB-26-0174,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",3,559.000,KG,CERTIFIED,35,6,2026-09-03 11:37:30
+EWB-26-0175,ITEW,"Mobile handsets and tablets, screened for swollen batteries",4,48.000,KG,CERTIFIED,28,7,2026-03-10 10:24:42
+EWB-26-0176,ITEW,"Network switches, routers and 1U server chassis",4,1052.868,KG,CERTIFIED,32,7,2026-04-17 07:55:08
+EWB-26-0177,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,189.305,KG,CERTIFIED,28,3,2026-05-12 12:23:53
+EWB-26-0178,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,1405.562,KG,CERTIFIED,45,6,2026-08-10 16:53:09
+EWB-26-0179,CEEW,"LED/LCD TV panels, 24 to 55 inch",2,1102.000,KG,CERTIFIED,45,5,2026-09-26 07:33:18
+EWB-26-0180,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,585.917,KG,CERTIFIED,35,3,2026-08-08 03:04:01
+EWB-26-0181,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,53.613,KG,CERTIFIED,28,5,2025-12-20 09:59:35
+EWB-26-0182,ITEW,"Mobile handsets and tablets, screened for swollen batteries",4,369.500,KG,CERTIFIED,28,7,2025-12-23 05:24:06
+EWB-26-0183,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,74.000,KG,CERTIFIED,23,5,2026-08-03 13:35:51
+EWB-26-0184,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,952.900,KG,CERTIFIED,30,5,2026-02-23 09:51:47
+EWB-26-0185,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",4,538.300,KG,CERTIFIED,25,7,2025-12-24 07:23:41
+EWB-26-0186,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,202.490,KG,CERTIFIED,40,3,2026-05-12 07:06:48
+EWB-26-0187,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,1608.400,KG,CERTIFIED,25,5,2026-07-31 13:34:06
+EWB-26-0188,CEEW,"LED/LCD TV panels, 24 to 55 inch",1,1712.660,KG,CERTIFIED,35,3,2026-08-25 12:45:59
+EWB-26-0189,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,1096.000,KG,CERTIFIED,30,5,2026-07-13 11:11:12
+EWB-26-0190,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,741.000,KG,CERTIFIED,25,3,2026-02-25 09:25:47
+EWB-26-0191,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,566.000,KG,CERTIFIED,25,3,2026-06-10 06:50:50
+EWB-26-0192,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,194.200,KG,CERTIFIED,25,5,2026-07-07 11:35:14
+EWB-26-0193,ITEW,"Mobile handsets and tablets, screened for swollen batteries",4,58.284,KG,CERTIFIED,28,7,2026-03-23 07:31:58
+EWB-26-0194,ITEW,"Network switches, routers and 1U server chassis",1,1561.882,KG,CERTIFIED,37,3,2026-08-12 08:54:01
+EWB-26-0195,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,108.700,KG,CERTIFIED,28,3,2026-10-05 13:11:31
+EWB-26-0196,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,81.490,KG,CERTIFIED,30,3,2026-03-02 02:54:38
+EWB-26-0197,ITEW,"End-of-life laptops, mixed brands, batteries removed",4,1196.624,KG,CERTIFIED,30,7,2026-02-24 07:21:00
+EWB-26-0198,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,712.975,KG,CERTIFIED,45,3,2025-12-18 03:43:08
+EWB-26-0199,ITEW,"Network switches, routers and 1U server chassis",1,464.798,KG,CERTIFIED,27,3,2026-04-08 12:33:00
+EWB-26-0200,ITEW,"Network switches, routers and 1U server chassis",2,2366.700,KG,CERTIFIED,32,5,2026-06-27 06:30:51
+EWB-26-0201,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,1014.600,KG,CERTIFIED,30,5,2026-04-21 11:47:58
+EWB-26-0202,CEEW,"Set-top boxes, DVD players and home theatre units",1,1237.490,KG,RECEIVED,40,3,2026-10-26 08:28:38
+EWB-26-0203,ITEW,"Network switches, routers and 1U server chassis",2,447.500,KG,CERTIFIED,27,5,2026-05-11 04:43:30
+EWB-26-0204,CEEW,CRT televisions and monitors,2,3083.700,KG,CERTIFIED,50,5,2026-05-14 09:57:37
+EWB-26-0205,CEEW,"Set-top boxes, DVD players and home theatre units",2,978.000,KG,CERTIFIED,40,5,2026-09-11 13:13:49
+EWB-26-0206,ITEW,"Network switches, routers and 1U server chassis",1,2316.100,KG,RECEIVED,27,3,2026-11-13 16:01:09
+EWB-26-0207,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,3943.000,KG,PROCESSING,35,6,2026-10-22 07:46:53
+EWB-26-0208,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,564.678,KG,CERTIFIED,30,3,2026-05-30 15:25:41
+EWB-26-0209,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,604.000,KG,CERTIFIED,30,3,2026-02-17 07:19:07
+EWB-26-0210,ITEW,"Network switches, routers and 1U server chassis",1,1412.600,KG,CERTIFIED,32,3,2026-02-23 08:39:04
+EWB-26-0211,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,1180.000,KG,CERTIFIED,25,3,2026-06-01 12:57:33
+EWB-26-0212,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",3,383.000,KG,CERTIFIED,30,6,2026-05-19 11:28:55
+EWB-26-0213,ITEW,"Network switches, routers and 1U server chassis",1,2072.000,KG,CERTIFIED,27,3,2026-06-04 08:23:35
+EWB-26-0214,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,141.300,KG,PROCESSING,30,3,2026-11-12 10:36:21
+EWB-26-0215,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,65.000,KG,CERTIFIED,20,5,2026-04-25 11:10:53
+EWB-26-0216,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,1533.360,KG,CERTIFIED,25,3,2026-02-20 10:35:12
+EWB-26-0217,CEEW,"Set-top boxes, DVD players and home theatre units",2,350.610,KG,CERTIFIED,30,5,2026-09-14 03:11:54
+EWB-26-0218,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,435.000,KG,CERTIFIED,45,3,2026-01-22 11:04:55
+EWB-26-0219,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,837.300,KG,CERTIFIED,35,5,2026-09-14 02:51:25
+EWB-26-0220,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",4,491.700,KG,CERTIFIED,30,7,2026-03-23 04:31:16
+EWB-26-0221,ITEW,"Network switches, routers and 1U server chassis",3,786.418,KG,CERTIFIED,37,6,2026-09-24 04:03:56
+EWB-26-0222,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,700.076,KG,CERTIFIED,35,5,2026-01-09 16:54:15
+EWB-26-0223,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,814.600,KG,RECEIVED,30,3,2026-11-17 11:48:26
+EWB-26-0224,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,828.003,KG,CERTIFIED,25,3,2026-01-08 11:14:22
+EWB-26-0225,CEEW,"LED/LCD TV panels, 24 to 55 inch",2,2231.000,KG,CERTIFIED,40,5,2026-03-21 11:12:06
+EWB-26-0226,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,342.000,KG,CERTIFIED,50,3,2026-03-02 04:37:06
+EWB-26-0227,CEEW,"LED/LCD TV panels, 24 to 55 inch",2,1262.600,KG,CERTIFIED,40,5,2026-06-03 11:09:08
+EWB-26-0228,ITEW,"Network switches, routers and 1U server chassis",2,852.100,KG,CERTIFIED,32,5,2026-09-01 12:48:09
+EWB-26-0229,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,1019.000,KG,CERTIFIED,25,3,2026-09-01 07:05:47
+EWB-26-0230,CEEW,CRT televisions and monitors,3,11157.000,KG,CERTIFIED,40,6,2026-03-26 05:25:28
+EWB-26-0231,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,1050.300,KG,CERTIFIED,25,3,2026-04-13 07:49:09
+EWB-26-0232,ITEW,"Network switches, routers and 1U server chassis",1,929.000,KG,CERTIFIED,27,3,2026-01-07 11:34:48
+EWB-26-0233,ITEW,"Network switches, routers and 1U server chassis",1,809.552,KG,CERTIFIED,27,3,2026-03-20 16:10:17
+EWB-26-0234,ITEW,"Mobile handsets and tablets, screened for swollen batteries",3,188.700,KG,CERTIFIED,28,6,2026-08-10 08:05:30
+EWB-26-0235,ITEW,"Mobile handsets and tablets, screened for swollen batteries",3,210.000,KG,CERTIFIED,23,6,2026-05-07 07:44:37
+EWB-26-0236,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",4,393.900,KG,CERTIFIED,25,7,2026-05-07 12:27:43
+EWB-26-0237,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,101.000,KG,CERTIFIED,28,3,2025-12-22 09:29:54
+EWB-26-0238,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",3,650.166,KG,CERTIFIED,25,6,2026-07-10 14:25:28
+EWB-26-0239,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,321.000,KG,CERTIFIED,28,5,2026-10-30 09:28:24
+EWB-26-0240,ITEW,"Network switches, routers and 1U server chassis",3,1822.000,KG,CERTIFIED,32,6,2025-12-31 05:47:30
+EWB-26-0241,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,629.000,KG,CERTIFIED,30,5,2026-02-26 10:40:22
+EWB-26-0242,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,378.100,KG,CERTIFIED,28,5,2026-10-01 09:46:08
+EWB-26-0243,CEEW,"Set-top boxes, DVD players and home theatre units",2,141.000,KG,CERTIFIED,40,5,2026-10-07 10:43:02
+EWB-26-0244,CEEW,"LED/LCD TV panels, 24 to 55 inch",1,2032.100,KG,CERTIFIED,40,3,2026-04-09 14:34:46
+EWB-26-0245,ITEW,"Network switches, routers and 1U server chassis",4,1117.000,KG,CERTIFIED,27,7,2026-01-17 02:32:03
+EWB-26-0246,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,300.000,KG,CERTIFIED,25,5,2026-03-16 09:18:12
+EWB-26-0247,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,294.166,KG,CERTIFIED,30,3,2026-09-12 11:30:46
+EWB-26-0248,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,2310.700,KG,CERTIFIED,30,3,2026-02-07 09:19:53
+EWB-26-0249,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,73.568,KG,CERTIFIED,28,3,2026-09-12 12:22:47
+EWB-26-0250,ITEW,"Network switches, routers and 1U server chassis",4,833.000,KG,CERTIFIED,32,7,2026-03-13 12:57:03
+EWB-26-0251,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,65.359,KG,CERTIFIED,30,3,2026-08-03 08:05:58
+EWB-26-0252,CEEW,"Set-top boxes, DVD players and home theatre units",2,658.178,KG,CERTIFIED,35,5,2026-09-15 11:02:50
+EWB-26-0253,CEEW,CRT televisions and monitors,1,3297.986,KG,CERTIFIED,45,3,2026-03-18 07:43:59
+EWB-26-0254,CEEW,"LED/LCD TV panels, 24 to 55 inch",2,2021.900,KG,CERTIFIED,45,5,2026-06-05 11:48:20
+EWB-26-0255,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,714.800,KG,CERTIFIED,25,5,2026-05-19 12:51:09
+EWB-26-0256,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,181.143,KG,CERTIFIED,33,3,2026-04-16 03:27:28
+EWB-26-0257,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,451.386,KG,UNDER_INVESTIGATION,30,5,2026-10-29 06:00:20
+EWB-26-0258,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,1370.000,KG,CERTIFIED,35,5,2026-07-22 14:41:00
+EWB-26-0259,CEEW,CRT televisions and monitors,3,5627.104,KG,CERTIFIED,45,6,2026-05-11 08:47:34
+EWB-26-0260,ITEW,"Network switches, routers and 1U server chassis",1,1274.456,KG,CERTIFIED,27,3,2026-02-02 15:00:09
+EWB-26-0261,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,200.898,KG,CERTIFIED,40,3,2026-04-21 07:59:52
+EWB-26-0262,ITEW,"Network switches, routers and 1U server chassis",2,761.090,KG,CERTIFIED,27,5,2026-04-18 14:46:26
+EWB-26-0263,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",4,410.200,KG,CERTIFIED,25,7,2026-05-05 12:21:41
+EWB-26-0264,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,1251.900,KG,CERTIFIED,35,3,2026-02-20 06:32:11
+EWB-26-0265,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,1538.278,KG,CERTIFIED,40,6,2026-01-31 08:53:51
+EWB-26-0266,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,861.480,KG,CERTIFIED,30,5,2026-06-12 05:51:54
+EWB-26-0267,ITEW,"Network switches, routers and 1U server chassis",1,1901.000,KG,CERTIFIED,27,3,2026-08-17 12:15:36
+EWB-26-0268,CEEW,"Set-top boxes, DVD players and home theatre units",3,501.000,KG,CERTIFIED,40,6,2026-07-11 14:35:52
+EWB-26-0269,ITEW,"End-of-life laptops, mixed brands, batteries removed",4,913.000,KG,CERTIFIED,30,7,2026-03-09 14:06:04
+EWB-26-0270,CEEW,"LED/LCD TV panels, 24 to 55 inch",1,802.700,KG,CERTIFIED,40,3,2026-08-24 13:02:51
+EWB-26-0271,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,4454.000,KG,CERTIFIED,35,6,2026-09-25 06:13:06
+EWB-26-0272,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,453.000,KG,CERTIFIED,50,3,2026-08-26 07:57:49
+EWB-26-0273,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,741.000,KG,CERTIFIED,25,5,2026-08-03 05:08:48
+EWB-26-0274,ITEW,"End-of-life laptops, mixed brands, batteries removed",3,1315.000,KG,CERTIFIED,30,6,2026-01-26 13:31:08
+EWB-26-0275,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,319.900,KG,CERTIFIED,45,3,2026-04-20 09:12:19
+EWB-26-0276,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,646.330,KG,PROCESSED,25,3,2026-11-09 12:40:23
+EWB-26-0277,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",4,589.000,KG,CERTIFIED,20,7,2026-04-24 08:15:49
+EWB-26-0278,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",4,1167.000,KG,CERTIFIED,30,7,2026-04-22 10:57:07
+EWB-26-0279,CEEW,CRT televisions and monitors,3,9245.125,KG,CERTIFIED,40,6,2026-04-06 07:25:51
+EWB-26-0280,CEEW,"Set-top boxes, DVD players and home theatre units",1,1164.000,KG,CERTIFIED,40,3,2025-12-22 03:58:41
+EWB-26-0281,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",3,2627.000,KG,CERTIFIED,30,6,2025-12-24 02:31:17
+EWB-26-0282,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,1425.800,KG,CERTIFIED,30,5,2026-03-27 09:24:42
+EWB-26-0283,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,85.500,KG,RECEIVED,28,5,2026-11-17 14:04:05
+EWB-26-0284,CEEW,CRT televisions and monitors,1,3770.000,KG,CERTIFIED,45,3,2026-01-08 11:29:01
+EWB-26-0285,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",3,523.000,KG,CERTIFIED,25,6,2026-05-16 06:54:16
+EWB-26-0286,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,429.400,KG,CERTIFIED,30,5,2026-03-14 07:14:39
+EWB-26-0287,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",4,845.900,KG,CERTIFIED,25,7,2026-04-13 06:11:43
+EWB-26-0288,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",2,301.000,KG,CERTIFIED,30,5,2026-08-06 08:48:32
+EWB-26-0289,CEEW,"LED/LCD TV panels, 24 to 55 inch",2,1983.600,KG,CERTIFIED,40,5,2026-08-03 14:45:38
+EWB-26-0290,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,280.000,KG,CERTIFIED,33,5,2026-03-16 07:31:26
+EWB-26-0291,CEEW,CRT televisions and monitors,2,5316.165,KG,CERTIFIED,45,5,2026-01-12 09:52:56
+EWB-26-0292,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,1330.000,KG,CERTIFIED,30,3,2026-10-08 08:18:42
+EWB-26-0293,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,525.800,KG,CERTIFIED,30,3,2026-01-31 13:05:55
+EWB-26-0294,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,2114.000,KG,RECEIVED,45,6,2026-11-16 05:30:35
+EWB-26-0295,ITEW,"Network switches, routers and 1U server chassis",1,543.312,KG,CERTIFIED,27,3,2026-09-19 11:40:49
+EWB-26-0296,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,201.600,KG,CERTIFIED,28,3,2026-05-02 06:15:34
+EWB-26-0297,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",4,89.830,KG,CERTIFIED,30,7,2026-01-06 08:42:47
+EWB-26-0298,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,892.400,KG,CERTIFIED,30,5,2026-06-15 11:53:21
+EWB-26-0299,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,115.300,KG,CERTIFIED,40,3,2026-09-12 06:54:37
+EWB-26-0300,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,1043.519,KG,CERTIFIED,30,3,2026-02-24 11:00:50
+EWB-26-0301,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,351.000,KG,CERTIFIED,23,5,2026-03-14 10:31:57
+EWB-26-0302,CEEW,CRT televisions and monitors,1,1917.882,KG,UNDER_INVESTIGATION,50,3,2026-10-31 15:26:20
+EWB-26-0303,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,178.881,KG,CERTIFIED,28,3,2026-09-23 05:32:51
+EWB-26-0304,ITEW,"Mobile handsets and tablets, screened for swollen batteries",4,347.984,KG,CERTIFIED,28,7,2026-03-23 10:10:25
+EWB-26-0305,ITEW,"Mobile handsets and tablets, screened for swollen batteries",4,389.000,KG,CERTIFIED,28,7,2026-03-19 01:48:49
+EWB-26-0306,ITEW,"Network switches, routers and 1U server chassis",1,442.400,KG,CERTIFIED,27,3,2026-10-24 05:49:10
+EWB-26-0307,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,638.314,KG,CERTIFIED,45,3,2026-07-18 12:08:22
+EWB-26-0308,CEEW,CRT televisions and monitors,1,4950.800,KG,RECEIVED,45,3,2026-10-07 11:32:51
+EWB-26-0309,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,512.631,KG,CERTIFIED,40,3,2025-12-17 11:13:30
+EWB-26-0310,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",3,169.000,KG,CERTIFIED,20,6,2026-03-09 07:58:14
+EWB-26-0311,CEEW,"Set-top boxes, DVD players and home theatre units",3,178.000,KG,CERTIFIED,30,6,2026-07-04 05:56:32
+EWB-26-0312,CEEW,CRT televisions and monitors,3,8664.000,KG,CERTIFIED,50,6,2026-02-09 08:51:54
+EWB-26-0313,CEEW,CRT televisions and monitors,3,11805.400,KG,CERTIFIED,50,6,2026-01-28 10:49:40
+EWB-26-0314,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,343.590,KG,CERTIFIED,28,5,2025-12-20 13:20:16
+EWB-26-0315,CEEW,"Set-top boxes, DVD players and home theatre units",2,1178.000,KG,PROCESSED,35,5,2026-10-29 09:09:33
+EWB-26-0316,CEEW,"LED/LCD TV panels, 24 to 55 inch",1,2452.000,KG,CERTIFIED,40,3,2026-09-17 08:11:17
+EWB-26-0317,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,778.900,KG,CERTIFIED,45,3,2026-02-20 08:56:54
+EWB-26-0318,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,1604.600,KG,CERTIFIED,30,3,2026-02-17 15:19:09
+EWB-26-0319,ITEW,"Network switches, routers and 1U server chassis",2,940.800,KG,CERTIFIED,32,5,2026-04-13 08:45:56
+EWB-26-0320,ITEW,"Network switches, routers and 1U server chassis",1,1930.170,KG,CERTIFIED,32,3,2026-02-26 10:32:06
+EWB-26-0321,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,1102.880,KG,CERTIFIED,25,3,2026-05-04 04:54:34
+EWB-26-0322,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",3,812.489,KG,CERTIFIED,25,6,2026-05-08 11:01:49
+EWB-26-0323,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,362.500,KG,CERTIFIED,35,3,2026-08-24 04:04:05
+EWB-26-0324,ITEW,"Network switches, routers and 1U server chassis",1,1150.300,KG,CERTIFIED,27,3,2026-10-03 03:17:40
+EWB-26-0325,CEEW,"Set-top boxes, DVD players and home theatre units",1,965.983,KG,CERTIFIED,35,3,2026-08-18 13:19:44
+EWB-26-0326,CEEW,CRT televisions and monitors,3,8269.166,KG,CERTIFIED,40,6,2026-03-18 10:05:04
+EWB-26-0327,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,914.300,KG,CERTIFIED,30,3,2026-10-19 04:02:31
+EWB-26-0328,CEEW,CRT televisions and monitors,2,4400.012,KG,CERTIFIED,40,5,2026-03-17 11:47:34
+EWB-26-0329,CEEW,"Set-top boxes, DVD players and home theatre units",1,448.400,KG,CERTIFIED,40,3,2026-02-06 16:14:51
+EWB-26-0330,ITEW,"Network switches, routers and 1U server chassis",2,537.000,KG,CERTIFIED,32,5,2026-10-12 09:49:58
+EWB-26-0331,CEEW,CRT televisions and monitors,2,3250.700,KG,CERTIFIED,50,5,2026-10-01 11:28:27
+EWB-26-0332,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,447.904,KG,CERTIFIED,25,3,2026-10-22 08:38:39
+EWB-26-0333,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,978.400,KG,CERTIFIED,35,5,2026-09-02 11:56:05
+EWB-26-0334,CEEW,"Set-top boxes, DVD players and home theatre units",3,405.000,KG,CERTIFIED,30,6,2026-09-28 12:33:53
+EWB-26-0335,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,564.875,KG,CERTIFIED,45,3,2026-07-07 09:49:07
+EWB-26-0336,CEEW,"Set-top boxes, DVD players and home theatre units",3,763.130,KG,CERTIFIED,35,6,2026-05-25 12:02:02
+EWB-26-0337,CEEW,CRT televisions and monitors,2,2758.000,KG,PROCESSED,40,5,2026-11-02 10:29:02
+EWB-26-0338,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,485.000,KG,CERTIFIED,50,3,2026-06-12 04:27:30
+EWB-26-0339,ITEW,"Network switches, routers and 1U server chassis",1,723.875,KG,CERTIFIED,27,3,2026-05-01 09:16:47
+EWB-26-0340,CEEW,"Set-top boxes, DVD players and home theatre units",3,1037.000,KG,CERTIFIED,35,6,2026-01-03 08:25:14
+EWB-26-0341,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,326.407,KG,CERTIFIED,33,5,2026-01-27 10:12:18
+EWB-26-0342,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,577.000,KG,CERTIFIED,30,5,2026-06-24 16:17:21
+EWB-26-0343,ITEW,"Network switches, routers and 1U server chassis",1,2316.320,KG,CERTIFIED,32,3,2026-10-16 09:46:25
+EWB-26-0344,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,1426.700,KG,CERTIFIED,35,3,2026-06-19 09:05:24
+EWB-26-0345,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,701.832,KG,CERTIFIED,25,5,2026-02-23 13:11:39
+EWB-26-0346,ITEW,"End-of-life laptops, mixed brands, batteries removed",4,976.900,KG,CERTIFIED,35,7,2026-03-16 10:33:26
+EWB-26-0347,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,438.000,KG,CERTIFIED,30,3,2026-05-20 09:57:06
+EWB-26-0348,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,1011.800,KG,CERTIFIED,25,5,2026-09-19 09:12:52
+EWB-26-0349,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,640.800,KG,CERTIFIED,30,3,2026-09-22 07:41:22
+EWB-26-0350,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,1878.000,KG,CERTIFIED,35,3,2026-07-29 12:58:35
+EWB-26-0351,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",4,773.800,KG,CERTIFIED,25,7,2026-04-10 05:08:14
+EWB-26-0352,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,317.100,KG,CERTIFIED,23,5,2026-10-12 09:31:00
+EWB-26-0353,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,925.934,KG,CERTIFIED,35,6,2026-04-07 11:16:34
+EWB-26-0354,ITEW,"Network switches, routers and 1U server chassis",1,531.300,KG,CERTIFIED,32,3,2026-06-01 12:22:57
+EWB-26-0355,ITEW,"Network switches, routers and 1U server chassis",1,434.751,KG,CERTIFIED,32,3,2026-03-10 06:24:47
+EWB-26-0356,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,387.864,KG,CERTIFIED,28,3,2026-01-13 12:57:21
+EWB-26-0357,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,2441.200,KG,CERTIFIED,30,3,2026-05-23 12:24:55
+EWB-26-0358,CEEW,CRT televisions and monitors,2,1366.000,KG,UNDER_INVESTIGATION,50,5,2026-11-13 03:13:47
+EWB-26-0359,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",2,2091.000,KG,CERTIFIED,35,5,2026-07-06 11:44:59
+EWB-26-0360,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,622.300,KG,CERTIFIED,50,3,2026-08-28 09:56:04
+EWB-26-0361,CEEW,"Set-top boxes, DVD players and home theatre units",3,700.000,KG,CERTIFIED,40,6,2026-07-21 04:16:06
+EWB-26-0362,CEEW,"Set-top boxes, DVD players and home theatre units",2,437.000,KG,CERTIFIED,35,5,2026-04-20 04:42:50
+EWB-26-0363,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,350.967,KG,CERTIFIED,45,3,2026-03-25 16:27:00
+EWB-26-0364,ITEW,"Mobile handsets and tablets, screened for swollen batteries",3,88.500,KG,RECEIVED,23,6,2026-11-16 12:41:05
+EWB-26-0365,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,1216.300,KG,CERTIFIED,25,3,2026-08-24 10:59:12
+EWB-26-0366,ITEW,"End-of-life laptops, mixed brands, batteries removed",4,604.167,KG,CERTIFIED,30,7,2026-01-24 10:05:21
+EWB-26-0367,BATTERY,Spent Li-ion battery packs (laptop packs and power banks),1,147.000,KG,CERTIFIED,50,3,2026-04-21 05:28:12
+EWB-26-0368,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,304.530,KG,CERTIFIED,23,3,2026-07-06 10:14:33
+EWB-26-0369,CEEW,CRT televisions and monitors,3,8675.000,KG,CERTIFIED,45,6,2026-01-12 06:11:24
+EWB-26-0370,ITEW,"End-of-life laptops, mixed brands, batteries removed",3,1286.000,KG,CERTIFIED,30,6,2026-10-05 09:14:24
+EWB-26-0371,CEEW,"Set-top boxes, DVD players and home theatre units",3,317.000,KG,CERTIFIED,35,6,2026-04-10 12:25:54
+EWB-26-0372,ITEW,"Mobile handsets and tablets, screened for swollen batteries",3,285.000,KG,CERTIFIED,23,6,2026-04-13 05:12:25
+EWB-26-0373,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,304.000,KG,CERTIFIED,28,3,2026-10-20 11:18:44
+EWB-26-0374,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,3111.100,KG,CERTIFIED,40,6,2026-08-21 09:36:32
+EWB-26-0375,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,1135.068,KG,CERTIFIED,25,3,2026-04-21 11:36:11
+EWB-26-0376,CEEW,CRT televisions and monitors,3,11569.400,KG,CERTIFIED,50,6,2026-03-09 14:10:20
+EWB-26-0377,ITEW,"Network switches, routers and 1U server chassis",1,889.000,KG,CERTIFIED,27,3,2026-10-01 15:09:04
+EWB-26-0378,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,84.600,KG,CERTIFIED,33,3,2026-04-02 10:48:00
+EWB-26-0379,ITEW,"Network switches, routers and 1U server chassis",2,1252.000,KG,CERTIFIED,27,5,2026-07-20 12:10:21
+EWB-26-0380,ITEW,"Network switches, routers and 1U server chassis",1,1641.000,KG,CERTIFIED,27,3,2026-10-06 09:29:06
+EWB-26-0381,CEEW,"LED/LCD TV panels, 24 to 55 inch",3,1013.406,KG,CERTIFIED,40,6,2026-08-26 06:47:27
+EWB-26-0382,CEEW,"Set-top boxes, DVD players and home theatre units",3,403.736,KG,CERTIFIED,35,6,2026-05-11 07:34:50
+EWB-26-0383,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,535.000,KG,CERTIFIED,20,3,2026-04-11 15:32:58
+EWB-26-0384,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,367.000,KG,CERTIFIED,20,3,2026-10-12 13:18:42
+EWB-26-0385,ITEW,"Mobile handsets and tablets, screened for swollen batteries",3,226.039,KG,CERTIFIED,23,6,2026-09-07 09:29:33
+EWB-26-0386,ITEW,"Network switches, routers and 1U server chassis",2,2067.000,KG,CERTIFIED,32,5,2025-12-26 10:47:59
+EWB-26-0387,ITEW,"End-of-life laptops, mixed brands, batteries removed",1,1471.194,KG,CERTIFIED,35,3,2026-08-10 12:32:48
+EWB-26-0388,ITEW,"Desktop CPUs, keyboards and mice from corporate IT refresh",1,842.000,KG,CERTIFIED,30,3,2026-07-01 13:40:29
+EWB-26-0389,ITEW,"End-of-life laptops, mixed brands, batteries removed",2,1421.000,KG,CERTIFIED,25,5,2026-03-10 11:44:03
+EWB-26-0390,CEEW,CRT televisions and monitors,1,4028.000,KG,CERTIFIED,45,3,2026-10-07 08:53:10
+EWB-26-0391,ITEW,"Loose printed circuit boards (motherboards, RAM sticks)",1,280.400,KG,CERTIFIED,30,3,2026-03-23 08:50:38
+EWB-26-0392,CEEW,CRT televisions and monitors,3,4777.000,KG,CERTIFIED,50,6,2026-05-02 02:03:31
+EWB-26-0393,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,68.909,KG,RECEIVED,28,3,2026-11-17 07:50:03
+EWB-26-0394,ITEW,"Mobile handsets and tablets, screened for swollen batteries",4,280.400,KG,CERTIFIED,28,7,2026-05-09 10:11:38
+EWB-26-0395,CEEW,CRT televisions and monitors,3,4655.000,KG,CERTIFIED,50,6,2026-07-06 14:12:58
+EWB-26-0396,ITEW,"Network switches, routers and 1U server chassis",1,1150.800,KG,CERTIFIED,27,3,2026-08-15 12:15:35
+EWB-26-0397,CEEW,"Set-top boxes, DVD players and home theatre units",1,527.702,KG,CERTIFIED,30,3,2026-07-25 04:43:16
+EWB-26-0398,ITEW,"Mobile handsets and tablets, screened for swollen batteries",1,255.800,KG,CERTIFIED,23,3,2026-05-06 13:18:36
+EWB-26-0399,ITEW,"Mobile handsets and tablets, screened for swollen batteries",2,366.542,KG,CERTIFIED,33,5,2026-09-10 12:58:18
+EWB-26-0400,CEEW,"Set-top boxes, DVD players and home theatre units",1,633.918,KG,CERTIFIED,40,3,2026-08-21 12:54:54

@@ -1,0 +1,32 @@
+E-WasteTrace - sample documents for the OCR demo
+================================================
+All documents match real batches in the seeded data. Easiest: log in as the
+auditor (nandini.rao@sterlingaudit.in / Demo@1234), open the batch, go to the
+Evidence tab -> Upload document, pick the type and the event shown below.
+
+File                                         Batch        Document type        Attach to event
+01_weighbridge_slip_EWB-26-1002.png          EWB-26-1002  Weighbridge slip     Receiving
+02_collection_receipt_EWB-26-1002.pdf        EWB-26-1002  Collection receipt   Collection
+03_transport_manifest_EWB-26-1002.pdf        EWB-26-1002  Transport manifest   Transportation
+04_receiving_report_EWB-26-1003.png          EWB-26-1003  Receiving report     Receiving
+05_processing_report_EWB-26-1003.pdf         EWB-26-1003  Processing report    Batch-level (or a Recovery event)
+06_epr_certificate_EWB-26-1001.pdf           EWB-26-1001  EPR certificate      Certification
+07_weighbridge_slip_scanned_EWB-26-1001.jpg  EWB-26-1001  Weighbridge slip     Receiving
+
+Best demo (2 minutes)
+1. Upload 01 to EWB-26-1002, Receiving event. OCR reads NET 500 kg, gross, tare,
+   date and slip number, but misses the vehicle number.
+2. Click "Review & correct values", type KA05MN4821 for vehicle, Save.
+3. The system raises an EVIDENCE_VALUE_MISMATCH finding: the slip says 500 kg,
+   the recorded receiving quantity is 470 kg. Open "Where did it go?" to show it.
+4. Click "Verify hash" on the same file: MATCH (unchanged since upload).
+5. Upload 01 again to any other batch: flagged as the same file (duplicate hash).
+
+Notes
+- PNG/JPG files go through Tesseract OCR (install Tesseract and set TESSERACT_CMD
+  in backend\.env). PDFs are read from their text layer, so they work even
+  without Tesseract.
+- 07 is a rotated, noisy "scan": OCR still reads it but misses the tare value,
+  a good example of why the user reviews OCR values before saving.
+- Every document carries the footer "Synthetic test document" - the companies
+  and numbers are fictional.

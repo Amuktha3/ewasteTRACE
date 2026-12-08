@@ -1,0 +1,449 @@
+[
+ {
+  "code": "SC01",
+  "title": "Happy path - every stage matches, full evidence, certified and claimed",
+  "batches": [
+   "EWB-26-1001"
+  ],
+  "expect": "No findings. All evidence integrity MATCH. Certificate FULLY_CLAIMED. Latest risk_score = 0.0000 (LOW boundary)."
+ },
+ {
+  "code": "SC02",
+  "title": "Headline 30 kg discrepancy (500 -> 500 -> 470)",
+  "batches": [
+   "EWB-26-1002"
+  ],
+  "expect": "QUANTITY_MISMATCH HIGH on the RECEIVING event, difference -30.000; investigation IN_PROGRESS; risk history rises across three assessments."
+ },
+ {
+  "code": "SC03",
+  "title": "Discrepancy first appears at the TRANSPORTATION stage (800 -> 760 -> 760)",
+  "batches": [
+   "EWB-26-1003"
+  ],
+  "expect": "Where-Did-It-Go should point to TRANSPORTATION, not RECEIVING. Finding ESCALATED."
+ },
+ {
+  "code": "SC04",
+  "title": "Variance inside tolerance (1200 -> 1195.500, 0.375%)",
+  "batches": [
+   "EWB-26-1004"
+  ],
+  "expect": "Negative control: NO finding should be raised."
+ },
+ {
+  "code": "SC05",
+  "title": "Exactly at the 1.000% tolerance boundary (1000 -> 990)",
+  "batches": [
+   "EWB-26-1005"
+  ],
+  "expect": "Rule is \"difference > 1%\", so NO finding. Latest risk_score = 0.3500 -> MEDIUM (boundary of the view)."
+ },
+ {
+  "code": "SC06",
+  "title": "Quantity GAIN - more received than shipped (+24 kg)",
+  "batches": [
+   "EWB-26-1006"
+  ],
+  "expect": "Verifier must use absolute difference; finding RESOLVED as tare error."
+ },
+ {
+  "code": "SC07",
+  "title": "Missing lifecycle stage - collection jumps straight to receiving",
+  "batches": [
+   "EWB-26-1007"
+  ],
+  "expect": "MISSING_EVENT MEDIUM, OPEN. Latest risk_score = 0.6500 -> HIGH (boundary)."
+ },
+ {
+  "code": "SC08",
+  "title": "Receiving timestamp earlier than transport departure (AM/PM error)",
+  "batches": [
+   "EWB-26-1008"
+  ],
+  "expect": "TIMESTAMP_INCONSISTENCY, RESOLVED as DATA_ENTRY_ERROR; audit log carries old/new JSON."
+ },
+ {
+  "code": "SC09",
+  "title": "Future-dated event (processing on 2026-12-02)",
+  "batches": [
+   "EWB-26-1009"
+  ],
+  "expect": "TIMESTAMP_INCONSISTENCY LOW. Status logic must ignore events after NOW."
+ },
+ {
+  "code": "SC10",
+  "title": "Event recorded before the batch was created (late registration)",
+  "batches": [
+   "EWB-26-1010"
+  ],
+  "expect": "Finding DISMISSED - legitimate."
+ },
+ {
+  "code": "SC11",
+  "title": "Balanced split 500 -> 300 + 200",
+  "batches": [
+   "EWB-26-1011",
+   "EWB-26-1012",
+   "EWB-26-1013"
+  ],
+  "expect": "Lineage sums match; parent status SPLIT; children have no COLLECTION events of their own."
+ },
+ {
+  "code": "SC12",
+  "title": "Split with unaccounted quantity 1000 -> 600 + 350",
+  "batches": [
+   "EWB-26-1014",
+   "EWB-26-1015",
+   "EWB-26-1016"
+  ],
+  "expect": "INVALID_LINEAGE HIGH, -50.000."
+ },
+ {
+  "code": "SC13",
+  "title": "Merge of two batches from different collectors (249.4 + 179.8 -> 429.2)",
+  "batches": [
+   "EWB-26-1017",
+   "EWB-26-1018",
+   "EWB-26-1019"
+  ],
+  "expect": "Merged batch source_organization_id is the recycler (9) - it was created at the plant. Lineage balanced."
+ },
+ {
+  "code": "SC14",
+  "title": "Merge transfers more than the parent holds (320 of 300)",
+  "batches": [
+   "EWB-26-1020",
+   "EWB-26-1021",
+   "EWB-26-1022"
+  ],
+  "expect": "INVALID_LINEAGE CRITICAL, OPEN."
+ },
+ {
+  "code": "SC15",
+  "title": "Multi-level lineage: split, then one child merged with another batch",
+  "batches": [
+   "EWB-26-1023",
+   "EWB-26-1024",
+   "EWB-26-1025",
+   "EWB-26-1026",
+   "EWB-26-1027"
+  ],
+  "expect": "Recursive CTE from the grandchild must reach both original collected batches."
+ },
+ {
+  "code": "SC16",
+  "title": "Lineage cycle (A -> B -> A)",
+  "batches": [
+   "EWB-26-1028",
+   "EWB-26-1029"
+  ],
+  "expect": "Recursive lineage queries need a cycle guard. INVALID_LINEAGE HIGH."
+ },
+ {
+  "code": "SC17",
+  "title": "Mass-balance gap at processing (~60 kg unexplained)",
+  "batches": [
+   "EWB-26-1030"
+  ],
+  "expect": "MASS_BALANCE HIGH."
+ },
+ {
+  "code": "SC18",
+  "title": "Clean mass balance (0.5% process loss)",
+  "batches": [
+   "EWB-26-1031"
+  ],
+  "expect": "Negative control: NO MASS_BALANCE finding."
+ },
+ {
+  "code": "SC19",
+  "title": "Recovery exceeds input (impossible mass balance)",
+  "batches": [
+   "EWB-26-1032"
+  ],
+  "expect": "MASS_BALANCE CRITICAL, positive difference."
+ },
+ {
+  "code": "SC20",
+  "title": "One certificate claimed for two batches, total > certified quantity",
+  "batches": [
+   "EWB-26-1033",
+   "EWB-26-1034"
+  ],
+  "expect": "Both claims retained; second FLAGGED. DUPLICATE_CERTIFICATE_CLAIM + CERTIFICATE_OVERCLAIM."
+ },
+ {
+  "code": "SC21",
+  "title": "Exact duplicate claim row (double submit)",
+  "batches": [
+   "EWB-26-1035"
+  ],
+  "expect": "Duplicate retained with REJECTED status; finding DISMISSED."
+ },
+ {
+  "code": "SC22",
+  "title": "Claim against an expired certificate (issued before the data window)",
+  "batches": [
+   "EWB-26-1036"
+  ],
+  "expect": "INVALID_CERTIFICATE; cert issue_date 2025-06-10."
+ },
+ {
+  "code": "SC23",
+  "title": "Claim against a revoked certificate",
+  "batches": [
+   "EWB-26-1037"
+  ],
+  "expect": "INVALID_CERTIFICATE HIGH, ESCALATED."
+ },
+ {
+  "code": "SC24",
+  "title": "Same certificate number from two different issuers",
+  "batches": [
+   "EWB-26-1038",
+   "EWB-26-1039"
+  ],
+  "expect": "Allowed by UNIQUE(certificate_number, issuing_organization_id); flagged for review."
+ },
+ {
+  "code": "SC25",
+  "title": "One certificate covering two batches; claims sum EXACTLY to certified (1200 + 800 = 2000)",
+  "batches": [
+   "EWB-26-1040",
+   "EWB-26-1041"
+  ],
+  "expect": "Boundary: NO overclaim finding. Certificate FULLY_CLAIMED."
+ },
+ {
+  "code": "SC26",
+  "title": "Single claim exceeds certified quantity",
+  "batches": [
+   "EWB-26-1042"
+  ],
+  "expect": "CERTIFICATE_OVERCLAIM HIGH."
+ },
+ {
+  "code": "SC27",
+  "title": "Facility capacity exceeded across three batches in one month",
+  "batches": [
+   "EWB-26-1043",
+   "EWB-26-1044",
+   "EWB-26-1045"
+  ],
+  "expect": "Aggregate RECEIVING at facility 7 for Oct-2026 > 2000 kg. Finding on the batch that crossed the limit."
+ },
+ {
+  "code": "SC28",
+  "title": "Facility load EXACTLY at capacity (1200 + 800 = 2000 kg in Sep-2026)",
+  "batches": [
+   "EWB-26-1046",
+   "EWB-26-1047"
+  ],
+  "expect": "Boundary: NO capacity finding."
+ },
+ {
+  "code": "SC29",
+  "title": "Material category not authorized at the receiving facility (batteries at ITEW plant)",
+  "batches": [
+   "EWB-26-1048"
+  ],
+  "expect": "Two RECEIVING events (wrong facility, then right one) and an internal transfer with NULL vehicle by the recycler itself."
+ },
+ {
+  "code": "SC30",
+  "title": "Batch received at a facility after its authorization expired",
+  "batches": [
+   "EWB-26-1049",
+   "EWB-26-1050"
+  ],
+  "expect": "EWB-26-1049 (April) is valid; EWB-26-1050 (August) is not -> EXPIRED_AUTHORIZATION, batch ON_HOLD."
+ },
+ {
+  "code": "SC31",
+  "title": "Batch created by an active user of a SUSPENDED organization",
+  "batches": [
+   "EWB-26-1051"
+  ],
+  "expect": "SUSPENDED_STAKEHOLDER; user-created (source USER) recommendation."
+ },
+ {
+  "code": "SC32",
+  "title": "Evidence file modified after upload (SHA-256 mismatch)",
+  "batches": [
+   "EWB-26-1052"
+  ],
+  "expect": "Recompute sha256(file_body) from MongoDB != EVIDENCE.sha256_hash. integrity_status MISMATCH. CRITICAL."
+ },
+ {
+  "code": "SC33",
+  "title": "Receiving event with no supporting evidence",
+  "batches": [
+   "EWB-26-1053"
+  ],
+  "expect": "MISSING_EVIDENCE MEDIUM, recommendation PENDING."
+ },
+ {
+  "code": "SC34",
+  "title": "OCR value disagrees with recorded event; OCR misreads corrected by reviewer",
+  "batches": [
+   "EWB-26-1054"
+  ],
+  "expect": "Mongo: extracted_fields.quantity='4B5', reviewed_fields.quantity='485', corrections[] populated."
+ },
+ {
+  "code": "SC35",
+  "title": "OCR failed on a handwritten receipt - fields entered manually",
+  "batches": [
+   "EWB-26-1055"
+  ],
+  "expect": "ocr_status FAILED; Mongo ocr.reviewed_fields filled, extracted_fields empty."
+ },
+ {
+  "code": "SC36",
+  "title": "Evidence linked to the batch only (event_id NULL)",
+  "batches": [
+   "EWB-26-1056"
+  ],
+  "expect": "Two evidence rows with NULL event_id; PHOTO has ocr_status NOT_APPLICABLE."
+ },
+ {
+  "code": "SC37",
+  "title": "Same document re-used for two batches (identical SHA-256)",
+  "batches": [
+   "EWB-26-1057",
+   "EWB-26-1058"
+  ],
+  "expect": "GROUP BY sha256_hash HAVING COUNT(DISTINCT batch_id) > 1."
+ },
+ {
+  "code": "SC38",
+  "title": "Unit-of-measure inconsistency (UNITS vs KG)",
+  "batches": [
+   "EWB-26-1059"
+  ],
+  "expect": "Quantity comparisons must check unit first."
+ },
+ {
+  "code": "SC39",
+  "title": "Very small batch (0.850 kg)",
+  "batches": [
+   "EWB-26-1060"
+  ],
+  "expect": "Precision at 3 decimals end to end; certificate issued for 0.850 kg (no flooring below 1 kg)."
+ },
+ {
+  "code": "SC40",
+  "title": "Very large batch moved on three trucks (18,500 kg CRT)",
+  "batches": [
+   "EWB-26-1061"
+  ],
+  "expect": "Several TRANSPORTATION/RECEIVING events per batch - verification must SUM by stage. Two partial claims."
+ },
+ {
+  "code": "SC41",
+  "title": "Three-decimal quantities (1234.567 -> 1233.982)",
+  "batches": [
+   "EWB-26-1062"
+  ],
+  "expect": "DECIMAL(12,3) round-trip; 0.047% difference, no finding."
+ },
+ {
+  "code": "SC42",
+  "title": "Two events with IDENTICAL timestamps (collection = transport)",
+  "batches": [
+   "EWB-26-1063"
+  ],
+  "expect": "Ordering rule must be <=, not <. No finding."
+ },
+ {
+  "code": "SC43",
+  "title": "Lifecycle crosses the year boundary (31-Dec 23:48 -> 01-Jan)",
+  "batches": [
+   "EWB-26-1064"
+  ],
+  "expect": "Monthly/annual reports must not drop or double count it."
+ },
+ {
+  "code": "SC44",
+  "title": "Transport record without a vehicle number; batch with zero evidence",
+  "batches": [
+   "EWB-26-1065"
+  ],
+  "expect": "INCOMPLETE_RECORD + MISSING_EVIDENCE; recommendation EXPIRED (older than 14 days, no action)."
+ },
+ {
+  "code": "SC45",
+  "title": "Same vehicle in two places at overlapping times",
+  "batches": [
+   "EWB-26-1066",
+   "EWB-26-1067"
+  ],
+  "expect": "VEHICLE_CONFLICT HIGH. Latest risk_score = 0.8500 -> CRITICAL (boundary)."
+ },
+ {
+  "code": "SC46",
+  "title": "Batch stalled in transit for ~40 days",
+  "batches": [
+   "EWB-26-1068"
+  ],
+  "expect": "Status IN_TRANSIT; high delay_probability; OVERDUE_STAGE."
+ },
+ {
+  "code": "SC47",
+  "title": "Received but not processed - predicted delay",
+  "batches": [
+   "EWB-26-1069"
+  ],
+  "expect": "delay_probability 0.91, predicted_delay_days > 0, risk MEDIUM: delay != fraud risk."
+ },
+ {
+  "code": "SC48",
+  "title": "Large shortfall (22%) - suspected diversion, batch ON_HOLD",
+  "batches": [
+   "EWB-26-1070"
+  ],
+  "expect": "CRITICAL; latest risk_score = 1.0000 (upper bound)."
+ },
+ {
+  "code": "SC49",
+  "title": "False positives: one RESOLVED (calibration, root cause at COLLECTION), one DISMISSED",
+  "batches": [
+   "EWB-26-1071",
+   "EWB-26-1072"
+  ],
+  "expect": "root_cause_stage can differ from the stage where the mismatch appeared. Rejected recommendation."
+ },
+ {
+  "code": "SC50",
+  "title": "Investigation reassigned, closed inconclusive, then reopened",
+  "batches": [
+   "EWB-26-1073"
+  ],
+  "expect": "Three INVESTIGATION rows for one finding; first assignee is now inactive."
+ },
+ {
+  "code": "SC51",
+  "title": "Zero-quantity receiving (load rejected) and return trip",
+  "batches": [
+   "EWB-26-1074"
+  ],
+  "expect": "quantity = 0 allowed by CHECK (>= 0); batch REJECTED."
+ },
+ {
+  "code": "SC52",
+  "title": "Batch just created - no events, no evidence, no risk assessment yet",
+  "batches": [
+   "EWB-26-1075"
+  ],
+  "expect": "LEFT JOINs must handle NULLs."
+ },
+ {
+  "code": "SC53",
+  "title": "Clean Li-ion battery batch with BLACK_MASS and HAZARDOUS_RESIDUE outputs",
+  "batches": [
+   "EWB-26-1076"
+  ],
+  "expect": "Hazardous fractions; no findings."
+ }
+]

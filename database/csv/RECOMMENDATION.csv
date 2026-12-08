@@ -1,0 +1,195 @@
+recommendation_id,batch_id,finding_id,recommendation_type,priority,description,suggested_facility_id,source,created_by,created_at,status,actioned_by,actioned_at
+1,EWB-26-1002,1,RECHECK_QUANTITY,HIGH,Re-weigh the received lot at EcoReclaim Hosur and compare with the origin weighbridge slip.,,SYSTEM,,2026-10-28 04:21:34,ACCEPTED,19,2026-10-29 00:20:34
+2,EWB-26-1002,1,REQUEST_EVIDENCE,HIGH,Request origin weighbridge slip and GPS trip log for vehicle KA05MN4821.,,SYSTEM,,2026-10-28 04:21:34,PENDING,,
+3,EWB-26-1003,2,MONITOR_STAKEHOLDER,HIGH,Coromandel Carriers has repeated transport-stage shortfalls; enable mandatory origin weighment.,,SYSTEM,,2026-09-21 21:45:35,ACCEPTED,1,2026-09-22 20:45:35
+4,EWB-26-1006,3,CORRECTIVE_ACTION,MEDIUM,Update receiving SOP: deduct pallet tare before recording net weight.,,SYSTEM,,2026-05-21 02:21:35,IMPLEMENTED,14,2026-05-29 02:20:35
+5,EWB-26-1007,4,REQUEST_EVIDENCE,MEDIUM,Ask Swift Haul (vehicle KA53C7719 seen at gate) to record the transport leg and upload the manifest.,,SYSTEM,,2026-11-03 16:17:00,PENDING,,
+6,EWB-26-1009,6,VERIFY_TIMESTAMPS,LOW,"Planned activities should be scheduled, not recorded as lifecycle events.",,SYSTEM,,2026-11-14 17:48:00,PENDING,,
+7,EWB-26-1022,9,RECHECK_QUANTITY,URGENT,Hold processing of merged batch until transfer quantities are corrected.,,SYSTEM,,2026-10-16 09:06:00,PENDING,,
+8,EWB-26-1034,13,INVESTIGATE_CLAIM,HIGH,Verify whether Zentrix holds a separate certificate for the second batch.,,SYSTEM,,2026-07-19 16:36:00,ACCEPTED,19,2026-07-21 10:00:00
+9,EWB-26-1045,20,REALLOCATE_FACILITY,HIGH,Route further ITEW batches to EcoReclaim Hosur Recycling Plant (spare capacity this month).,4,SYSTEM,,2026-10-25 19:04:07,PENDING,,
+10,EWB-26-1045,20,REVIEW_CAPACITY,MEDIUM,Ask Vasudha to apply for capacity enhancement or cap monthly intake.,,SYSTEM,,2026-10-25 19:04:07,PENDING,,
+11,EWB-26-1048,21,REALLOCATE_FACILITY,URGENT,Move the lot to EcoReclaim Hosur Battery Unit.,5,SYSTEM,,2026-09-30 12:45:24,IMPLEMENTED,13,2026-09-30 17:44:24
+12,EWB-26-1051,23,CORRECTIVE_ACTION,HIGH,Deactivate user accounts of suspended organizations.,,USER,24,2026-07-21 09:30:00,PENDING,,
+13,EWB-26-1053,25,REQUEST_EVIDENCE,MEDIUM,Request weighbridge slip and GRN from EcoReclaim.,,SYSTEM,,2026-10-23 18:52:11,PENDING,,
+14,EWB-26-1058,28,REQUEST_EVIDENCE,HIGH,Request the original weighbridge slip for this delivery.,,SYSTEM,,2026-10-08 20:47:08,PENDING,,
+15,EWB-26-1059,29,CORRECTIVE_ACTION,MEDIUM,Record a unit count at receiving or define an average-weight conversion for this batch.,,SYSTEM,,2026-10-27 23:13:30,PENDING,,
+16,EWB-26-1065,30,REQUEST_EVIDENCE,MEDIUM,Request Form-6 manifest with vehicle number from Swift Haul.,,SYSTEM,,2026-10-31 03:18:44,EXPIRED,,
+17,EWB-26-1067,32,INVESTIGATE_DISCREPANCY,HIGH,Verify vehicle assignment with Swift Haul trip sheets and GPS.,,SYSTEM,,2026-11-04 12:47:00,PENDING,,
+18,EWB-26-1068,33,PRIORITIZE_BATCH,HIGH,Contact Coromandel Carriers for the current location of the consignment.,,SYSTEM,,2026-10-22 17:03:33,PENDING,,
+19,EWB-26-1069,34,PRIORITIZE_BATCH,HIGH,Schedule dismantling slot at Vasudha Patancheru this week.,,SYSTEM,,2026-10-28 23:54:50,PENDING,,
+20,EWB-26-1072,37,RECHECK_QUANTITY,MEDIUM,Re-weigh lot.,,SYSTEM,,2026-04-14 18:58:17,REJECTED,20,2026-04-16 18:57:17
+21,EWB-26-0003,40,REQUEST_EVIDENCE,LOW,Request the missing document for the recovery stage of EWB-26-0003.,,SYSTEM,,2026-11-11 04:14:42,IMPLEMENTED,24,2026-11-17 01:32:07
+22,EWB-26-0008,41,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0008 against weighbridge records.,,SYSTEM,,2026-02-25 02:32:49,IMPLEMENTED,19,2026-03-01 19:34:35
+23,EWB-26-0010,42,REQUEST_EVIDENCE,LOW,Request the missing document for the recovery stage of EWB-26-0010.,,SYSTEM,,2026-07-29 02:44:20,REJECTED,20,2026-08-21 15:47:55
+24,EWB-26-0025,43,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0025 against weighbridge records.,,SYSTEM,,2026-06-24 16:52:51,IMPLEMENTED,19,2026-07-01 01:59:35
+25,EWB-26-0032,44,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0032.,,SYSTEM,,2026-02-07 11:33:00,IMPLEMENTED,20,2026-02-26 07:55:02
+26,EWB-26-0032,45,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0032.,,SYSTEM,,2026-01-12 14:12:58,IMPLEMENTED,20,2026-01-31 00:22:20
+27,EWB-26-0032,46,REQUEST_EVIDENCE,LOW,Request the missing document for the recovery stage of EWB-26-0032.,,SYSTEM,,2026-02-09 11:36:00,ACCEPTED,21,2026-02-09 21:57:51
+28,EWB-26-0036,47,REQUEST_EVIDENCE,MEDIUM,Request the missing document for the receiving stage of EWB-26-0036.,,SYSTEM,,2026-05-11 17:32:01,REJECTED,21,2026-06-06 20:10:15
+29,EWB-26-0038,48,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0038 against weighbridge records.,,SYSTEM,,2025-12-26 18:27:07,REJECTED,19,2026-01-07 10:24:47
+30,EWB-26-0038,49,REQUEST_EVIDENCE,MEDIUM,Request the missing document for the receiving stage of EWB-26-0038.,,SYSTEM,,2025-12-28 18:22:07,IMPLEMENTED,19,2026-01-14 05:46:17
+31,EWB-26-0039,50,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0039 against weighbridge records.,,SYSTEM,,2026-10-06 07:22:25,REJECTED,24,2026-10-24 05:22:13
+32,EWB-26-0040,51,REQUEST_EVIDENCE,MEDIUM,Request the missing document for the receiving stage of EWB-26-0040.,,SYSTEM,,2026-09-12 18:59:37,IMPLEMENTED,19,2026-10-05 20:33:18
+33,EWB-26-0044,52,REQUEST_EVIDENCE,LOW,Request the missing document for the transportation stage of EWB-26-0044.,,SYSTEM,,2026-10-19 06:33:44,IMPLEMENTED,24,2026-11-12 13:06:36
+34,EWB-26-0047,53,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0047.,,SYSTEM,,2026-05-19 06:33:46,IMPLEMENTED,19,2026-06-05 13:42:06
+35,EWB-26-0049,54,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0049.,,SYSTEM,,2026-05-31 22:24:37,IMPLEMENTED,24,2026-06-21 13:45:29
+36,EWB-26-0049,55,REQUEST_EVIDENCE,LOW,Request the missing document for the transportation stage of EWB-26-0049.,,SYSTEM,,2026-05-19 09:09:08,REJECTED,24,2026-06-10 12:13:34
+37,EWB-26-0051,56,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0051 against weighbridge records.,,SYSTEM,,2026-06-19 06:22:17,IMPLEMENTED,19,2026-06-26 03:07:18
+38,EWB-26-0057,57,INVESTIGATE_DISCREPANCY,MEDIUM,Review recovery records and residue logs for EWB-26-0057.,,SYSTEM,,2026-07-05 17:50:00,REJECTED,19,2026-07-23 04:59:38
+39,EWB-26-0062,58,INVESTIGATE_DISCREPANCY,MEDIUM,Review recovery records and residue logs for EWB-26-0062.,,SYSTEM,,2026-01-07 00:26:25,REJECTED,21,2026-01-30 09:41:35
+40,EWB-26-0066,59,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0066 against weighbridge records.,,SYSTEM,,2026-03-12 19:41:03,IMPLEMENTED,20,2026-03-19 11:36:26
+41,EWB-26-0069,60,REQUEST_EVIDENCE,MEDIUM,Request the missing document for the receiving stage of EWB-26-0069.,,SYSTEM,,2026-09-19 08:57:32,IMPLEMENTED,19,2026-09-29 01:13:29
+42,EWB-26-0069,61,REQUEST_EVIDENCE,LOW,Request the missing document for the recovery stage of EWB-26-0069.,,SYSTEM,,2026-10-15 16:17:56,REJECTED,24,2026-10-27 18:49:34
+43,EWB-26-0071,62,REQUEST_EVIDENCE,LOW,Request the missing document for the recovery stage of EWB-26-0071.,,SYSTEM,,2026-05-05 03:52:20,IMPLEMENTED,24,2026-05-13 22:50:11
+44,EWB-26-0072,63,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0072 against weighbridge records.,,SYSTEM,,2026-09-11 12:50:46,IMPLEMENTED,24,2026-10-01 20:00:13
+45,EWB-26-0073,64,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0073.,,SYSTEM,,2026-01-10 03:14:33,IMPLEMENTED,20,2026-02-03 02:44:53
+46,EWB-26-0075,65,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0075 against weighbridge records.,,SYSTEM,,2026-09-30 14:41:25,IMPLEMENTED,19,2026-10-07 08:11:13
+47,EWB-26-0076,66,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0076 against weighbridge records.,,SYSTEM,,2026-10-20 06:33:47,IMPLEMENTED,24,2026-11-09 02:24:36
+48,EWB-26-0077,67,REQUEST_EVIDENCE,LOW,Request the missing document for the transportation stage of EWB-26-0077.,,SYSTEM,,2026-06-14 16:23:13,ACCEPTED,20,2026-06-22 18:15:29
+49,EWB-26-0079,68,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0079 against weighbridge records.,,SYSTEM,,2026-02-23 04:55:01,IMPLEMENTED,19,2026-03-19 07:13:17
+50,EWB-26-0087,69,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0087 against weighbridge records.,,SYSTEM,,2026-02-18 05:23:54,IMPLEMENTED,20,2026-03-01 21:45:54
+51,EWB-26-0088,70,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0088 against weighbridge records.,,SYSTEM,,2026-03-18 04:52:37,IMPLEMENTED,21,2026-04-08 03:38:42
+52,EWB-26-0088,71,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0088.,,SYSTEM,,2026-04-06 23:15:25,IMPLEMENTED,24,2026-04-29 09:12:06
+53,EWB-26-0090,72,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0090 against weighbridge records.,,SYSTEM,,2026-04-02 12:23:56,IMPLEMENTED,19,2026-04-22 23:43:16
+54,EWB-26-0090,73,REQUEST_EVIDENCE,LOW,Request the missing document for the recovery stage of EWB-26-0090.,,SYSTEM,,2026-04-15 14:03:06,IMPLEMENTED,19,2026-05-06 04:49:24
+55,EWB-26-0091,74,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0091 against weighbridge records.,,SYSTEM,,2026-05-26 17:21:14,REJECTED,21,2026-06-01 05:35:20
+56,EWB-26-0091,75,REQUEST_EVIDENCE,LOW,Request the missing document for the recovery stage of EWB-26-0091.,,SYSTEM,,2026-06-08 22:20:00,IMPLEMENTED,21,2026-06-14 11:01:49
+57,EWB-26-0094,76,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0094 against weighbridge records.,,SYSTEM,,2026-08-28 22:43:59,IMPLEMENTED,24,2026-09-02 17:32:40
+58,EWB-26-0094,77,REQUEST_EVIDENCE,LOW,Request the missing document for the transportation stage of EWB-26-0094.,,SYSTEM,,2026-08-30 11:37:46,IMPLEMENTED,24,2026-09-24 14:31:58
+59,EWB-26-0095,78,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0095 against weighbridge records.,,SYSTEM,,2026-07-09 02:03:16,ACCEPTED,24,2026-07-31 06:49:55
+60,EWB-26-0095,79,REQUEST_EVIDENCE,MEDIUM,Request the missing document for the receiving stage of EWB-26-0095.,,SYSTEM,,2026-07-11 01:58:16,IMPLEMENTED,24,2026-07-19 15:50:24
+61,EWB-26-0096,80,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0096 against weighbridge records.,,SYSTEM,,2026-05-20 15:50:05,REJECTED,21,2026-05-31 12:00:23
+62,EWB-26-0098,81,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0098 against weighbridge records.,,SYSTEM,,2026-02-05 13:12:05,ACCEPTED,21,2026-02-06 01:13:42
+63,EWB-26-0099,82,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0099.,,SYSTEM,,2026-01-29 04:51:14,REJECTED,21,2026-02-21 11:18:43
+64,EWB-26-0100,83,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0100 against weighbridge records.,,SYSTEM,,2026-11-17 10:53:53,PENDING,,
+65,EWB-26-0101,84,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0101 against weighbridge records.,,SYSTEM,,2026-04-29 20:46:25,IMPLEMENTED,19,2026-05-10 13:07:10
+66,EWB-26-0102,85,INVESTIGATE_DISCREPANCY,MEDIUM,Review recovery records and residue logs for EWB-26-0102.,,SYSTEM,,2026-11-18 21:39:45,ACCEPTED,19,2026-11-19 11:00:00
+67,EWB-26-0105,86,REQUEST_EVIDENCE,LOW,Request the missing document for the recovery stage of EWB-26-0105.,,SYSTEM,,2026-11-12 09:03:54,ACCEPTED,20,2026-11-15 06:16:23
+68,EWB-26-0109,87,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0109 against weighbridge records.,,SYSTEM,,2026-03-26 07:38:30,IMPLEMENTED,19,2026-04-03 18:52:15
+69,EWB-26-0110,88,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0110 against weighbridge records.,,SYSTEM,,2026-01-18 20:56:24,REJECTED,19,2026-01-25 00:14:41
+70,EWB-26-0111,89,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0111 against weighbridge records.,,SYSTEM,,2026-03-29 14:43:46,IMPLEMENTED,20,2026-04-07 12:22:03
+71,EWB-26-0112,90,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0112 against weighbridge records.,,SYSTEM,,2026-07-02 02:11:04,REJECTED,24,2026-07-09 20:41:31
+72,EWB-26-0114,91,REQUEST_EVIDENCE,MEDIUM,Request the missing document for the receiving stage of EWB-26-0114.,,SYSTEM,,2026-02-28 00:35:20,ACCEPTED,19,2026-03-23 07:46:23
+73,EWB-26-0118,92,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0118 against weighbridge records.,,SYSTEM,,2026-01-24 01:11:56,ACCEPTED,21,2026-01-25 09:16:00
+74,EWB-26-0120,93,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0120 against weighbridge records.,,SYSTEM,,2026-06-24 06:47:09,IMPLEMENTED,21,2026-07-05 16:33:54
+75,EWB-26-0121,94,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0121 against weighbridge records.,,SYSTEM,,2026-09-28 15:53:05,IMPLEMENTED,24,2026-10-21 01:57:22
+76,EWB-26-0123,95,INVESTIGATE_DISCREPANCY,MEDIUM,Review recovery records and residue logs for EWB-26-0123.,,SYSTEM,,2026-04-13 22:25:08,REJECTED,20,2026-05-03 05:01:26
+77,EWB-26-0125,96,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0125.,,SYSTEM,,2026-11-11 18:37:27,ACCEPTED,20,2026-11-13 10:12:56
+78,EWB-26-0126,97,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0126.,,SYSTEM,,2026-08-31 20:24:51,ACCEPTED,19,2026-09-02 04:09:18
+79,EWB-26-0129,98,INVESTIGATE_DISCREPANCY,MEDIUM,Review recovery records and residue logs for EWB-26-0129.,,SYSTEM,,2026-09-19 01:31:29,IMPLEMENTED,20,2026-10-15 02:20:09
+80,EWB-26-0138,99,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0138 against weighbridge records.,,SYSTEM,,2026-11-13 21:01:47,PENDING,,
+81,EWB-26-0138,100,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0138.,,SYSTEM,,2026-11-14 19:08:02,PENDING,,
+82,EWB-26-0146,101,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0146.,,SYSTEM,,2025-12-21 11:02:37,IMPLEMENTED,19,2025-12-30 01:19:56
+83,EWB-26-0154,102,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0154 against weighbridge records.,,SYSTEM,,2026-08-28 16:14:46,IMPLEMENTED,19,2026-09-18 04:04:42
+84,EWB-26-0155,103,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0155 against weighbridge records.,,SYSTEM,,2026-01-08 23:58:46,IMPLEMENTED,19,2026-01-29 20:27:04
+85,EWB-26-0161,104,REQUEST_EVIDENCE,LOW,Request the missing document for the transportation stage of EWB-26-0161.,,SYSTEM,,2026-09-10 13:34:15,IMPLEMENTED,24,2026-09-27 16:27:18
+86,EWB-26-0161,105,REQUEST_EVIDENCE,MEDIUM,Request the missing document for the receiving stage of EWB-26-0161.,,SYSTEM,,2026-09-10 21:35:17,REJECTED,19,2026-10-03 06:32:36
+87,EWB-26-0163,106,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0163 against weighbridge records.,,SYSTEM,,2026-01-24 02:27:41,IMPLEMENTED,21,2026-02-10 22:05:54
+88,EWB-26-0166,107,REQUEST_EVIDENCE,LOW,Request the missing document for the transportation stage of EWB-26-0166.,,SYSTEM,,2026-07-30 01:23:55,IMPLEMENTED,20,2026-08-03 06:27:19
+89,EWB-26-0167,108,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0167 against weighbridge records.,,SYSTEM,,2026-10-08 08:52:24,IMPLEMENTED,19,2026-10-25 05:34:43
+90,EWB-26-0171,109,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0171.,,SYSTEM,,2026-01-25 14:27:11,REJECTED,21,2026-01-31 08:45:25
+91,EWB-26-0172,110,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0172.,,SYSTEM,,2026-08-02 13:03:52,IMPLEMENTED,20,2026-08-13 13:28:42
+92,EWB-26-0178,111,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0178 against weighbridge records.,,SYSTEM,,2026-08-12 19:59:57,ACCEPTED,19,2026-08-14 22:56:53
+93,EWB-26-0178,112,REQUEST_EVIDENCE,LOW,Request the missing document for the recovery stage of EWB-26-0178.,,SYSTEM,,2026-08-28 09:36:55,ACCEPTED,24,2026-09-12 22:23:26
+94,EWB-26-0179,113,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0179 against weighbridge records.,,SYSTEM,,2026-09-29 13:00:03,IMPLEMENTED,20,2026-10-09 18:11:37
+95,EWB-26-0188,114,REQUEST_EVIDENCE,LOW,Request the missing document for the recovery stage of EWB-26-0188.,,SYSTEM,,2026-09-14 10:44:00,IMPLEMENTED,24,2026-10-03 18:48:07
+96,EWB-26-0189,115,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0189 against weighbridge records.,,SYSTEM,,2026-07-15 15:37:01,REJECTED,24,2026-07-24 18:28:09
+97,EWB-26-0192,116,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0192.,,SYSTEM,,2026-07-09 14:20:14,IMPLEMENTED,24,2026-08-03 22:10:06
+98,EWB-26-0200,117,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0200 against weighbridge records.,,SYSTEM,,2026-06-28 22:37:21,IMPLEMENTED,20,2026-07-15 14:53:29
+99,EWB-26-0200,118,REQUEST_EVIDENCE,MEDIUM,Request the missing document for the receiving stage of EWB-26-0200.,,SYSTEM,,2026-06-30 22:32:21,IMPLEMENTED,21,2026-07-13 21:49:45
+100,EWB-26-0201,119,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0201 against weighbridge records.,,SYSTEM,,2026-04-22 09:35:59,REJECTED,20,2026-05-08 22:04:17
+101,EWB-26-0202,120,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0202 against weighbridge records.,,SYSTEM,,2026-10-28 00:37:28,IMPLEMENTED,24,2026-11-06 11:22:36
+102,EWB-26-0202,121,REQUEST_EVIDENCE,LOW,Request the missing document for the transportation stage of EWB-26-0202.,,SYSTEM,,2026-10-29 12:08:01,ACCEPTED,20,2026-10-29 19:20:08
+103,EWB-26-0203,122,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0203.,,SYSTEM,,2026-05-13 13:30:30,IMPLEMENTED,21,2026-06-05 12:35:13
+104,EWB-26-0204,123,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0204 against weighbridge records.,,SYSTEM,,2026-05-18 09:43:32,REJECTED,24,2026-06-06 00:15:05
+105,EWB-26-0211,124,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0211 against weighbridge records.,,SYSTEM,,2026-06-02 16:11:02,ACCEPTED,20,2026-06-05 00:18:18
+106,EWB-26-0213,125,REQUEST_EVIDENCE,MEDIUM,Request the missing document for the receiving stage of EWB-26-0213.,,SYSTEM,,2026-06-09 02:46:10,IMPLEMENTED,24,2026-06-26 14:44:20
+107,EWB-26-0216,126,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0216.,,SYSTEM,,2026-02-22 17:44:12,ACCEPTED,19,2026-02-25 06:29:10
+108,EWB-26-0216,127,REQUEST_EVIDENCE,LOW,Request the missing document for the recovery stage of EWB-26-0216.,,SYSTEM,,2026-03-08 02:34:36,IMPLEMENTED,21,2026-03-11 05:27:23
+109,EWB-26-0219,128,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0219 against weighbridge records.,,SYSTEM,,2026-09-16 11:09:20,IMPLEMENTED,19,2026-10-05 17:35:32
+110,EWB-26-0221,129,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0221 against weighbridge records.,,SYSTEM,,2026-09-26 22:51:44,IMPLEMENTED,24,2026-10-07 14:22:20
+111,EWB-26-0225,130,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0225 against weighbridge records.,,SYSTEM,,2026-03-25 17:58:08,REJECTED,21,2026-04-09 00:19:31
+112,EWB-26-0225,131,INVESTIGATE_DISCREPANCY,MEDIUM,Review recovery records and residue logs for EWB-26-0225.,,SYSTEM,,2026-04-03 01:27:02,ACCEPTED,21,2026-04-05 09:30:07
+113,EWB-26-0227,132,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0227 against weighbridge records.,,SYSTEM,,2026-06-07 04:55:32,IMPLEMENTED,19,2026-06-15 04:24:16
+114,EWB-26-0228,133,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0228 against weighbridge records.,,SYSTEM,,2026-09-04 13:13:23,IMPLEMENTED,24,2026-09-20 12:09:40
+115,EWB-26-0228,134,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0228.,,SYSTEM,,2026-09-03 18:43:09,REJECTED,20,2026-09-13 05:57:58
+116,EWB-26-0229,135,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0229 against weighbridge records.,,SYSTEM,,2026-09-04 02:36:10,IMPLEMENTED,24,2026-09-26 08:33:38
+117,EWB-26-0241,136,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0241 against weighbridge records.,,SYSTEM,,2026-02-28 02:13:37,IMPLEMENTED,21,2026-03-24 21:40:40
+118,EWB-26-0243,137,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0243 against weighbridge records.,,SYSTEM,,2026-10-11 14:08:45,ACCEPTED,19,2026-10-13 10:36:23
+119,EWB-26-0248,138,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0248.,,SYSTEM,,2026-02-09 14:44:53,IMPLEMENTED,21,2026-03-04 21:39:11
+120,EWB-26-0252,139,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0252 against weighbridge records.,,SYSTEM,,2026-09-19 03:59:45,IMPLEMENTED,19,2026-10-12 14:38:15
+121,EWB-26-0252,140,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0252.,,SYSTEM,,2026-09-17 15:48:50,IMPLEMENTED,20,2026-10-05 20:54:44
+122,EWB-26-0253,141,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0253.,,SYSTEM,,2026-04-02 13:46:46,REJECTED,20,2026-04-12 02:12:10
+123,EWB-26-0254,142,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0254 against weighbridge records.,,SYSTEM,,2026-06-10 00:12:38,IMPLEMENTED,19,2026-06-22 04:28:50
+124,EWB-26-0257,143,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0257 against weighbridge records.,,SYSTEM,,2026-10-30 04:40:16,ACCEPTED,19,2026-10-31 19:06:25
+125,EWB-26-0259,144,INVESTIGATE_DISCREPANCY,MEDIUM,Review recovery records and residue logs for EWB-26-0259.,,SYSTEM,,2026-06-12 03:50:10,IMPLEMENTED,21,2026-06-22 23:45:58
+126,EWB-26-0264,145,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0264.,,SYSTEM,,2026-02-22 14:51:11,IMPLEMENTED,21,2026-03-18 17:36:37
+127,EWB-26-0265,146,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0265 against weighbridge records.,,SYSTEM,,2026-02-03 21:11:23,REJECTED,20,2026-02-15 03:25:31
+128,EWB-26-0270,147,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0270 against weighbridge records.,,SYSTEM,,2026-08-26 16:33:11,IMPLEMENTED,19,2026-09-08 19:13:30
+129,EWB-26-0271,148,INVESTIGATE_DISCREPANCY,MEDIUM,Review recovery records and residue logs for EWB-26-0271.,,SYSTEM,,2026-10-14 11:57:12,IMPLEMENTED,19,2026-11-02 01:46:03
+130,EWB-26-0281,149,REQUEST_EVIDENCE,MEDIUM,Request the missing document for the receiving stage of EWB-26-0281.,,SYSTEM,,2025-12-28 16:18:55,ACCEPTED,21,2025-12-29 07:43:17
+131,EWB-26-0284,150,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0284 against weighbridge records.,,SYSTEM,,2026-01-11 18:30:56,REJECTED,21,2026-01-29 21:36:48
+132,EWB-26-0286,151,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0286 against weighbridge records.,,SYSTEM,,2026-03-16 21:57:12,IMPLEMENTED,21,2026-04-09 16:12:21
+133,EWB-26-0288,152,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0288 against weighbridge records.,,SYSTEM,,2026-08-09 00:09:40,IMPLEMENTED,19,2026-09-02 12:23:35
+134,EWB-26-0297,153,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0297.,,SYSTEM,,2026-01-08 10:40:47,ACCEPTED,21,2026-01-18 14:22:35
+135,EWB-26-0301,154,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0301 against weighbridge records.,,SYSTEM,,2026-03-15 20:15:22,IMPLEMENTED,21,2026-04-05 11:41:52
+136,EWB-26-0302,155,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0302.,,SYSTEM,,2026-11-17 02:04:07,PENDING,,
+137,EWB-26-0304,156,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0304 against weighbridge records.,,SYSTEM,,2026-03-24 01:57:55,IMPLEMENTED,19,2026-04-07 00:20:53
+138,EWB-26-0311,157,REQUEST_EVIDENCE,MEDIUM,Request the missing document for the receiving stage of EWB-26-0311.,,SYSTEM,,2026-07-08 22:32:41,REJECTED,19,2026-07-24 11:09:26
+139,EWB-26-0312,158,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0312.,,SYSTEM,,2026-02-11 15:09:54,IMPLEMENTED,21,2026-03-04 00:16:25
+140,EWB-26-0313,159,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0313.,,SYSTEM,,2026-02-21 16:11:19,IMPLEMENTED,19,2026-02-28 14:56:56
+141,EWB-26-0313,160,REQUEST_EVIDENCE,LOW,Request the missing document for the transportation stage of EWB-26-0313.,,SYSTEM,,2026-01-31 13:06:17,IMPLEMENTED,21,2026-02-09 04:54:41
+142,EWB-26-0314,161,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0314 against weighbridge records.,,SYSTEM,,2025-12-22 15:16:12,REJECTED,20,2025-12-26 12:22:24
+143,EWB-26-0315,162,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0315 against weighbridge records.,,SYSTEM,,2026-11-03 02:58:14,ACCEPTED,20,2026-11-04 22:58:38
+144,EWB-26-0320,163,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0320 against weighbridge records.,,SYSTEM,,2026-02-28 17:22:30,IMPLEMENTED,19,2026-03-24 09:43:37
+145,EWB-26-0324,164,REQUEST_EVIDENCE,MEDIUM,Request the missing document for the receiving stage of EWB-26-0324.,,SYSTEM,,2026-10-05 23:05:38,ACCEPTED,20,2026-10-07 13:47:36
+146,EWB-26-0325,165,INVESTIGATE_DISCREPANCY,MEDIUM,Review recovery records and residue logs for EWB-26-0325.,,SYSTEM,,2026-09-13 19:05:20,ACCEPTED,19,2026-09-15 01:50:36
+147,EWB-26-0326,166,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0326.,,SYSTEM,,2026-03-20 18:46:04,IMPLEMENTED,19,2026-04-14 20:25:41
+148,EWB-26-0326,167,REQUEST_EVIDENCE,LOW,Request the missing document for the recovery stage of EWB-26-0326.,,SYSTEM,,2026-04-18 21:09:51,REJECTED,24,2026-04-27 05:46:12
+149,EWB-26-0328,168,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0328 against weighbridge records.,,SYSTEM,,2026-03-22 11:13:57,IMPLEMENTED,19,2026-03-29 07:49:03
+150,EWB-26-0329,169,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0329 against weighbridge records.,,SYSTEM,,2026-02-09 00:26:05,ACCEPTED,20,2026-02-15 11:30:50
+151,EWB-26-0329,170,INVESTIGATE_DISCREPANCY,MEDIUM,Review recovery records and residue logs for EWB-26-0329.,,SYSTEM,,2026-03-08 18:44:42,ACCEPTED,21,2026-03-27 10:06:34
+152,EWB-26-0331,171,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0331 against weighbridge records.,,SYSTEM,,2026-10-06 13:48:00,IMPLEMENTED,20,2026-10-22 02:45:51
+153,EWB-26-0333,172,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0333 against weighbridge records.,,SYSTEM,,2026-09-03 15:19:20,REJECTED,24,2026-09-25 02:04:52
+154,EWB-26-0336,173,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0336.,,SYSTEM,,2026-06-23 16:51:42,IMPLEMENTED,19,2026-07-05 17:42:52
+155,EWB-26-0337,174,REQUEST_EVIDENCE,LOW,Request the missing document for the transportation stage of EWB-26-0337.,,SYSTEM,,2026-11-05 02:22:17,ACCEPTED,24,2026-11-05 20:44:09
+156,EWB-26-0339,175,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0339 against weighbridge records.,,SYSTEM,,2026-05-03 21:47:38,IMPLEMENTED,24,2026-05-28 00:27:35
+157,EWB-26-0340,176,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0340 against weighbridge records.,,SYSTEM,,2026-01-04 17:39:38,IMPLEMENTED,20,2026-01-17 13:02:32
+158,EWB-26-0340,177,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0340.,,SYSTEM,,2026-01-29 17:20:51,ACCEPTED,21,2026-02-02 20:58:31
+159,EWB-26-0340,178,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0340.,,SYSTEM,,2026-01-05 12:39:14,IMPLEMENTED,21,2026-01-15 20:15:09
+160,EWB-26-0346,179,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0346 against weighbridge records.,,SYSTEM,,2026-03-18 01:17:59,IMPLEMENTED,21,2026-03-24 08:48:44
+161,EWB-26-0351,180,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0351.,,SYSTEM,,2026-04-12 11:21:14,IMPLEMENTED,19,2026-04-17 00:32:44
+162,EWB-26-0358,181,RECHECK_QUANTITY,URGENT,Re-weigh or reconcile receiving quantity for EWB-26-0358 against weighbridge records.,,SYSTEM,,2026-11-18 18:30:38,PENDING,,
+163,EWB-26-0360,182,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0360.,,SYSTEM,,2026-08-30 14:44:04,IMPLEMENTED,19,2026-09-25 10:01:01
+164,EWB-26-0369,183,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0369 against weighbridge records.,,SYSTEM,,2026-01-15 04:55:03,IMPLEMENTED,19,2026-01-22 06:07:45
+165,EWB-26-0369,184,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0369.,,SYSTEM,,2026-02-02 16:45:35,IMPLEMENTED,21,2026-02-21 16:53:08
+166,EWB-26-0370,185,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0370 against weighbridge records.,,SYSTEM,,2026-10-07 12:38:54,IMPLEMENTED,20,2026-10-22 10:35:26
+167,EWB-26-0374,186,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0374.,,SYSTEM,,2026-09-23 15:43:49,IMPLEMENTED,24,2026-09-26 23:16:25
+168,EWB-26-0382,187,INVESTIGATE_DISCREPANCY,MEDIUM,Review recovery records and residue logs for EWB-26-0382.,,SYSTEM,,2026-06-10 02:17:10,IMPLEMENTED,24,2026-06-25 07:57:56
+169,EWB-26-0386,188,INVESTIGATE_DISCREPANCY,MEDIUM,Review recovery records and residue logs for EWB-26-0386.,,SYSTEM,,2026-01-05 10:18:23,IMPLEMENTED,21,2026-01-28 15:52:17
+170,EWB-26-0386,189,REQUEST_EVIDENCE,MEDIUM,Request the missing document for the receiving stage of EWB-26-0386.,,SYSTEM,,2025-12-30 11:33:13,IMPLEMENTED,20,2026-01-13 22:44:48
+171,EWB-26-0387,190,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0387 against weighbridge records.,,SYSTEM,,2026-08-11 23:02:35,IMPLEMENTED,20,2026-08-17 20:27:23
+172,EWB-26-0390,191,INVESTIGATE_DISCREPANCY,MEDIUM,Review recovery records and residue logs for EWB-26-0390.,,SYSTEM,,2026-11-01 06:21:24,IMPLEMENTED,19,2026-11-06 02:53:55
+173,EWB-26-0390,192,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0390.,,SYSTEM,,2026-10-09 13:56:10,IMPLEMENTED,24,2026-10-12 04:33:32
+174,EWB-26-0391,193,RECHECK_QUANTITY,MEDIUM,Re-weigh or reconcile receiving quantity for EWB-26-0391 against weighbridge records.,,SYSTEM,,2026-03-24 20:43:56,IMPLEMENTED,19,2026-04-18 19:44:48
+175,EWB-26-0392,194,INVESTIGATE_DISCREPANCY,HIGH,Review recovery records and residue logs for EWB-26-0392.,,SYSTEM,,2026-06-01 16:57:32,IMPLEMENTED,24,2026-06-10 17:39:19
+176,EWB-26-0394,195,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0394 against weighbridge records.,,SYSTEM,,2026-05-12 03:07:02,REJECTED,19,2026-05-31 14:02:37
+177,EWB-26-0395,196,RECHECK_QUANTITY,HIGH,Re-weigh or reconcile receiving quantity for EWB-26-0395 against weighbridge records.,,SYSTEM,,2026-07-09 05:40:30,IMPLEMENTED,21,2026-07-13 23:17:20
+178,EWB-26-0395,197,REQUEST_EVIDENCE,LOW,Request the missing document for the collection stage of EWB-26-0395.,,SYSTEM,,2026-07-08 17:34:58,IMPLEMENTED,20,2026-08-01 05:16:59
+179,EWB-26-0395,198,REQUEST_EVIDENCE,LOW,Request the missing document for the recovery stage of EWB-26-0395.,,SYSTEM,,2026-08-10 19:03:00,ACCEPTED,24,2026-08-13 16:29:10
+180,EWB-26-0042,199,INVESTIGATE_DISCREPANCY,URGENT,Review recovery records and residue logs for EWB-26-0042.,,SYSTEM,,2026-11-15 02:05:00,ACCEPTED,19,2026-11-17 12:40:28
+181,EWB-26-1073,,PRIORITIZE_BATCH,HIGH,Risk score 0.81: prioritise auditor review of EWB-26-1073.,,SYSTEM,,2026-11-18 02:02:00,PENDING,,
+182,EWB-26-1070,,PRIORITIZE_BATCH,URGENT,Risk score 1.00: prioritise auditor review of EWB-26-1070.,,SYSTEM,,2026-11-18 02:02:00,PENDING,,
+183,EWB-26-1030,,PRIORITIZE_BATCH,HIGH,Risk score 0.79: prioritise auditor review of EWB-26-1030.,,SYSTEM,,2026-11-18 02:02:00,PENDING,,
+184,EWB-26-1003,,PRIORITIZE_BATCH,HIGH,Risk score 0.85: prioritise auditor review of EWB-26-1003.,,SYSTEM,,2026-11-18 02:02:00,PENDING,,
+185,EWB-26-1032,,PRIORITIZE_BATCH,URGENT,Risk score 0.89: prioritise auditor review of EWB-26-1032.,,SYSTEM,,2026-11-18 02:02:00,PENDING,,
+186,EWB-26-1052,,PRIORITIZE_BATCH,URGENT,Risk score 0.92: prioritise auditor review of EWB-26-1052.,,SYSTEM,,2026-11-18 02:02:00,PENDING,,
+187,EWB-26-0202,,PRIORITIZE_BATCH,HIGH,Risk score 0.84: prioritise auditor review of EWB-26-0202.,,SYSTEM,,2026-11-18 02:02:00,PENDING,,
+188,EWB-26-0257,,PRIORITIZE_BATCH,URGENT,Risk score 0.88: prioritise auditor review of EWB-26-0257.,,SYSTEM,,2026-11-18 02:02:00,PENDING,,
+189,EWB-26-0302,,PRIORITIZE_BATCH,HIGH,Risk score 0.85: prioritise auditor review of EWB-26-0302.,,SYSTEM,,2026-11-18 02:02:00,PENDING,,
+190,EWB-26-1007,,PRIORITIZE_BATCH,HIGH,Risk score 0.65: prioritise auditor review of EWB-26-1007.,,SYSTEM,,2026-11-18 02:02:00,PENDING,,
+191,EWB-26-1067,,PRIORITIZE_BATCH,URGENT,Risk score 0.85: prioritise auditor review of EWB-26-1067.,,SYSTEM,,2026-11-18 02:02:00,PENDING,,
+192,EWB-26-0138,,PRIORITIZE_BATCH,URGENT,Risk score 0.93: prioritise auditor review of EWB-26-0138.,,SYSTEM,,2026-11-18 02:02:00,PENDING,,
+193,EWB-26-0358,,PRIORITIZE_BATCH,URGENT,Risk score 0.98: prioritise auditor review of EWB-26-0358.,,SYSTEM,,2026-11-18 20:26:38,PENDING,,
+194,EWB-26-0100,,PRIORITIZE_BATCH,URGENT,Risk score 0.96: prioritise auditor review of EWB-26-0100.,,SYSTEM,,2026-11-18 02:02:00,PENDING,,

@@ -1,0 +1,183 @@
+investigation_id,finding_id,assigned_to,assigned_by,status,opened_at,closed_at,outcome,root_cause_stage,notes
+1,1,19,1,IN_PROGRESS,2026-10-29 00:20:34,,,RECEIVING,Where-Did-It-Go trace: 500 (collection) -> 500 (transport) -> 470 (receiving). First change at RECEIVING. Requested origin weighbridge slip and vehicle GPS log from Swift Haul.
+2,2,20,1,CLOSED,2026-09-10 20:45:35,2026-09-21 20:45:35,MATERIAL_DIVERSION_SUSPECTED,TRANSPORTATION,Loss appears before the truck left Ambattur; loading tally shows 4 gaylords fewer than the collection receipt.
+3,3,21,1,CLOSED,2026-05-22 02:20:35,2026-05-27 02:20:35,TARE_WEIGHT_ERROR,RECEIVING,Wooden pallets (24 kg) weighed with the load at receiving; net after tare is 600 kg.
+4,5,20,1,CLOSED,2026-10-04 17:42:00,2026-10-06 11:42:00,DATA_ENTRY_ERROR,RECEIVING,Gate register shows 21:10; clerk entered 09:10 (12-hour clock). Event left as recorded; correction logged in AUDIT_LOG.
+5,7,19,1,CLOSED,2026-09-15 16:15:00,2026-09-16 16:15:00,LATE_REGISTRATION,COLLECTION,Collection drive on Saturday; batch registered on Monday. Paper receipt confirms date.
+6,8,24,1,AWAITING_EVIDENCE,2026-09-24 10:00:00,,,,Asked EcoReclaim whether a third child batch (cables) was created off-system.
+7,11,20,1,IN_PROGRESS,2026-09-16 18:57:11,,,RECOVERY,Requesting shift-wise dismantling logs from Vasudha.
+8,13,19,1,IN_PROGRESS,2026-07-21 10:00:00,,,,Zentrix compliance team contacted.
+9,14,19,1,IN_PROGRESS,2026-07-21 10:00:00,,,,
+10,15,20,1,CLOSED,2026-08-25 18:02:00,2026-08-25 20:02:00,NO_ISSUE,,"UI double-submit; second claim rejected, first stands."
+11,16,19,1,CLOSED,2026-08-30 10:00:00,2026-09-02 17:00:00,DATA_ENTRY_ERROR,CERTIFICATION,Producer selected the wrong certificate from dropdown; resubmitted against the batch certificate.
+12,17,21,1,CLOSED,2026-07-09 11:00:00,2026-07-25 16:00:00,REFERRED_TO_REGULATOR,CERTIFICATION,Referred to MPCB.
+13,18,20,1,CLOSED,2026-05-03 15:48:48,2026-05-06 15:48:48,NO_ISSUE,CERTIFICATION,"Both issuers use independent running sequences; composite key (number, issuer) is unique. Recommend issuer prefix."
+14,19,21,1,CLOSED,2026-04-15 09:00:00,2026-04-18 15:00:00,DATA_ENTRY_ERROR,CERTIFICATION,Producer typed 759 instead of 698.
+15,21,19,1,CLOSED,2026-09-30 14:44:24,2026-10-02 12:44:24,DATA_ENTRY_ERROR,TRANSPORTATION,Driver delivered to wrong gate; lot moved to battery unit the same day.
+16,22,20,1,CLOSED,2026-08-15 00:37:41,2026-08-23 00:37:41,REFERRED_TO_REGULATOR,RECEIVING,Renewal application pending with MPCB; processing must stop until renewed.
+17,23,24,1,IN_PROGRESS,2026-07-21 09:00:00,,,,User account sneha.kulkarni still active though org is suspended.
+18,24,19,1,IN_PROGRESS,2026-11-15 11:00:00,,,,Pulled MongoDB document history; requesting original slip from weighbridge operator.
+19,26,20,1,CLOSED,2026-09-18 09:30:56,2026-09-21 09:30:56,DATA_ENTRY_ERROR,RECEIVING,Weighbridge slip shows 485 kg; receiving clerk typed 470. No material missing.
+20,27,20,1,CLOSED,2026-09-18 10:00:56,2026-09-21 10:00:56,DATA_ENTRY_ERROR,RECEIVING,Event quantity mistyped; slip is correct. Transport and collection also say 485.
+21,35,19,1,CLOSED,2026-08-21 10:18:40,2026-09-05 06:18:40,MATERIAL_DIVERSION_SUSPECTED,TRANSPORTATION,GPS shows 3 h 40 min halt near Krishnagiri; seal number on arrival differs from manifest. Referred to admin and TNPCB.
+22,36,21,1,CLOSED,2026-03-04 20:22:19,2026-03-10 20:22:19,WEIGHBRIDGE_CALIBRATION,COLLECTION,Peenya weighbridge stamping expired Feb-2026; over-read ~2%. Recalibrated 12-03-2026.
+23,37,20,1,CLOSED,2026-04-15 18:57:17,2026-04-16 18:57:17,NO_ISSUE,,Cardboard boxes removed before weighing per intake SOP.
+24,38,21,1,REASSIGNED,2026-06-18 06:24:12,2026-08-02 06:24:12,,,Auditor left the firm; handed over.
+25,38,20,1,CLOSED,2026-08-02 06:24:12,2026-08-16 06:24:12,INCONCLUSIVE,RECEIVING,Transporter did not respond.
+26,38,19,1,IN_PROGRESS,2026-10-28 10:00:00,,,,Reopened: Coromandel submitted GPS logs on 27-10-2026.
+27,39,19,1,CLOSED,2026-10-20 19:35:00,2026-10-21 12:35:00,NO_ISSUE,COLLECTION,Misclassification at source.
+28,40,24,,CLOSED,2026-11-12 15:55:09,2026-11-17 01:32:07,EVIDENCE_SUBMITTED_LATE,RECOVERY,Document uploaded by stakeholder after reminder; values consistent.
+29,41,19,,CLOSED,2026-02-26 01:57:35,2026-03-01 19:34:35,WEIGHBRIDGE_CALIBRATION,RECEIVING,Origin weighbridge stamping certificate had lapsed; recalibrated by Legal Metrology.
+30,42,20,,CLOSED,2026-07-30 10:42:28,2026-08-21 15:47:55,NO_ISSUE,RECOVERY,Difference explained by documented packaging removal per SOP; no action required.
+31,43,19,1,CLOSED,2026-06-27 04:21:14,2026-07-01 01:59:35,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+32,44,20,,CLOSED,2026-02-10 08:52:17,2026-02-26 07:55:02,PROCESS_LOSS_EXPLAINED,RECOVERY,Dust and fines loss from shredder confirmed by bag-house logs.
+33,45,20,1,CLOSED,2026-01-13 04:01:20,2026-01-31 00:22:20,EVIDENCE_SUBMITTED_LATE,COLLECTION,Document uploaded by stakeholder after reminder; values consistent.
+34,46,21,,AWAITING_EVIDENCE,2026-02-09 21:57:51,,,,
+35,47,21,1,CLOSED,2026-05-13 21:21:11,2026-06-06 20:10:15,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+36,48,19,1,CLOSED,2025-12-27 19:20:41,2026-01-07 10:24:47,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+37,49,19,,CLOSED,2025-12-29 14:34:09,2026-01-14 05:46:17,EVIDENCE_SUBMITTED_LATE,RECEIVING,Document uploaded by stakeholder after reminder; values consistent.
+38,50,24,1,CLOSED,2026-10-09 01:43:21,2026-10-24 05:22:13,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+39,51,19,1,CLOSED,2026-09-14 21:14:39,2026-10-05 20:33:18,EVIDENCE_SUBMITTED_LATE,RECEIVING,Document uploaded by stakeholder after reminder; values consistent.
+40,52,24,,CLOSED,2026-10-20 12:19:20,2026-11-12 13:06:36,EVIDENCE_SUBMITTED_LATE,TRANSPORTATION,Document uploaded by stakeholder after reminder; values consistent.
+41,53,19,,CLOSED,2026-05-20 15:46:08,2026-06-05 13:42:06,PROCESS_LOSS_EXPLAINED,RECOVERY,Dust and fines loss from shredder confirmed by bag-house logs.
+42,54,24,,CLOSED,2026-06-02 16:33:44,2026-06-21 13:45:29,PROCESS_LOSS_EXPLAINED,RECOVERY,Dust and fines loss from shredder confirmed by bag-house logs.
+43,55,24,1,CLOSED,2026-05-21 00:48:15,2026-06-10 12:13:34,NO_ISSUE,TRANSPORTATION,Difference explained by documented packaging removal per SOP; no action required.
+44,56,19,,CLOSED,2026-06-21 04:04:12,2026-06-26 03:07:18,WEIGHBRIDGE_CALIBRATION,RECEIVING,Origin weighbridge stamping certificate had lapsed; recalibrated by Legal Metrology.
+45,57,19,,CLOSED,2026-07-08 09:28:17,2026-07-23 04:59:38,NO_ISSUE,RECOVERY,Difference explained by documented packaging removal per SOP; no action required.
+46,58,21,1,CLOSED,2026-01-07 11:57:20,2026-01-30 09:41:35,NO_ISSUE,RECOVERY,Difference explained by documented packaging removal per SOP; no action required.
+47,59,20,,CLOSED,2026-03-14 22:42:12,2026-03-19 11:36:26,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+48,60,19,,CLOSED,2026-09-20 05:40:28,2026-09-29 01:13:29,EVIDENCE_SUBMITTED_LATE,RECEIVING,Document uploaded by stakeholder after reminder; values consistent.
+49,61,24,,CLOSED,2026-10-17 05:10:50,2026-10-27 18:49:34,NO_ISSUE,RECOVERY,Difference explained by documented packaging removal per SOP; no action required.
+50,62,24,,CLOSED,2026-05-07 06:02:02,2026-05-13 22:50:11,EVIDENCE_SUBMITTED_LATE,RECOVERY,Document uploaded by stakeholder after reminder; values consistent.
+51,63,24,,CLOSED,2026-09-14 06:47:11,2026-10-01 20:00:13,TARE_WEIGHT_ERROR,RECEIVING,Pallet and gaylord tare not deducted at origin; corrected net agrees within 0.4%.
+52,64,20,1,CLOSED,2026-01-11 22:43:50,2026-02-03 02:44:53,PROCESS_LOSS_EXPLAINED,RECOVERY,Dust and fines loss from shredder confirmed by bag-house logs.
+53,65,19,,CLOSED,2026-10-01 09:00:07,2026-10-07 08:11:13,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+54,66,24,,CLOSED,2026-10-22 08:29:28,2026-11-09 02:24:36,DATA_ENTRY_ERROR,RECEIVING,Digits transposed during manual entry; source slip confirms the other stage.
+55,67,20,,CLOSED,2026-06-16 15:17:06,2026-06-22 18:15:29,INCONCLUSIVE,TRANSPORTATION,Stakeholder did not respond within the evidence window.
+56,68,19,1,CLOSED,2026-02-23 14:49:54,2026-03-19 07:13:17,TARE_WEIGHT_ERROR,RECEIVING,Pallet and gaylord tare not deducted at origin; corrected net agrees within 0.4%.
+57,69,20,1,CLOSED,2026-02-19 13:54:04,2026-03-01 21:45:54,WEIGHBRIDGE_CALIBRATION,RECEIVING,Origin weighbridge stamping certificate had lapsed; recalibrated by Legal Metrology.
+58,70,21,,CLOSED,2026-03-19 17:08:44,2026-04-08 03:38:42,TARE_WEIGHT_ERROR,RECEIVING,Pallet and gaylord tare not deducted at origin; corrected net agrees within 0.4%.
+59,71,24,1,CLOSED,2026-04-07 23:04:13,2026-04-29 09:12:06,PROCESS_LOSS_EXPLAINED,RECOVERY,Dust and fines loss from shredder confirmed by bag-house logs.
+60,72,19,,CLOSED,2026-04-05 06:00:02,2026-04-22 23:43:16,WEIGHBRIDGE_CALIBRATION,RECEIVING,Origin weighbridge stamping certificate had lapsed; recalibrated by Legal Metrology.
+61,73,19,,CLOSED,2026-04-17 19:24:35,2026-05-06 04:49:24,EVIDENCE_SUBMITTED_LATE,RECOVERY,Document uploaded by stakeholder after reminder; values consistent.
+62,74,21,1,CLOSED,2026-05-29 12:21:30,2026-06-01 05:35:20,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+63,75,21,,CLOSED,2026-06-10 02:32:58,2026-06-14 11:01:49,EVIDENCE_SUBMITTED_LATE,RECOVERY,Document uploaded by stakeholder after reminder; values consistent.
+64,76,24,1,CLOSED,2026-08-29 07:19:02,2026-09-02 17:32:40,TARE_WEIGHT_ERROR,RECEIVING,Pallet and gaylord tare not deducted at origin; corrected net agrees within 0.4%.
+65,77,24,,CLOSED,2026-09-01 19:25:29,2026-09-24 14:31:58,EVIDENCE_SUBMITTED_LATE,TRANSPORTATION,Document uploaded by stakeholder after reminder; values consistent.
+66,78,24,1,CLOSED,2026-07-11 17:17:03,2026-07-31 06:49:55,MATERIAL_DIVERSION_SUSPECTED,RECEIVING,Unexplained shortfall; GPS log shows an unscheduled 3 h halt. Escalated to admin.
+67,79,24,,CLOSED,2026-07-11 23:10:34,2026-07-19 15:50:24,EVIDENCE_SUBMITTED_LATE,RECEIVING,Document uploaded by stakeholder after reminder; values consistent.
+68,80,21,,CLOSED,2026-05-23 15:11:36,2026-05-31 12:00:23,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+69,81,21,,IN_PROGRESS,2026-02-06 01:13:42,,,,Requested weighbridge calibration certificate and driver statement.
+70,82,21,1,CLOSED,2026-01-31 01:35:35,2026-02-21 11:18:43,NO_ISSUE,RECOVERY,Difference explained by documented packaging removal per SOP; no action required.
+71,84,19,1,CLOSED,2026-05-01 17:24:08,2026-05-10 13:07:10,TARE_WEIGHT_ERROR,RECEIVING,Pallet and gaylord tare not deducted at origin; corrected net agrees within 0.4%.
+72,85,19,1,ASSIGNED,2026-11-19 11:00:00,,,,
+73,86,20,,AWAITING_EVIDENCE,2026-11-15 06:16:23,,,,
+74,87,19,1,CLOSED,2026-03-27 09:45:37,2026-04-03 18:52:15,WEIGHBRIDGE_CALIBRATION,RECEIVING,Origin weighbridge stamping certificate had lapsed; recalibrated by Legal Metrology.
+75,88,19,,CLOSED,2026-01-19 11:02:29,2026-01-25 00:14:41,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+76,89,20,1,CLOSED,2026-04-01 05:41:37,2026-04-07 12:22:03,DATA_ENTRY_ERROR,RECEIVING,Digits transposed during manual entry; source slip confirms the other stage.
+77,90,24,,CLOSED,2026-07-02 23:42:47,2026-07-09 20:41:31,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+78,91,19,1,CLOSED,2026-03-01 13:55:26,2026-03-23 07:46:23,INCONCLUSIVE,RECEIVING,Stakeholder did not respond within the evidence window.
+79,92,21,,ASSIGNED,2026-01-25 09:16:00,,,,Requested weighbridge calibration certificate and driver statement.
+80,93,21,,CLOSED,2026-06-27 01:03:18,2026-07-05 16:33:54,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+81,94,24,,CLOSED,2026-09-30 00:22:21,2026-10-21 01:57:22,WEIGHBRIDGE_CALIBRATION,RECEIVING,Origin weighbridge stamping certificate had lapsed; recalibrated by Legal Metrology.
+82,95,20,1,CLOSED,2026-04-16 13:28:33,2026-05-03 05:01:26,NO_ISSUE,RECOVERY,Difference explained by documented packaging removal per SOP; no action required.
+83,96,20,,IN_PROGRESS,2026-11-13 10:12:56,,,,
+84,97,19,1,AWAITING_EVIDENCE,2026-09-02 04:09:18,,,,
+85,98,20,,CLOSED,2026-09-21 11:45:52,2026-10-15 02:20:09,DATA_ENTRY_ERROR,RECOVERY,Digits transposed during manual entry; source slip confirms the other stage.
+86,101,19,1,CLOSED,2025-12-24 07:51:39,2025-12-30 01:19:56,PROCESS_LOSS_EXPLAINED,RECOVERY,Dust and fines loss from shredder confirmed by bag-house logs.
+87,102,19,1,CLOSED,2026-08-31 03:14:23,2026-09-18 04:04:42,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+88,103,19,,CLOSED,2026-01-09 18:51:19,2026-01-29 20:27:04,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+89,104,24,,CLOSED,2026-09-12 15:05:13,2026-09-27 16:27:18,EVIDENCE_SUBMITTED_LATE,TRANSPORTATION,Document uploaded by stakeholder after reminder; values consistent.
+90,105,19,,CLOSED,2026-09-12 12:24:53,2026-10-03 06:32:36,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+91,106,21,1,CLOSED,2026-01-26 01:13:21,2026-02-10 22:05:54,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+92,107,20,,CLOSED,2026-07-31 07:01:43,2026-08-03 06:27:19,EVIDENCE_SUBMITTED_LATE,TRANSPORTATION,Document uploaded by stakeholder after reminder; values consistent.
+93,108,19,1,CLOSED,2026-10-09 20:45:51,2026-10-25 05:34:43,DATA_ENTRY_ERROR,RECEIVING,Digits transposed during manual entry; source slip confirms the other stage.
+94,109,21,,CLOSED,2026-01-26 07:18:36,2026-01-31 08:45:25,NO_ISSUE,COLLECTION,Difference explained by documented packaging removal per SOP; no action required.
+95,110,20,,CLOSED,2026-08-03 00:29:56,2026-08-13 13:28:42,PROCESS_LOSS_EXPLAINED,RECOVERY,Dust and fines loss from shredder confirmed by bag-house logs.
+96,111,19,,ASSIGNED,2026-08-14 22:56:53,,,,Requested weighbridge calibration certificate and driver statement.
+97,112,24,,CLOSED,2026-08-30 20:59:58,2026-09-12 22:23:26,INCONCLUSIVE,RECOVERY,Stakeholder did not respond within the evidence window.
+98,113,20,,CLOSED,2026-09-30 00:32:14,2026-10-09 18:11:37,DATA_ENTRY_ERROR,RECEIVING,Digits transposed during manual entry; source slip confirms the other stage.
+99,114,24,,CLOSED,2026-09-16 19:33:31,2026-10-03 18:48:07,EVIDENCE_SUBMITTED_LATE,RECOVERY,Document uploaded by stakeholder after reminder; values consistent.
+100,115,24,,CLOSED,2026-07-16 15:09:41,2026-07-24 18:28:09,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+101,116,24,1,CLOSED,2026-07-11 23:15:05,2026-08-03 22:10:06,EVIDENCE_SUBMITTED_LATE,COLLECTION,Document uploaded by stakeholder after reminder; values consistent.
+102,117,20,,CLOSED,2026-06-29 17:44:19,2026-07-15 14:53:29,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+103,118,21,1,CLOSED,2026-07-01 14:47:49,2026-07-13 21:49:45,EVIDENCE_SUBMITTED_LATE,RECEIVING,Document uploaded by stakeholder after reminder; values consistent.
+104,119,20,,CLOSED,2026-04-24 07:48:30,2026-05-08 22:04:17,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+105,120,24,,CLOSED,2026-10-29 09:05:19,2026-11-06 11:22:36,DATA_ENTRY_ERROR,RECEIVING,Digits transposed during manual entry; source slip confirms the other stage.
+106,121,20,1,IN_PROGRESS,2026-10-29 19:20:08,,,,
+107,122,21,,CLOSED,2026-05-14 01:59:19,2026-06-05 12:35:13,EVIDENCE_SUBMITTED_LATE,COLLECTION,Document uploaded by stakeholder after reminder; values consistent.
+108,123,24,1,CLOSED,2026-05-20 16:46:00,2026-06-06 00:15:05,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+109,124,20,1,IN_PROGRESS,2026-06-05 00:18:18,,,,Requested weighbridge calibration certificate and driver statement.
+110,125,24,,CLOSED,2026-06-10 19:31:52,2026-06-26 14:44:20,EVIDENCE_SUBMITTED_LATE,RECEIVING,Document uploaded by stakeholder after reminder; values consistent.
+111,126,19,1,AWAITING_EVIDENCE,2026-02-25 06:29:10,,,,
+112,127,21,1,CLOSED,2026-03-09 04:05:22,2026-03-11 05:27:23,EVIDENCE_SUBMITTED_LATE,RECOVERY,Document uploaded by stakeholder after reminder; values consistent.
+113,128,19,1,CLOSED,2026-09-18 00:57:30,2026-10-05 17:35:32,WEIGHBRIDGE_CALIBRATION,RECEIVING,Origin weighbridge stamping certificate had lapsed; recalibrated by Legal Metrology.
+114,129,24,,CLOSED,2026-09-29 02:19:26,2026-10-07 14:22:20,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+115,130,21,,CLOSED,2026-03-27 03:48:17,2026-04-09 00:19:31,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+116,131,21,1,AWAITING_EVIDENCE,2026-04-05 09:30:07,,,,
+117,132,19,1,CLOSED,2026-06-07 14:18:22,2026-06-15 04:24:16,TARE_WEIGHT_ERROR,RECEIVING,Pallet and gaylord tare not deducted at origin; corrected net agrees within 0.4%.
+118,133,24,,CLOSED,2026-09-07 10:12:53,2026-09-20 12:09:40,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+119,134,20,1,CLOSED,2026-09-05 20:59:12,2026-09-13 05:57:58,NO_ISSUE,COLLECTION,Difference explained by documented packaging removal per SOP; no action required.
+120,135,24,,CLOSED,2026-09-04 19:50:02,2026-09-26 08:33:38,WEIGHBRIDGE_CALIBRATION,RECEIVING,Origin weighbridge stamping certificate had lapsed; recalibrated by Legal Metrology.
+121,136,21,,CLOSED,2026-03-01 21:40:05,2026-03-24 21:40:40,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+122,137,19,,ASSIGNED,2026-10-13 10:36:23,,,,Requested weighbridge calibration certificate and driver statement.
+123,138,21,,CLOSED,2026-02-11 10:57:49,2026-03-04 21:39:11,EVIDENCE_SUBMITTED_LATE,COLLECTION,Document uploaded by stakeholder after reminder; values consistent.
+124,139,19,1,CLOSED,2026-09-19 15:31:53,2026-10-12 14:38:15,DATA_ENTRY_ERROR,RECEIVING,Digits transposed during manual entry; source slip confirms the other stage.
+125,140,20,,CLOSED,2026-09-19 04:53:21,2026-10-05 20:54:44,EVIDENCE_SUBMITTED_LATE,COLLECTION,Document uploaded by stakeholder after reminder; values consistent.
+126,141,20,1,CLOSED,2026-04-03 21:02:27,2026-04-12 02:12:10,NO_ISSUE,RECOVERY,Difference explained by documented packaging removal per SOP; no action required.
+127,142,19,,CLOSED,2026-06-11 23:54:29,2026-06-22 04:28:50,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+128,143,19,1,IN_PROGRESS,2026-10-31 19:06:25,,,,Requested weighbridge calibration certificate and driver statement.
+129,144,21,1,CLOSED,2026-06-13 22:32:14,2026-06-22 23:45:58,DATA_ENTRY_ERROR,RECOVERY,Digits transposed during manual entry; source slip confirms the other stage.
+130,145,21,,CLOSED,2026-02-24 18:00:33,2026-03-18 17:36:37,EVIDENCE_SUBMITTED_LATE,COLLECTION,Document uploaded by stakeholder after reminder; values consistent.
+131,146,20,1,CLOSED,2026-02-04 22:58:08,2026-02-15 03:25:31,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+132,147,19,,CLOSED,2026-08-29 11:58:24,2026-09-08 19:13:30,TARE_WEIGHT_ERROR,RECEIVING,Pallet and gaylord tare not deducted at origin; corrected net agrees within 0.4%.
+133,148,19,,CLOSED,2026-10-16 02:59:16,2026-11-02 01:46:03,DATA_ENTRY_ERROR,RECOVERY,Digits transposed during manual entry; source slip confirms the other stage.
+134,149,21,,IN_PROGRESS,2025-12-29 07:43:17,,,,
+135,150,21,,CLOSED,2026-01-13 03:12:15,2026-01-29 21:36:48,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+136,151,21,,CLOSED,2026-03-18 22:05:04,2026-04-09 16:12:21,DATA_ENTRY_ERROR,RECEIVING,Digits transposed during manual entry; source slip confirms the other stage.
+137,152,19,,CLOSED,2026-08-10 11:20:06,2026-09-02 12:23:35,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+138,153,21,1,CLOSED,2026-01-09 01:34:45,2026-01-18 14:22:35,INCONCLUSIVE,COLLECTION,Stakeholder did not respond within the evidence window.
+139,154,21,1,CLOSED,2026-03-18 07:56:27,2026-04-05 11:41:52,WEIGHBRIDGE_CALIBRATION,RECEIVING,Origin weighbridge stamping certificate had lapsed; recalibrated by Legal Metrology.
+140,156,19,1,CLOSED,2026-03-26 12:44:01,2026-04-07 00:20:53,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+141,157,19,1,CLOSED,2026-07-11 01:41:41,2026-07-24 11:09:26,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+142,158,21,,CLOSED,2026-02-12 22:10:58,2026-03-04 00:16:25,EVIDENCE_SUBMITTED_LATE,COLLECTION,Document uploaded by stakeholder after reminder; values consistent.
+143,159,19,1,CLOSED,2026-02-23 05:09:19,2026-02-28 14:56:56,PROCESS_LOSS_EXPLAINED,RECOVERY,Dust and fines loss from shredder confirmed by bag-house logs.
+144,160,21,1,CLOSED,2026-02-03 03:30:12,2026-02-09 04:54:41,EVIDENCE_SUBMITTED_LATE,TRANSPORTATION,Document uploaded by stakeholder after reminder; values consistent.
+145,161,20,1,CLOSED,2025-12-24 12:10:54,2025-12-26 12:22:24,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+146,162,20,,AWAITING_EVIDENCE,2026-11-04 22:58:38,,,,Requested weighbridge calibration certificate and driver statement.
+147,163,19,1,CLOSED,2026-03-03 11:55:40,2026-03-24 09:43:37,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+148,164,20,,IN_PROGRESS,2026-10-07 13:47:36,,,,
+149,165,19,1,IN_PROGRESS,2026-09-15 01:50:36,,,,
+150,166,19,,CLOSED,2026-03-22 12:01:19,2026-04-14 20:25:41,EVIDENCE_SUBMITTED_LATE,COLLECTION,Document uploaded by stakeholder after reminder; values consistent.
+151,167,24,,CLOSED,2026-04-19 09:21:37,2026-04-27 05:46:12,NO_ISSUE,RECOVERY,Difference explained by documented packaging removal per SOP; no action required.
+152,168,19,,CLOSED,2026-03-25 00:20:43,2026-03-29 07:49:03,WEIGHBRIDGE_CALIBRATION,RECEIVING,Origin weighbridge stamping certificate had lapsed; recalibrated by Legal Metrology.
+153,169,20,,CLOSED,2026-02-11 16:48:37,2026-02-15 11:30:50,REFERRED_TO_REGULATOR,RECEIVING,Repeat pattern for this stakeholder; referred to the State PCB.
+154,170,21,,CLOSED,2026-03-11 01:15:50,2026-03-27 10:06:34,MATERIAL_DIVERSION_SUSPECTED,RECOVERY,Unexplained shortfall; GPS log shows an unscheduled 3 h halt. Escalated to admin.
+155,171,20,,CLOSED,2026-10-08 16:20:53,2026-10-22 02:45:51,WEIGHBRIDGE_CALIBRATION,RECEIVING,Origin weighbridge stamping certificate had lapsed; recalibrated by Legal Metrology.
+156,172,24,1,CLOSED,2026-09-05 12:57:27,2026-09-25 02:04:52,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+157,173,19,1,CLOSED,2026-06-26 08:33:58,2026-07-05 17:42:52,DATA_ENTRY_ERROR,RECOVERY,Digits transposed during manual entry; source slip confirms the other stage.
+158,174,24,,IN_PROGRESS,2026-11-05 20:44:09,,,,
+159,175,24,,CLOSED,2026-05-04 06:09:08,2026-05-28 00:27:35,DATA_ENTRY_ERROR,RECEIVING,Digits transposed during manual entry; source slip confirms the other stage.
+160,176,20,1,CLOSED,2026-01-06 02:46:28,2026-01-17 13:02:32,TARE_WEIGHT_ERROR,RECEIVING,Pallet and gaylord tare not deducted at origin; corrected net agrees within 0.4%.
+161,177,21,1,CLOSED,2026-01-30 03:55:52,2026-02-02 20:58:31,MATERIAL_DIVERSION_SUSPECTED,RECOVERY,Unexplained shortfall; GPS log shows an unscheduled 3 h halt. Escalated to admin.
+162,178,21,,CLOSED,2026-01-08 07:58:35,2026-01-15 20:15:09,EVIDENCE_SUBMITTED_LATE,COLLECTION,Document uploaded by stakeholder after reminder; values consistent.
+163,179,21,1,CLOSED,2026-03-20 05:03:01,2026-03-24 08:48:44,TARE_WEIGHT_ERROR,RECEIVING,Pallet and gaylord tare not deducted at origin; corrected net agrees within 0.4%.
+164,180,19,,CLOSED,2026-04-14 21:32:16,2026-04-17 00:32:44,EVIDENCE_SUBMITTED_LATE,COLLECTION,Document uploaded by stakeholder after reminder; values consistent.
+165,182,19,,CLOSED,2026-09-02 09:09:38,2026-09-25 10:01:01,EVIDENCE_SUBMITTED_LATE,COLLECTION,Document uploaded by stakeholder after reminder; values consistent.
+166,183,19,,CLOSED,2026-01-18 04:01:43,2026-01-22 06:07:45,WEIGHBRIDGE_CALIBRATION,RECEIVING,Origin weighbridge stamping certificate had lapsed; recalibrated by Legal Metrology.
+167,184,21,1,CLOSED,2026-02-04 15:21:08,2026-02-21 16:53:08,PROCESS_LOSS_EXPLAINED,RECOVERY,Dust and fines loss from shredder confirmed by bag-house logs.
+168,185,20,1,CLOSED,2026-10-08 05:52:11,2026-10-22 10:35:26,WEIGHBRIDGE_CALIBRATION,RECEIVING,Origin weighbridge stamping certificate had lapsed; recalibrated by Legal Metrology.
+169,186,24,1,CLOSED,2026-09-24 21:57:31,2026-09-26 23:16:25,DATA_ENTRY_ERROR,RECOVERY,Digits transposed during manual entry; source slip confirms the other stage.
+170,187,24,1,CLOSED,2026-06-11 05:25:01,2026-06-25 07:57:56,PROCESS_LOSS_EXPLAINED,RECOVERY,Dust and fines loss from shredder confirmed by bag-house logs.
+171,188,21,,CLOSED,2026-01-08 03:40:36,2026-01-28 15:52:17,DATA_ENTRY_ERROR,RECOVERY,Digits transposed during manual entry; source slip confirms the other stage.
+172,189,20,,CLOSED,2025-12-30 19:59:21,2026-01-13 22:44:48,EVIDENCE_SUBMITTED_LATE,RECEIVING,Document uploaded by stakeholder after reminder; values consistent.
+173,190,20,1,CLOSED,2026-08-12 10:32:55,2026-08-17 20:27:23,TARE_WEIGHT_ERROR,RECEIVING,Pallet and gaylord tare not deducted at origin; corrected net agrees within 0.4%.
+174,191,19,1,CLOSED,2026-11-02 18:39:01,2026-11-06 02:53:55,DATA_ENTRY_ERROR,RECOVERY,Digits transposed during manual entry; source slip confirms the other stage.
+175,192,24,1,CLOSED,2026-10-10 03:33:55,2026-10-12 04:33:32,EVIDENCE_SUBMITTED_LATE,COLLECTION,Document uploaded by stakeholder after reminder; values consistent.
+176,193,19,,CLOSED,2026-03-26 16:19:39,2026-04-18 19:44:48,DATA_ENTRY_ERROR,RECEIVING,Digits transposed during manual entry; source slip confirms the other stage.
+177,194,24,,CLOSED,2026-06-04 03:40:42,2026-06-10 17:39:19,DATA_ENTRY_ERROR,RECOVERY,Digits transposed during manual entry; source slip confirms the other stage.
+178,195,19,1,CLOSED,2026-05-14 06:43:00,2026-05-31 14:02:37,NO_ISSUE,RECEIVING,Difference explained by documented packaging removal per SOP; no action required.
+179,196,21,1,CLOSED,2026-07-10 23:43:47,2026-07-13 23:17:20,PARTIAL_UNLOADING,RECEIVING,Part of the load was dropped at an intermediate warehouse and delivered on a later trip.
+180,197,20,,CLOSED,2026-07-11 06:17:09,2026-08-01 05:16:59,EVIDENCE_SUBMITTED_LATE,COLLECTION,Document uploaded by stakeholder after reminder; values consistent.
+181,198,24,1,AWAITING_EVIDENCE,2026-08-13 16:29:10,,,,
+182,199,19,1,AWAITING_EVIDENCE,2026-11-17 12:40:28,,,,

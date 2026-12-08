@@ -1,0 +1,18 @@
+organization_id,org_name,org_type,registration_number,gstin,contact_email,contact_phone,address_line,city,state,pincode,status,registered_on
+1,GreenLoop Collections Pvt Ltd,COLLECTION_AGENCY,KSPCB/EWM/CA/2021/0412,29RYSCY4551A1ZS,compliance@greenloop.in,+91 80 4127 3390,"No. 42, 3rd Phase, Peenya Industrial Area",Bengaluru,Karnataka,560058,ACTIVE,2021-03-18
+2,ReCircuit E-Waste Collectors LLP,COLLECTION_AGENCY,TNPCB/EWM/CA/2022/0177,33UYQFM1903J1ZD,compliance@recircuit.co.in,+91 44 2625 8814,"Plot 18, SIDCO Industrial Estate, Ambattur",Chennai,Tamil Nadu,600098,ACTIVE,2022-07-04
+3,Sri Lakshmi & Sons E-Waste (Collection) Pvt. Ltd.,COLLECTION_AGENCY,KSPCB/EWM/CA/2020/0093,29XXFCZ5636A1Z7,compliance@srilakshmiewaste.com,+91 821 248 6612,"#311, Hebbal Industrial Area, Metagalli Post",Mysuru,Karnataka,570016,ACTIVE,2020-11-23
+4,UrbanBin Collection Services,COLLECTION_AGENCY,MPCB/EWM/CA/2023/0528,27SLKFT4549B1ZA,compliance@urbanbin.in,+91 20 2687 1045,"Sr. No. 156, Magarpatta Road, Hadapsar",Pune,Maharashtra,411028,SUSPENDED,2023-02-09
+5,Swift Haul Logistics Pvt Ltd,TRANSPORTER,KA/TPT/HW/2019/1186,29HHRCB3735L1Z0,compliance@swifthaul.in,+91 80 2839 5521,"17/2, Tumkur Road, Yeshwanthpur",Bengaluru,Karnataka,560022,ACTIVE,2019-08-30
+6,Deccan Green Freight,TRANSPORTER,TS/TPT/HW/2021/0440,36AYBFE9766L1ZP,compliance@deccangreenfreight.com,+91 40 2307 6198,"H.No. 5-9-22, IDA Balanagar",Hyderabad,Telangana,500037,ACTIVE,2021-01-12
+7,Coromandel Carriers,TRANSPORTER,TN/TPT/HW/2020/0761,33GUJFC8019Q1ZQ,compliance@coromandelcarriers.in,+91 44 2499 3307,"22, GST Road, Guindy",Chennai,Tamil Nadu,600032,ACTIVE,2020-05-27
+8,Sahyadri Transport Co.,TRANSPORTER,MH/TPT/HW/2018/2093,27SKBFZ4638M1ZB,compliance@sahyadritransport.in,+91 20 2712 4480,"Gat No. 77, Nashik Phata, Kasarwadi",Pune,Maharashtra,411034,INACTIVE,2018-10-15
+9,EcoReclaim Recyclers Pvt Ltd,RECYCLER,TNPCB/EWM/REC/2019/0021,33CDQCF7764W1Z1,compliance@ecoreclaim.in,+91 4344 276 900,"Plot B-14, SIPCOT Industrial Complex Phase II",Hosur,Tamil Nadu,635109,ACTIVE,2019-04-02
+10,Vasudha Metal Recovery Ltd,RECYCLER,TSPCB/EWM/REC/2020/0034,36BRUCZ5452C1ZR,compliance@vasudhametal.com,+91 8455 242 118,"Survey No. 214, IDA Patancheru",Sangareddy,Telangana,502319,ACTIVE,2020-02-17
+11,Navya E-Recycling Solutions Pvt Ltd,RECYCLER,MPCB/EWM/REC/2021/0057,27VFXCR8623P1ZQ,compliance@navyarecycling.in,+91 2135 661 402,"Plot E-52, MIDC Chakan Phase II",Pune,Maharashtra,410501,ACTIVE,2021-06-21
+12,Bharat Urban Mining Ltd,RECYCLER,UPPCB/EWM/REC/2018/0012,09PRFCR1215L1ZE,compliance@bharaturbanmining.com,+91 120 456 7720,"Plot 9, Ecotech-III, Udyog Kendra",Greater Noida,Uttar Pradesh,201306,ACTIVE,2018-09-05
+13,Zentrix Electronics India Pvt Ltd,PRODUCER,CPCB/EPR/PRO/2023/1187,06ZRECY9807Q1ZK,compliance@zentrix.co.in,+91 124 471 9000,"Tower B, Cyber Park, Sector 39",Gurugram,Haryana,122001,ACTIVE,2023-04-11
+14,Aarna Mobile Devices Pvt Ltd,PRODUCER,CPCB/EPR/PRO/2023/1342,09KVBCS7957X1Z8,compliance@aarnamobile.com,+91 120 690 2200,"C-41, Sector 63",Noida,Uttar Pradesh,201301,ACTIVE,2023-06-19
+15,Lumen Home Appliances Ltd,PRODUCER,CPCB/EPR/PRO/2022/0876,24RPJCQ8841Y1Z6,compliance@lumenappliances.in,+91 79 2589 3311,"Survey 118, Changodar Industrial Estate",Ahmedabad,Gujarat,382213,ACTIVE,2022-12-01
+16,Sterling Compliance Auditors LLP,AUDIT_FIRM,LLPIN-AAK-4471,29KUVFL6191P1Z8,compliance@sterlingaudit.in,+91 80 4092 5560,"3rd Floor, Prestige Meridian 1, MG Road",Bengaluru,Karnataka,560001,ACTIVE,2020-09-14
+17,Kolkata Kabadi Collective,COLLECTION_AGENCY,WBPCB/EWM/CA/2026/0219,,compliance@kabadicollective.org,,"14/1 Canal East Road, Ultadanga",Kolkata,West Bengal,700067,ACTIVE,2026-11-03

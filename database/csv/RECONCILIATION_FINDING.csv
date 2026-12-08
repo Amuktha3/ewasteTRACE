@@ -1,0 +1,200 @@
+finding_id,batch_id,event_id,evidence_id,claim_id,facility_id,finding_type,severity,expected_value,recorded_value,difference_value,description,detected_by,detected_by_user_id,detected_at,status
+1,EWB-26-1002,16,,,,QUANTITY_MISMATCH,HIGH,500.000,470.000,-30.000,Receiving quantity 470.000 kg differs from transportation quantity 500.000 kg by 6.00% (tolerance 1.0%).,SYSTEM,,2026-10-28 04:20:34,UNDER_INVESTIGATION
+2,EWB-26-1003,18,,,,QUANTITY_MISMATCH,HIGH,800.000,760.000,-40.000,Transportation quantity 760.000 kg differs from collection quantity 800.000 kg by 5.00%.,SYSTEM,,2026-09-09 20:45:35,ESCALATED
+3,EWB-26-1006,54,,,,QUANTITY_MISMATCH,HIGH,600.000,624.000,24.000,Receiving quantity 624.000 kg EXCEEDS transportation quantity 600.000 kg by 4.00%.,SYSTEM,,2026-05-21 02:20:35,RESOLVED
+4,EWB-26-1007,65,,,,MISSING_EVENT,MEDIUM,,,,RECEIVING recorded without any TRANSPORTATION event for this batch.,SYSTEM,,2026-11-03 16:16:00,OPEN
+5,EWB-26-1008,68,,,,TIMESTAMP_INCONSISTENCY,MEDIUM,,,,RECEIVING (03-10-2026 09:10) is earlier than TRANSPORTATION departure (03-10-2026 14:30).,SYSTEM,,2026-10-03 11:42:00,RESOLVED
+6,EWB-26-1009,81,,,,TIMESTAMP_INCONSISTENCY,LOW,,,,PROCESSING event_timestamp 02-12-2026 is in the future relative to recorded_at.,SYSTEM,,2026-11-14 17:47:00,OPEN
+7,EWB-26-1010,82,,,,TIMESTAMP_INCONSISTENCY,LOW,,,,COLLECTION event (14-09-2026) predates batch creation (16-09-2026).,SYSTEM,,2026-09-14 16:15:00,DISMISSED
+8,EWB-26-1014,,,,,INVALID_LINEAGE,HIGH,1000.000,950.000,-50.000,Children of split total 950.000 kg; parent received 1000.000 kg (50.000 kg unaccounted).,SYSTEM,,2026-09-23 11:15:00,UNDER_INVESTIGATION
+9,EWB-26-1022,,,,,INVALID_LINEAGE,CRITICAL,300.000,320.000,20.000,Parent EWB-26-1020 transferred 320.000 kg but only 300.000 kg was received.,SYSTEM,,2026-10-16 09:05:00,OPEN
+10,EWB-26-1028,,,,,INVALID_LINEAGE,HIGH,,,,Cycle detected: EWB-26-1028 -> EWB-26-1029 -> EWB-26-1028.,SYSTEM,,2026-10-23 15:05:00,OPEN
+11,EWB-26-1030,172,,,,MASS_BALANCE,HIGH,900.000,839.970,-60.030,Recovered + residue = 839.970 kg vs 900.000 kg input; ~6.67% unexplained.,SYSTEM,,2026-09-14 18:57:11,UNDER_INVESTIGATION
+12,EWB-26-1032,197,,,,MASS_BALANCE,CRITICAL,120.000,131.500,11.500,Recovered outputs 131.500 kg EXCEED processed input 120.000 kg.,SYSTEM,,2026-10-17 09:38:44,OPEN
+13,EWB-26-1034,,,9,,DUPLICATE_CERTIFICATE_CLAIM,HIGH,,,,Certificate EPR-EW-2607-04144 already claimed against EWB-26-1033.,SYSTEM,,2026-07-19 16:35:00,UNDER_INVESTIGATION
+14,EWB-26-1034,,,9,,CERTIFICATE_OVERCLAIM,HIGH,1500.000,1900.000,400.000,Total claims 1900.000 kg exceed certified 1500.000 kg on EPR-EW-2607-04144.,SYSTEM,,2026-07-19 16:35:00,UNDER_INVESTIGATION
+15,EWB-26-1035,,,11,,DUPLICATE_CERTIFICATE_CLAIM,LOW,,,,Identical claim submitted twice within one minute.,SYSTEM,,2026-08-25 15:03:00,DISMISSED
+16,EWB-26-1036,,,12,,INVALID_CERTIFICATE,MEDIUM,,,,Claim against expired certificate EPR-EW-2506-04151 (expired 2026-06-10).,SYSTEM,,2026-08-29 12:01:00,RESOLVED
+17,EWB-26-1037,,,13,,INVALID_CERTIFICATE,HIGH,,,,Claim against REVOKED certificate EPR-EW-2605-02302 (issuer authorization lapsed).,SYSTEM,,2026-07-08 10:01:00,ESCALATED
+18,EWB-26-1039,,,15,,DUPLICATE_CERTIFICATE_NUMBER,MEDIUM,,,,"Certificate number EPR-EW-2604-06205 issued by two different recyclers (Vasudha, Bharat Urban Mining).",SYSTEM,,2026-05-02 15:50:48,RESOLVED
+19,EWB-26-1042,,,18,,CERTIFICATE_OVERCLAIM,HIGH,698.000,759.000,61.000,Claimed 759.000 kg exceeds certified 698.000 kg for this batch.,SYSTEM,,2026-04-14 11:01:00,RESOLVED
+20,EWB-26-1045,349,,,7,CAPACITY_VIOLATION,HIGH,2000.000,2444.556,444.556,Vasudha Jeedimetla received 2444.556 kg in Oct-2026 against 2000.00 kg/month registered capacity.,SYSTEM,,2026-10-25 19:03:07,OPEN
+21,EWB-26-1048,383,,,4,UNAUTHORIZED_MATERIAL,HIGH,,,,BATTERY batch received at a facility authorized only for ITEW.,SYSTEM,,2026-09-30 12:44:24,RESOLVED
+22,EWB-26-1050,400,,,8,EXPIRED_AUTHORIZATION,HIGH,,,,Navya Chakan authorization valid until 30-06-2026; batch received 2026-08 after expiry.,SYSTEM,,2026-08-14 00:37:41,ESCALATED
+23,EWB-26-1051,,,,,SUSPENDED_STAKEHOLDER,HIGH,,,,"Batch created by UrbanBin Collection Services, suspended since 15-05-2026.",SYSTEM,,2026-07-20 10:05:00,UNDER_INVESTIGATION
+24,EWB-26-1052,407,204,,,EVIDENCE_HASH_MISMATCH,CRITICAL,,,,Weighbridge slip hash changed after upload; file now shows NET 542 kg (event says 512 kg).,SYSTEM,,2026-11-15 02:05:00,UNDER_INVESTIGATION
+25,EWB-26-1053,418,,,,MISSING_EVIDENCE,MEDIUM,,,,No weighbridge slip or receiving report for the RECEIVING event.,SYSTEM,,2026-10-23 18:51:11,OPEN
+26,EWB-26-1054,422,,,,QUANTITY_MISMATCH,HIGH,485.000,470.000,-15.000,Receiving quantity 470.000 kg is short of transportation quantity 485.000 kg by 3.09%.,SYSTEM,,2026-09-17 09:30:56,RESOLVED
+27,EWB-26-1054,422,209,,,EVIDENCE_VALUE_MISMATCH,MEDIUM,485.000,470.000,-15.000,Weighbridge slip (reviewed OCR) shows NET 485 kg; RECEIVING event records 470 kg.,SYSTEM,,2026-09-17 10:00:56,RESOLVED
+28,EWB-26-1058,,224,,,DUPLICATE_EVIDENCE,HIGH,,,,Weighbridge slip hash identical to evidence #223 on EWB-26-1057.,SYSTEM,,2026-10-08 20:46:08,OPEN
+29,EWB-26-1059,466,,,,UNIT_INCONSISTENCY,MEDIUM,,,,Batch tracked in UNITS (1250) but RECEIVING recorded in KG (186.400); stages cannot be compared.,SYSTEM,,2026-10-27 23:12:30,OPEN
+30,EWB-26-1065,532,,,,INCOMPLETE_RECORD,LOW,,,,TRANSPORTATION event has no vehicle number.,SYSTEM,,2026-10-31 03:17:44,OPEN
+31,EWB-26-1065,,,,,MISSING_EVIDENCE,MEDIUM,,,,"No manifest, weighbridge slip or receipt uploaded for any stage.",SYSTEM,,2026-11-02 02:23:46,OPEN
+32,EWB-26-1067,538,,,,VEHICLE_CONFLICT,HIGH,,,,"Vehicle KA05MN4821 departed for Sangareddy at 11:30 while still en route to Hosur (EWB-26-1066, arrived 12:10).",SYSTEM,,2026-11-04 12:46:00,OPEN
+33,EWB-26-1068,541,,,,OVERDUE_STAGE,MEDIUM,,,,In transit for more than 14 days with no RECEIVING event (expected transit < 12 h).,SYSTEM,,2026-10-22 17:02:33,OPEN
+34,EWB-26-1069,544,,,,OVERDUE_STAGE,MEDIUM,,,,Received 60+ days ago and not yet processed (expected total lifecycle 40 days).,SYSTEM,,2026-10-28 23:53:50,OPEN
+35,EWB-26-1070,547,,,,QUANTITY_MISMATCH,CRITICAL,2400.000,1872.000,-528.000,Receiving 1872.000 kg vs transport 2400.000 kg: 22.00% short.,SYSTEM,,2026-08-21 06:18:40,ESCALATED
+36,EWB-26-1071,550,,,,QUANTITY_MISMATCH,MEDIUM,870.000,851.700,-18.300,Receiving 851.700 kg vs transport 870.000 kg (2.10%).,SYSTEM,,2026-03-03 20:22:19,RESOLVED
+37,EWB-26-1072,563,,,,QUANTITY_MISMATCH,MEDIUM,540.000,532.400,-7.600,Receiving 532.400 kg vs transport 540.000 kg (1.41%).,SYSTEM,,2026-04-14 18:57:17,DISMISSED
+38,EWB-26-1073,573,,,,QUANTITY_MISMATCH,HIGH,760.000,731.200,-28.800,Receiving 731.200 kg vs transport 760.000 kg (3.79%).,SYSTEM,,2026-06-17 06:24:12,UNDER_INVESTIGATION
+39,EWB-26-1074,585,,,,QUANTITY_MISMATCH,LOW,940.000,0.000,-940.000,RECEIVING recorded 0.000 kg - load rejected and returned.,SYSTEM,,2026-10-20 16:35:00,RESOLVED
+40,EWB-26-0003,628,,,,MISSING_EVIDENCE,LOW,,,,No processing report uploaded within 48 h of the recovery event.,SYSTEM,,2026-11-11 04:13:42,RESOLVED
+41,EWB-26-0008,681,,,,QUANTITY_MISMATCH,CRITICAL,289.000,270.460,-18.540,Receiving quantity 270.460 kg differs from transportation quantity 289.000 kg by 6.42% (tolerance 1.0%).,SYSTEM,,2026-02-25 02:31:49,RESOLVED
+42,EWB-26-0010,704,,,,MISSING_EVIDENCE,LOW,,,,No processing report uploaded within 48 h of the recovery event.,SYSTEM,,2026-07-29 02:43:20,DISMISSED
+43,EWB-26-0025,867,,,,QUANTITY_MISMATCH,CRITICAL,636.000,592.139,-43.861,Receiving quantity 592.139 kg differs from transportation quantity 636.000 kg by 6.90% (tolerance 1.0%).,SYSTEM,,2026-06-24 16:51:51,RESOLVED
+44,EWB-26-0032,956,,,,MASS_BALANCE,HIGH,4392.018,4046.912,-345.106,Recovered + residue = 4046.912 kg vs processed input 4392.018 kg; 7.86% unexplained (tolerance 2.0%).,SYSTEM,,2026-02-07 11:32:00,RESOLVED
+45,EWB-26-0032,946,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-01-12 14:11:58,RESOLVED
+46,EWB-26-0032,950,,,,MISSING_EVIDENCE,LOW,,,,No processing report uploaded within 48 h of the recovery event.,SYSTEM,,2026-02-09 11:35:00,UNDER_INVESTIGATION
+47,EWB-26-0036,993,,,,MISSING_EVIDENCE,MEDIUM,,,,No receiving report uploaded within 48 h of the receiving event.,SYSTEM,,2026-05-11 17:31:01,DISMISSED
+48,EWB-26-0038,1017,,,,QUANTITY_MISMATCH,HIGH,673.200,639.080,-34.120,Receiving quantity 639.080 kg differs from transportation quantity 673.200 kg by 5.07% (tolerance 1.0%).,SYSTEM,,2025-12-26 18:26:07,DISMISSED
+49,EWB-26-0038,1017,,,,MISSING_EVIDENCE,MEDIUM,,,,No receiving report uploaded within 48 h of the receiving event.,SYSTEM,,2025-12-28 18:21:07,RESOLVED
+50,EWB-26-0039,1029,,,,QUANTITY_MISMATCH,HIGH,799.000,771.030,-27.970,Receiving quantity 771.030 kg differs from transportation quantity 799.000 kg by 3.50% (tolerance 1.0%).,SYSTEM,,2026-10-06 07:21:25,DISMISSED
+51,EWB-26-0040,1040,,,,MISSING_EVIDENCE,MEDIUM,,,,No receiving report uploaded within 48 h of the receiving event.,SYSTEM,,2026-09-12 18:58:37,RESOLVED
+52,EWB-26-0044,1084,,,,MISSING_EVIDENCE,LOW,,,,No transport manifest uploaded within 48 h of the transportation event.,SYSTEM,,2026-10-19 06:32:44,RESOLVED
+53,EWB-26-0047,1127,,,,MASS_BALANCE,HIGH,268.782,252.017,-16.765,Recovered + residue = 252.017 kg vs processed input 268.782 kg; 6.24% unexplained (tolerance 2.0%).,SYSTEM,,2026-05-19 06:32:46,RESOLVED
+54,EWB-26-0049,1149,,,,MASS_BALANCE,HIGH,1278.237,1214.174,-64.063,Recovered + residue = 1214.174 kg vs processed input 1278.237 kg; 5.01% unexplained (tolerance 2.0%).,SYSTEM,,2026-05-31 22:23:37,RESOLVED
+55,EWB-26-0049,1141,,,,MISSING_EVIDENCE,LOW,,,,No transport manifest uploaded within 48 h of the transportation event.,SYSTEM,,2026-05-19 09:08:08,DISMISSED
+56,EWB-26-0051,1163,,,,QUANTITY_MISMATCH,MEDIUM,1796.000,1773.033,-22.967,Receiving quantity 1773.033 kg differs from transportation quantity 1796.000 kg by 1.28% (tolerance 1.0%).,SYSTEM,,2026-06-19 06:21:17,RESOLVED
+57,EWB-26-0057,1243,,,,MASS_BALANCE,MEDIUM,1986.653,1891.001,-95.652,Recovered + residue = 1891.001 kg vs processed input 1986.653 kg; 4.81% unexplained (tolerance 2.0%).,SYSTEM,,2026-07-05 17:49:00,DISMISSED
+58,EWB-26-0062,1298,,,,MASS_BALANCE,MEDIUM,612.565,586.967,-25.598,Recovered + residue = 586.967 kg vs processed input 612.565 kg; 4.18% unexplained (tolerance 2.0%).,SYSTEM,,2026-01-07 00:25:25,DISMISSED
+59,EWB-26-0066,1337,,,,QUANTITY_MISMATCH,HIGH,107.942,104.176,-3.766,Receiving quantity 104.176 kg differs from transportation quantity 107.942 kg by 3.49% (tolerance 1.0%).,SYSTEM,,2026-03-12 19:40:03,RESOLVED
+60,EWB-26-0069,1373,,,,MISSING_EVIDENCE,MEDIUM,,,,No receiving report uploaded within 48 h of the receiving event.,SYSTEM,,2026-09-19 08:56:32,RESOLVED
+61,EWB-26-0069,1375,,,,MISSING_EVIDENCE,LOW,,,,No processing report uploaded within 48 h of the recovery event.,SYSTEM,,2026-10-15 16:16:56,DISMISSED
+62,EWB-26-0071,1399,,,,MISSING_EVIDENCE,LOW,,,,No processing report uploaded within 48 h of the recovery event.,SYSTEM,,2026-05-05 03:51:20,RESOLVED
+63,EWB-26-0072,1409,,,,QUANTITY_MISMATCH,HIGH,791.635,753.093,-38.542,Receiving quantity 753.093 kg differs from transportation quantity 791.635 kg by 4.87% (tolerance 1.0%).,SYSTEM,,2026-09-11 12:49:46,RESOLVED
+64,EWB-26-0073,1428,,,,MASS_BALANCE,HIGH,350.839,327.987,-22.852,Recovered + residue = 327.987 kg vs processed input 350.839 kg; 6.51% unexplained (tolerance 2.0%).,SYSTEM,,2026-01-10 03:13:33,RESOLVED
+65,EWB-26-0075,1444,,,,QUANTITY_MISMATCH,MEDIUM,1052.100,1041.164,-10.936,Receiving quantity 1041.164 kg differs from transportation quantity 1052.100 kg by 1.04% (tolerance 1.0%).,SYSTEM,,2026-09-30 14:40:25,RESOLVED
+66,EWB-26-0076,1457,,,,QUANTITY_MISMATCH,MEDIUM,115.900,114.445,-1.455,Receiving quantity 114.445 kg differs from transportation quantity 115.900 kg by 1.26% (tolerance 1.0%).,SYSTEM,,2026-10-20 06:32:47,RESOLVED
+67,EWB-26-0077,1466,,,,MISSING_EVIDENCE,LOW,,,,No transport manifest uploaded within 48 h of the transportation event.,SYSTEM,,2026-06-14 16:22:13,ESCALATED
+68,EWB-26-0079,1491,,,,QUANTITY_MISMATCH,CRITICAL,404.000,376.289,-27.711,Receiving quantity 376.289 kg differs from transportation quantity 404.000 kg by 6.86% (tolerance 1.0%).,SYSTEM,,2026-02-23 04:54:01,RESOLVED
+69,EWB-26-0087,1588,,,,QUANTITY_MISMATCH,CRITICAL,268.800,249.834,-18.966,Receiving quantity 249.834 kg differs from transportation quantity 268.800 kg by 7.06% (tolerance 1.0%).,SYSTEM,,2026-02-18 05:22:54,RESOLVED
+70,EWB-26-0088,1598,,,,QUANTITY_MISMATCH,MEDIUM,1585.286,1539.796,-45.490,Receiving quantity 1539.796 kg differs from transportation quantity 1585.286 kg by 2.87% (tolerance 1.0%).,SYSTEM,,2026-03-18 04:51:37,RESOLVED
+71,EWB-26-0088,1607,,,,MASS_BALANCE,HIGH,1539.796,1452.582,-87.214,Recovered + residue = 1452.582 kg vs processed input 1539.796 kg; 5.66% unexplained (tolerance 2.0%).,SYSTEM,,2026-04-06 23:14:25,RESOLVED
+72,EWB-26-0090,1623,,,,QUANTITY_MISMATCH,CRITICAL,1826.816,1710.183,-116.633,Receiving quantity 1710.183 kg differs from transportation quantity 1826.816 kg by 6.38% (tolerance 1.0%).,SYSTEM,,2026-04-02 12:22:56,RESOLVED
+73,EWB-26-0090,1625,,,,MISSING_EVIDENCE,LOW,,,,No processing report uploaded within 48 h of the recovery event.,SYSTEM,,2026-04-15 14:02:06,RESOLVED
+74,EWB-26-0091,1634,,,,QUANTITY_MISMATCH,HIGH,631.762,604.093,-27.669,Receiving quantity 604.093 kg differs from transportation quantity 631.762 kg by 4.38% (tolerance 1.0%).,SYSTEM,,2026-05-26 17:20:14,DISMISSED
+75,EWB-26-0091,1636,,,,MISSING_EVIDENCE,LOW,,,,No processing report uploaded within 48 h of the recovery event.,SYSTEM,,2026-06-08 22:19:00,RESOLVED
+76,EWB-26-0094,1668,,,,QUANTITY_MISMATCH,CRITICAL,47.600,43.521,-4.079,Receiving quantity 43.521 kg differs from transportation quantity 47.600 kg by 8.57% (tolerance 1.0%).,SYSTEM,,2026-08-28 22:42:59,RESOLVED
+77,EWB-26-0094,1667,,,,MISSING_EVIDENCE,LOW,,,,No transport manifest uploaded within 48 h of the transportation event.,SYSTEM,,2026-08-30 11:36:46,RESOLVED
+78,EWB-26-0095,1678,,,,QUANTITY_MISMATCH,HIGH,564.000,530.970,-33.030,Receiving quantity 530.970 kg differs from transportation quantity 564.000 kg by 5.86% (tolerance 1.0%).,SYSTEM,,2026-07-09 02:02:16,ESCALATED
+79,EWB-26-0095,1678,,,,MISSING_EVIDENCE,MEDIUM,,,,No receiving report uploaded within 48 h of the receiving event.,SYSTEM,,2026-07-11 01:57:16,RESOLVED
+80,EWB-26-0096,1688,,,,QUANTITY_MISMATCH,CRITICAL,75.000,70.426,-4.574,Receiving quantity 70.426 kg differs from transportation quantity 75.000 kg by 6.10% (tolerance 1.0%).,SYSTEM,,2026-05-20 15:49:05,DISMISSED
+81,EWB-26-0098,1712,,,,QUANTITY_MISMATCH,HIGH,979.152,928.162,-50.990,Receiving quantity 928.162 kg differs from transportation quantity 979.152 kg by 5.21% (tolerance 1.0%).,SYSTEM,,2026-02-05 13:11:05,UNDER_INVESTIGATION
+82,EWB-26-0099,1732,,,,MASS_BALANCE,HIGH,4237.132,3890.962,-346.170,Recovered + residue = 3890.962 kg vs processed input 4237.132 kg; 8.17% unexplained (tolerance 2.0%).,SYSTEM,,2026-01-29 04:50:14,DISMISSED
+83,EWB-26-0100,1736,,,,QUANTITY_MISMATCH,CRITICAL,212.925,194.187,-18.738,Receiving quantity 194.187 kg differs from transportation quantity 212.925 kg by 8.80% (tolerance 1.0%).,SYSTEM,,2026-11-17 10:52:53,OPEN
+84,EWB-26-0101,1739,,,,QUANTITY_MISMATCH,HIGH,606.000,582.097,-23.903,Receiving quantity 582.097 kg differs from transportation quantity 606.000 kg by 3.94% (tolerance 1.0%).,SYSTEM,,2026-04-29 20:45:25,RESOLVED
+85,EWB-26-0102,1758,,,,MASS_BALANCE,MEDIUM,647.268,625.059,-22.209,Recovered + residue = 625.059 kg vs processed input 647.268 kg; 3.43% unexplained (tolerance 2.0%).,SYSTEM,,2026-11-18 21:38:45,UNDER_INVESTIGATION
+86,EWB-26-0105,1788,,,,MISSING_EVIDENCE,LOW,,,,No processing report uploaded within 48 h of the recovery event.,SYSTEM,,2026-11-12 09:02:54,UNDER_INVESTIGATION
+87,EWB-26-0109,1829,,,,QUANTITY_MISMATCH,HIGH,932.400,896.099,-36.301,Receiving quantity 896.099 kg differs from transportation quantity 932.400 kg by 3.89% (tolerance 1.0%).,SYSTEM,,2026-03-26 07:37:30,RESOLVED
+88,EWB-26-0110,1842,,,,QUANTITY_MISMATCH,HIGH,841.000,802.316,-38.684,Receiving quantity 802.316 kg differs from transportation quantity 841.000 kg by 4.60% (tolerance 1.0%).,SYSTEM,,2026-01-18 20:55:24,DISMISSED
+89,EWB-26-0111,1853,,,,QUANTITY_MISMATCH,MEDIUM,385.514,379.687,-5.827,Receiving quantity 379.687 kg differs from transportation quantity 385.514 kg by 1.51% (tolerance 1.0%).,SYSTEM,,2026-03-29 14:42:46,RESOLVED
+90,EWB-26-0112,1865,,,,QUANTITY_MISMATCH,MEDIUM,599.000,585.579,-13.421,Receiving quantity 585.579 kg differs from transportation quantity 599.000 kg by 2.24% (tolerance 1.0%).,SYSTEM,,2026-07-02 02:10:04,DISMISSED
+91,EWB-26-0114,1889,,,,MISSING_EVIDENCE,MEDIUM,,,,No receiving report uploaded within 48 h of the receiving event.,SYSTEM,,2026-02-28 00:34:20,ESCALATED
+92,EWB-26-0118,1926,,,,QUANTITY_MISMATCH,HIGH,2980.700,2849.031,-131.669,Receiving quantity 2849.031 kg differs from transportation quantity 2980.700 kg by 4.42% (tolerance 1.0%).,SYSTEM,,2026-01-24 01:10:56,UNDER_INVESTIGATION
+93,EWB-26-0120,1949,,,,QUANTITY_MISMATCH,HIGH,169.900,159.715,-10.185,Receiving quantity 159.715 kg differs from transportation quantity 169.900 kg by 5.99% (tolerance 1.0%).,SYSTEM,,2026-06-24 06:46:09,RESOLVED
+94,EWB-26-0121,1961,,,,QUANTITY_MISMATCH,HIGH,1152.571,1094.910,-57.661,Receiving quantity 1094.910 kg differs from transportation quantity 1152.571 kg by 5.00% (tolerance 1.0%).,SYSTEM,,2026-09-28 15:52:05,RESOLVED
+95,EWB-26-0123,1996,,,,MASS_BALANCE,MEDIUM,2813.088,2709.953,-103.135,Recovered + residue = 2709.953 kg vs processed input 2813.088 kg; 3.67% unexplained (tolerance 2.0%).,SYSTEM,,2026-04-13 22:24:08,DISMISSED
+96,EWB-26-0125,2001,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-11-11 18:36:27,UNDER_INVESTIGATION
+97,EWB-26-0126,2013,,,,MASS_BALANCE,HIGH,965.360,893.079,-72.281,Recovered + residue = 893.079 kg vs processed input 965.360 kg; 7.49% unexplained (tolerance 2.0%).,SYSTEM,,2026-08-31 20:23:51,UNDER_INVESTIGATION
+98,EWB-26-0129,2050,,,,MASS_BALANCE,MEDIUM,2055.918,1957.001,-98.917,Recovered + residue = 1957.001 kg vs processed input 2055.918 kg; 4.81% unexplained (tolerance 2.0%).,SYSTEM,,2026-09-19 01:30:29,RESOLVED
+99,EWB-26-0138,2141,,,,QUANTITY_MISMATCH,CRITICAL,211.132,197.400,-13.732,Receiving quantity 197.400 kg differs from transportation quantity 211.132 kg by 6.50% (tolerance 1.0%).,SYSTEM,,2026-11-13 21:00:47,OPEN
+100,EWB-26-0138,2139,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-11-14 19:07:02,OPEN
+101,EWB-26-0146,2236,,,,MASS_BALANCE,HIGH,669.043,621.099,-47.944,Recovered + residue = 621.099 kg vs processed input 669.043 kg; 7.17% unexplained (tolerance 2.0%).,SYSTEM,,2025-12-21 11:01:37,RESOLVED
+102,EWB-26-0154,2323,,,,QUANTITY_MISMATCH,HIGH,1798.500,1730.054,-68.446,Receiving quantity 1730.054 kg differs from transportation quantity 1798.500 kg by 3.81% (tolerance 1.0%).,SYSTEM,,2026-08-28 16:13:46,RESOLVED
+103,EWB-26-0155,2334,,,,QUANTITY_MISMATCH,HIGH,899.741,864.170,-35.571,Receiving quantity 864.170 kg differs from transportation quantity 899.741 kg by 3.95% (tolerance 1.0%).,SYSTEM,,2026-01-08 23:57:46,RESOLVED
+104,EWB-26-0161,2402,,,,MISSING_EVIDENCE,LOW,,,,No transport manifest uploaded within 48 h of the transportation event.,SYSTEM,,2026-09-10 13:33:15,RESOLVED
+105,EWB-26-0161,2403,,,,MISSING_EVIDENCE,MEDIUM,,,,No receiving report uploaded within 48 h of the receiving event.,SYSTEM,,2026-09-10 21:34:17,DISMISSED
+106,EWB-26-0163,2426,,,,QUANTITY_MISMATCH,MEDIUM,201.427,198.516,-2.911,Receiving quantity 198.516 kg differs from transportation quantity 201.427 kg by 1.45% (tolerance 1.0%).,SYSTEM,,2026-01-24 02:26:41,RESOLVED
+107,EWB-26-0166,2459,,,,MISSING_EVIDENCE,LOW,,,,No transport manifest uploaded within 48 h of the transportation event.,SYSTEM,,2026-07-30 01:22:55,RESOLVED
+108,EWB-26-0167,2472,,,,QUANTITY_MISMATCH,MEDIUM,458.800,445.585,-13.215,Receiving quantity 445.585 kg differs from transportation quantity 458.800 kg by 2.88% (tolerance 1.0%).,SYSTEM,,2026-10-08 08:51:24,RESOLVED
+109,EWB-26-0171,2516,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-01-25 14:26:11,DISMISSED
+110,EWB-26-0172,2540,,,,MASS_BALANCE,HIGH,1855.464,1738.492,-116.972,Recovered + residue = 1738.492 kg vs processed input 1855.464 kg; 6.30% unexplained (tolerance 2.0%).,SYSTEM,,2026-08-02 13:02:52,RESOLVED
+111,EWB-26-0178,2603,,,,QUANTITY_MISMATCH,MEDIUM,1399.734,1364.964,-34.770,Receiving quantity 1364.964 kg differs from transportation quantity 1399.734 kg by 2.48% (tolerance 1.0%).,SYSTEM,,2026-08-12 19:58:57,UNDER_INVESTIGATION
+112,EWB-26-0178,2605,,,,MISSING_EVIDENCE,LOW,,,,No processing report uploaded within 48 h of the recovery event.,SYSTEM,,2026-08-28 09:35:55,ESCALATED
+113,EWB-26-0179,2616,,,,QUANTITY_MISMATCH,CRITICAL,1102.000,1024.813,-77.187,Receiving quantity 1024.813 kg differs from transportation quantity 1102.000 kg by 7.00% (tolerance 1.0%).,SYSTEM,,2026-09-29 12:59:03,RESOLVED
+114,EWB-26-0188,2725,,,,MISSING_EVIDENCE,LOW,,,,No processing report uploaded within 48 h of the recovery event.,SYSTEM,,2026-09-14 10:43:00,RESOLVED
+115,EWB-26-0189,2736,,,,QUANTITY_MISMATCH,CRITICAL,1096.000,1013.662,-82.338,Receiving quantity 1013.662 kg differs from transportation quantity 1096.000 kg by 7.51% (tolerance 1.0%).,SYSTEM,,2026-07-15 15:36:01,DISMISSED
+116,EWB-26-0192,2769,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-07-09 14:19:14,RESOLVED
+117,EWB-26-0200,2862,,,,QUANTITY_MISMATCH,CRITICAL,2358.376,2187.688,-170.688,Receiving quantity 2187.688 kg differs from transportation quantity 2358.376 kg by 7.24% (tolerance 1.0%).,SYSTEM,,2026-06-28 22:36:21,RESOLVED
+118,EWB-26-0200,2862,,,,MISSING_EVIDENCE,MEDIUM,,,,No receiving report uploaded within 48 h of the receiving event.,SYSTEM,,2026-06-30 22:31:21,RESOLVED
+119,EWB-26-0201,2873,,,,QUANTITY_MISMATCH,HIGH,1014.600,982.246,-32.354,Receiving quantity 982.246 kg differs from transportation quantity 1014.600 kg by 3.19% (tolerance 1.0%).,SYSTEM,,2026-04-22 09:34:59,DISMISSED
+120,EWB-26-0202,2885,,,,QUANTITY_MISMATCH,HIGH,1230.866,1185.744,-45.122,Receiving quantity 1185.744 kg differs from transportation quantity 1230.866 kg by 3.67% (tolerance 1.0%).,SYSTEM,,2026-10-28 00:36:28,RESOLVED
+121,EWB-26-0202,2884,,,,MISSING_EVIDENCE,LOW,,,,No transport manifest uploaded within 48 h of the transportation event.,SYSTEM,,2026-10-29 12:07:01,UNDER_INVESTIGATION
+122,EWB-26-0203,2886,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-05-13 13:29:30,RESOLVED
+123,EWB-26-0204,2899,,,,QUANTITY_MISMATCH,CRITICAL,3083.700,2831.344,-252.356,Receiving quantity 2831.344 kg differs from transportation quantity 3083.700 kg by 8.18% (tolerance 1.0%).,SYSTEM,,2026-05-18 09:42:32,DISMISSED
+124,EWB-26-0211,2960,,,,QUANTITY_MISMATCH,HIGH,1180.000,1134.579,-45.421,Receiving quantity 1134.579 kg differs from transportation quantity 1180.000 kg by 3.85% (tolerance 1.0%).,SYSTEM,,2026-06-02 16:10:02,UNDER_INVESTIGATION
+125,EWB-26-0213,2983,,,,MISSING_EVIDENCE,MEDIUM,,,,No receiving report uploaded within 48 h of the receiving event.,SYSTEM,,2026-06-09 02:45:10,RESOLVED
+126,EWB-26-0216,3006,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-02-22 17:43:12,UNDER_INVESTIGATION
+127,EWB-26-0216,3010,,,,MISSING_EVIDENCE,LOW,,,,No processing report uploaded within 48 h of the recovery event.,SYSTEM,,2026-03-08 02:33:36,RESOLVED
+128,EWB-26-0219,3043,,,,QUANTITY_MISMATCH,HIGH,837.300,789.501,-47.799,Receiving quantity 789.501 kg differs from transportation quantity 837.300 kg by 5.71% (tolerance 1.0%).,SYSTEM,,2026-09-16 11:08:20,RESOLVED
+129,EWB-26-0221,3065,,,,QUANTITY_MISMATCH,CRITICAL,786.418,720.295,-66.123,Receiving quantity 720.295 kg differs from transportation quantity 786.418 kg by 8.41% (tolerance 1.0%).,SYSTEM,,2026-09-26 22:50:44,RESOLVED
+130,EWB-26-0225,3101,,,,QUANTITY_MISMATCH,CRITICAL,2231.000,2049.984,-181.016,Receiving quantity 2049.984 kg differs from transportation quantity 2231.000 kg by 8.11% (tolerance 1.0%).,SYSTEM,,2026-03-25 17:57:08,DISMISSED
+131,EWB-26-0225,3110,,,,MASS_BALANCE,MEDIUM,2049.984,1985.044,-64.940,Recovered + residue = 1985.044 kg vs processed input 2049.984 kg; 3.17% unexplained (tolerance 2.0%).,SYSTEM,,2026-04-03 01:26:02,UNDER_INVESTIGATION
+132,EWB-26-0227,3126,,,,QUANTITY_MISMATCH,MEDIUM,1262.600,1247.248,-15.352,Receiving quantity 1247.248 kg differs from transportation quantity 1262.600 kg by 1.22% (tolerance 1.0%).,SYSTEM,,2026-06-07 04:54:32,RESOLVED
+133,EWB-26-0228,3139,,,,QUANTITY_MISMATCH,HIGH,852.100,816.543,-35.557,Receiving quantity 816.543 kg differs from transportation quantity 852.100 kg by 4.17% (tolerance 1.0%).,SYSTEM,,2026-09-04 13:12:23,RESOLVED
+134,EWB-26-0228,3137,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-09-03 18:42:09,DISMISSED
+135,EWB-26-0229,3150,,,,QUANTITY_MISMATCH,MEDIUM,1019.000,989.596,-29.404,Receiving quantity 989.596 kg differs from transportation quantity 1019.000 kg by 2.89% (tolerance 1.0%).,SYSTEM,,2026-09-04 02:35:10,RESOLVED
+136,EWB-26-0241,3289,,,,QUANTITY_MISMATCH,MEDIUM,629.000,615.793,-13.207,Receiving quantity 615.793 kg differs from transportation quantity 629.000 kg by 2.10% (tolerance 1.0%).,SYSTEM,,2026-02-28 02:12:37,RESOLVED
+137,EWB-26-0243,3313,,,,QUANTITY_MISMATCH,MEDIUM,141.000,139.149,-1.851,Receiving quantity 139.149 kg differs from transportation quantity 141.000 kg by 1.31% (tolerance 1.0%).,SYSTEM,,2026-10-11 14:07:45,UNDER_INVESTIGATION
+138,EWB-26-0248,3368,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-02-09 14:43:53,RESOLVED
+139,EWB-26-0252,3415,,,,QUANTITY_MISMATCH,HIGH,658.178,629.477,-28.701,Receiving quantity 629.477 kg differs from transportation quantity 658.178 kg by 4.36% (tolerance 1.0%).,SYSTEM,,2026-09-19 03:58:45,RESOLVED
+140,EWB-26-0252,3413,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-09-17 15:47:50,RESOLVED
+141,EWB-26-0253,3434,,,,MASS_BALANCE,HIGH,3278.050,3093.985,-184.065,Recovered + residue = 3093.985 kg vs processed input 3278.050 kg; 5.62% unexplained (tolerance 2.0%).,SYSTEM,,2026-04-02 13:45:46,DISMISSED
+142,EWB-26-0254,3438,,,,QUANTITY_MISMATCH,HIGH,2021.900,1950.716,-71.184,Receiving quantity 1950.716 kg differs from transportation quantity 2021.900 kg by 3.52% (tolerance 1.0%).,SYSTEM,,2026-06-10 00:11:38,RESOLVED
+143,EWB-26-0257,3476,,,,QUANTITY_MISMATCH,CRITICAL,451.386,416.650,-34.736,Receiving quantity 416.650 kg differs from transportation quantity 451.386 kg by 7.70% (tolerance 1.0%).,SYSTEM,,2026-10-30 04:39:16,UNDER_INVESTIGATION
+144,EWB-26-0259,3508,,,,MASS_BALANCE,MEDIUM,5608.628,5377.100,-231.528,Recovered + residue = 5377.100 kg vs processed input 5608.628 kg; 4.13% unexplained (tolerance 2.0%).,SYSTEM,,2026-06-12 03:49:10,RESOLVED
+145,EWB-26-0264,3554,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-02-22 14:50:11,RESOLVED
+146,EWB-26-0265,3569,,,,QUANTITY_MISMATCH,CRITICAL,1538.278,1438.440,-99.838,Receiving quantity 1438.440 kg differs from transportation quantity 1538.278 kg by 6.49% (tolerance 1.0%).,SYSTEM,,2026-02-03 21:10:23,DISMISSED
+147,EWB-26-0270,3627,,,,QUANTITY_MISMATCH,CRITICAL,802.700,738.838,-63.862,Receiving quantity 738.838 kg differs from transportation quantity 802.700 kg by 7.96% (tolerance 1.0%).,SYSTEM,,2026-08-26 16:32:11,RESOLVED
+148,EWB-26-0271,3649,,,,MASS_BALANCE,MEDIUM,4428.637,4273.590,-155.047,Recovered + residue = 4273.590 kg vs processed input 4428.637 kg; 3.50% unexplained (tolerance 2.0%).,SYSTEM,,2026-10-14 11:56:12,RESOLVED
+149,EWB-26-0281,3757,,,,MISSING_EVIDENCE,MEDIUM,,,,No receiving report uploaded within 48 h of the receiving event.,SYSTEM,,2025-12-28 16:17:55,UNDER_INVESTIGATION
+150,EWB-26-0284,3784,,,,QUANTITY_MISMATCH,MEDIUM,3770.000,3700.076,-69.924,Receiving quantity 3700.076 kg differs from transportation quantity 3770.000 kg by 1.85% (tolerance 1.0%).,SYSTEM,,2026-01-11 18:29:56,DISMISSED
+151,EWB-26-0286,3808,,,,QUANTITY_MISMATCH,HIGH,429.400,404.826,-24.574,Receiving quantity 404.826 kg differs from transportation quantity 429.400 kg by 5.72% (tolerance 1.0%).,SYSTEM,,2026-03-16 21:56:12,RESOLVED
+152,EWB-26-0288,3830,,,,QUANTITY_MISMATCH,CRITICAL,301.000,281.333,-19.667,Receiving quantity 281.333 kg differs from transportation quantity 301.000 kg by 6.53% (tolerance 1.0%).,SYSTEM,,2026-08-09 00:08:40,RESOLVED
+153,EWB-26-0297,3924,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-01-08 10:39:47,ESCALATED
+154,EWB-26-0301,3972,,,,QUANTITY_MISMATCH,HIGH,351.000,330.911,-20.089,Receiving quantity 330.911 kg differs from transportation quantity 351.000 kg by 5.72% (tolerance 1.0%).,SYSTEM,,2026-03-15 20:14:22,RESOLVED
+155,EWB-26-0302,3992,,,,MASS_BALANCE,HIGH,1917.882,1764.301,-153.581,Recovered + residue = 1764.301 kg vs processed input 1917.882 kg; 8.01% unexplained (tolerance 2.0%).,SYSTEM,,2026-11-17 02:03:07,OPEN
+156,EWB-26-0304,4007,,,,QUANTITY_MISMATCH,CRITICAL,347.279,318.097,-29.182,Receiving quantity 318.097 kg differs from transportation quantity 347.279 kg by 8.40% (tolerance 1.0%).,SYSTEM,,2026-03-24 01:56:55,RESOLVED
+157,EWB-26-0311,4079,,,,MISSING_EVIDENCE,MEDIUM,,,,No receiving report uploaded within 48 h of the receiving event.,SYSTEM,,2026-07-08 22:31:41,DISMISSED
+158,EWB-26-0312,4088,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-02-11 15:08:54,RESOLVED
+159,EWB-26-0313,4110,,,,MASS_BALANCE,HIGH,11749.311,10878.041,-871.270,Recovered + residue = 10878.041 kg vs processed input 11749.311 kg; 7.42% unexplained (tolerance 2.0%).,SYSTEM,,2026-02-21 16:10:19,RESOLVED
+160,EWB-26-0313,4101,,,,MISSING_EVIDENCE,LOW,,,,No transport manifest uploaded within 48 h of the transportation event.,SYSTEM,,2026-01-31 13:05:17,RESOLVED
+161,EWB-26-0314,4114,,,,QUANTITY_MISMATCH,CRITICAL,343.590,320.421,-23.169,Receiving quantity 320.421 kg differs from transportation quantity 343.590 kg by 6.74% (tolerance 1.0%).,SYSTEM,,2025-12-22 15:15:12,DISMISSED
+162,EWB-26-0315,4126,,,,QUANTITY_MISMATCH,MEDIUM,1171.343,1139.528,-31.815,Receiving quantity 1139.528 kg differs from transportation quantity 1171.343 kg by 2.72% (tolerance 1.0%).,SYSTEM,,2026-11-03 02:57:14,UNDER_INVESTIGATION
+163,EWB-26-0320,4184,,,,QUANTITY_MISMATCH,HIGH,1930.170,1829.324,-100.846,Receiving quantity 1829.324 kg differs from transportation quantity 1930.170 kg by 5.22% (tolerance 1.0%).,SYSTEM,,2026-02-28 17:21:30,RESOLVED
+164,EWB-26-0324,4232,,,,MISSING_EVIDENCE,MEDIUM,,,,No receiving report uploaded within 48 h of the receiving event.,SYSTEM,,2026-10-05 23:04:38,UNDER_INVESTIGATION
+165,EWB-26-0325,4250,,,,MASS_BALANCE,MEDIUM,962.067,924.037,-38.030,Recovered + residue = 924.037 kg vs processed input 962.067 kg; 3.95% unexplained (tolerance 2.0%).,SYSTEM,,2026-09-13 19:04:20,UNDER_INVESTIGATION
+166,EWB-26-0326,4252,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-03-20 18:45:04,RESOLVED
+167,EWB-26-0326,4256,,,,MISSING_EVIDENCE,LOW,,,,No processing report uploaded within 48 h of the recovery event.,SYSTEM,,2026-04-18 21:08:51,DISMISSED
+168,EWB-26-0328,4279,,,,QUANTITY_MISMATCH,HIGH,4400.012,4173.828,-226.184,Receiving quantity 4173.828 kg differs from transportation quantity 4400.012 kg by 5.14% (tolerance 1.0%).,SYSTEM,,2026-03-22 11:12:57,RESOLVED
+169,EWB-26-0329,4291,,,,QUANTITY_MISMATCH,MEDIUM,448.400,443.373,-5.027,Receiving quantity 443.373 kg differs from transportation quantity 448.400 kg by 1.12% (tolerance 1.0%).,SYSTEM,,2026-02-09 00:25:05,ESCALATED
+170,EWB-26-0329,4298,,,,MASS_BALANCE,MEDIUM,443.373,425.400,-17.973,Recovered + residue = 425.400 kg vs processed input 443.373 kg; 4.05% unexplained (tolerance 2.0%).,SYSTEM,,2026-03-08 18:43:42,ESCALATED
+171,EWB-26-0331,4313,,,,QUANTITY_MISMATCH,MEDIUM,3250.700,3156.576,-94.124,Receiving quantity 3156.576 kg differs from transportation quantity 3250.700 kg by 2.90% (tolerance 1.0%).,SYSTEM,,2026-10-06 13:47:00,RESOLVED
+172,EWB-26-0333,4335,,,,QUANTITY_MISMATCH,CRITICAL,978.400,899.483,-78.917,Receiving quantity 899.483 kg differs from transportation quantity 978.400 kg by 8.07% (tolerance 1.0%).,SYSTEM,,2026-09-03 15:18:20,DISMISSED
+173,EWB-26-0336,4377,,,,MASS_BALANCE,HIGH,759.956,701.845,-58.111,Recovered + residue = 701.845 kg vs processed input 759.956 kg; 7.65% unexplained (tolerance 2.0%).,SYSTEM,,2026-06-23 16:50:42,RESOLVED
+174,EWB-26-0337,4380,,,,MISSING_EVIDENCE,LOW,,,,No transport manifest uploaded within 48 h of the transportation event.,SYSTEM,,2026-11-05 02:21:17,UNDER_INVESTIGATION
+175,EWB-26-0339,4404,,,,QUANTITY_MISMATCH,MEDIUM,721.214,702.394,-18.820,Receiving quantity 702.394 kg differs from transportation quantity 721.214 kg by 2.61% (tolerance 1.0%).,SYSTEM,,2026-05-03 21:46:38,RESOLVED
+176,EWB-26-0340,4415,,,,QUANTITY_MISMATCH,HIGH,1037.000,977.538,-59.462,Receiving quantity 977.538 kg differs from transportation quantity 1037.000 kg by 5.73% (tolerance 1.0%).,SYSTEM,,2026-01-04 17:38:38,RESOLVED
+177,EWB-26-0340,4422,,,,MASS_BALANCE,HIGH,977.538,901.068,-76.470,Recovered + residue = 901.068 kg vs processed input 977.538 kg; 7.82% unexplained (tolerance 2.0%).,SYSTEM,,2026-01-29 17:19:51,ESCALATED
+178,EWB-26-0340,4413,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-01-05 12:38:14,RESOLVED
+179,EWB-26-0346,4488,,,,QUANTITY_MISMATCH,HIGH,974.447,931.299,-43.148,Receiving quantity 931.299 kg differs from transportation quantity 974.447 kg by 4.43% (tolerance 1.0%).,SYSTEM,,2026-03-18 01:16:59,RESOLVED
+180,EWB-26-0351,4547,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-04-12 11:20:14,RESOLVED
+181,EWB-26-0358,4630,,,,QUANTITY_MISMATCH,CRITICAL,1366.000,1244.130,-121.870,Receiving quantity 1244.130 kg differs from transportation quantity 1366.000 kg by 8.92% (tolerance 1.0%).,SYSTEM,,2026-11-18 18:29:38,OPEN
+182,EWB-26-0360,4643,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-08-30 14:43:04,RESOLVED
+183,EWB-26-0369,4743,,,,QUANTITY_MISMATCH,HIGH,8675.000,8302.932,-372.068,Receiving quantity 8302.932 kg differs from transportation quantity 8675.000 kg by 4.29% (tolerance 1.0%).,SYSTEM,,2026-01-15 04:54:03,RESOLVED
+184,EWB-26-0369,4751,,,,MASS_BALANCE,HIGH,8302.932,7602.338,-700.594,Recovered + residue = 7602.338 kg vs processed input 8302.932 kg; 8.44% unexplained (tolerance 2.0%).,SYSTEM,,2026-02-02 16:44:35,RESOLVED
+185,EWB-26-0370,4755,,,,QUANTITY_MISMATCH,HIGH,1286.000,1216.270,-69.730,Receiving quantity 1216.270 kg differs from transportation quantity 1286.000 kg by 5.42% (tolerance 1.0%).,SYSTEM,,2026-10-07 12:37:54,RESOLVED
+186,EWB-26-0374,4812,,,,MASS_BALANCE,HIGH,3105.578,2857.563,-248.015,Recovered + residue = 2857.563 kg vs processed input 3105.578 kg; 7.99% unexplained (tolerance 2.0%).,SYSTEM,,2026-09-23 15:42:49,RESOLVED
+187,EWB-26-0382,4906,,,,MASS_BALANCE,MEDIUM,402.878,391.312,-11.566,Recovered + residue = 391.312 kg vs processed input 402.878 kg; 2.87% unexplained (tolerance 2.0%).,SYSTEM,,2026-06-10 02:16:10,RESOLVED
+188,EWB-26-0386,4949,,,,MASS_BALANCE,MEDIUM,2052.486,2003.854,-48.632,Recovered + residue = 2003.854 kg vs processed input 2052.486 kg; 2.37% unexplained (tolerance 2.0%).,SYSTEM,,2026-01-05 10:17:23,RESOLVED
+189,EWB-26-0386,4942,,,,MISSING_EVIDENCE,MEDIUM,,,,No receiving report uploaded within 48 h of the receiving event.,SYSTEM,,2025-12-30 11:32:13,RESOLVED
+190,EWB-26-0387,4953,,,,QUANTITY_MISMATCH,HIGH,1471.194,1417.207,-53.987,Receiving quantity 1417.207 kg differs from transportation quantity 1471.194 kg by 3.67% (tolerance 1.0%).,SYSTEM,,2026-08-11 23:01:35,RESOLVED
+191,EWB-26-0390,4999,,,,MASS_BALANCE,MEDIUM,4018.527,3834.439,-184.088,Recovered + residue = 3834.439 kg vs processed input 4018.527 kg; 4.58% unexplained (tolerance 2.0%).,SYSTEM,,2026-11-01 06:20:24,RESOLVED
+192,EWB-26-0390,4989,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-10-09 13:55:10,RESOLVED
+193,EWB-26-0391,5003,,,,QUANTITY_MISMATCH,MEDIUM,280.400,277.382,-3.018,Receiving quantity 277.382 kg differs from transportation quantity 280.400 kg by 1.08% (tolerance 1.0%).,SYSTEM,,2026-03-24 20:42:56,RESOLVED
+194,EWB-26-0392,5021,,,,MASS_BALANCE,HIGH,4759.471,4428.596,-330.875,Recovered + residue = 4428.596 kg vs processed input 4759.471 kg; 6.95% unexplained (tolerance 2.0%).,SYSTEM,,2026-06-01 16:56:32,RESOLVED
+195,EWB-26-0394,5028,,,,QUANTITY_MISMATCH,HIGH,280.400,265.643,-14.757,Receiving quantity 265.643 kg differs from transportation quantity 280.400 kg by 5.26% (tolerance 1.0%).,SYSTEM,,2026-05-12 03:06:02,DISMISSED
+196,EWB-26-0395,5040,,,,QUANTITY_MISMATCH,HIGH,4655.000,4438.206,-216.794,Receiving quantity 4438.206 kg differs from transportation quantity 4655.000 kg by 4.66% (tolerance 1.0%).,SYSTEM,,2026-07-09 05:39:30,RESOLVED
+197,EWB-26-0395,5038,,,,MISSING_EVIDENCE,LOW,,,,No collection receipt uploaded within 48 h of the collection event.,SYSTEM,,2026-07-08 17:33:58,RESOLVED
+198,EWB-26-0395,5042,,,,MISSING_EVIDENCE,LOW,,,,No processing report uploaded within 48 h of the recovery event.,SYSTEM,,2026-08-10 19:02:00,UNDER_INVESTIGATION
+199,EWB-26-0042,,544,,,EVIDENCE_HASH_MISMATCH,CRITICAL,,,,Re-computed SHA-256 of evidence #544 does not match the hash stored at upload.,SYSTEM,,2026-11-15 02:04:00,UNDER_INVESTIGATION
